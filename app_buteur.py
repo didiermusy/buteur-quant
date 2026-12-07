@@ -74,8 +74,8 @@ def recuperer_affiches_jour_espn(dt_cible: date, ligues_choisies: list = None) -
                 heure_fr = ""
                 if dt_raw:
                     try:
-                        dt_utc = datetime.strptime(dt_raw[:16], "%Y-%m-%dT%H:%M")
-                        heure_fr = (dt_utc + timedelta(hours=1)).strftime("%H:%M")
+                        dt_utc = datetime.strptime(dt_raw[:16], "%Y-%m-%dT%H:%M").replace(tzinfo=ZoneInfo("UTC"))
+                        heure_fr = dt_utc.astimezone(ZoneInfo("Europe/Paris")).strftime("%H:%M")
                     except Exception:
                         pass
                 if home and away:
@@ -708,7 +708,7 @@ def determiner_statut_match_auto(date_str: str, heure_str: str, live_info: dict 
         return "A_VENIR", "⏳ À venir"
     if -75 <= diff < 0:
         return "H60", "🟢 Fenêtre H-60"
-    if 0 <= diff <= 125:
+    if 0 <= diff <= 145:
         return "EN_COURS", f"🔴 Direct (~{min(90, int(diff))}')"
     return "TERMINE", "🏁 Terminé"
 
@@ -1280,10 +1280,15 @@ def _recuperer_cotes_live_odds_api(match_nom: str, odds_api_key: str) -> dict:
     if not odds_api_key or not odds_api_key.strip():
         return {}
     try:
-        url = f"https://api.the-odds-api.com/v4/sports/soccer/events?apiKey={odds_api_key.strip()}"
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=4) as r:
-            evs = json.loads(r.read().decode("utf-8"))
+        ts_ev = float(st.session_state.get("_odds_evs_ts", 0.0))
+        evs = st.session_state.get("_odds_evs_cache")
+        if evs is None or (time.time() - ts_ev) > 180:
+            url = f"https://api.the-odds-api.com/v4/sports/soccer/events?apiKey={odds_api_key.strip()}"
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=4) as r:
+                evs = json.loads(r.read().decode("utf-8"))
+            st.session_state["_odds_evs_cache"] = evs
+            st.session_state["_odds_evs_ts"] = time.time()
         parties = [p.strip() for p in re.split(r"\s+-\s+|\s+vs\s+", match_nom, flags=re.I) if p.strip()]
         if len(parties) < 2:
             return {}
@@ -1469,12 +1474,17 @@ def executer_pilote_automatique_global(
         cli = get_gemini_client(api_key)
         if cli:
             nb_audites_cycle = 0
-            erreurs_session = st.session_state.setdefault("erreurs_audit_auto", set())
+            erreurs_session = st.session_state.setdefault("erreurs_audit_auto", {})
+            if not isinstance(erreurs_session, dict):
+                erreurs_session = {}
+                st.session_state["erreurs_audit_auto"] = erreurs_session
             for af in affiches:
                 if nb_audites_cycle >= max_audits_cycle:
                     break
                 cle_m = f"{date_cible_str}|{af['match']}"
-                if cle_m in tous_a_cur or cle_m in erreurs_session:
+                if cle_m in tous_a_cur:
+                    continue
+                if cle_m in erreurs_session and (time.time() - float(erreurs_session[cle_m])) < 300:
                     continue
                 try:
                     res_a = executer_audit_ia_match(
@@ -1482,10 +1492,11 @@ def executer_pilote_automatique_global(
                     )
                     sauvegarder_analyse(cle_m, res_a)
                     tous_a_cur[cle_m] = res_a
+                    erreurs_session.pop(cle_m, None)
                     nb_audites_cycle += 1
                     a_bouge = True
                 except Exception:
-                    erreurs_session.add(cle_m)
+                    erreurs_session[cle_m] = time.time()
 
     tous_l_cur = charger_live()
     for k_a, v_a in tous_a_cur.items():
