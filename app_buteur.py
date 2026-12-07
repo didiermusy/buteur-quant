@@ -7,6 +7,11 @@ import urllib.request
 import itertools
 import importlib
 from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
+
+def maintenant_fr() -> datetime:
+    return datetime.now(ZoneInfo("Europe/Paris")).replace(tzinfo=None)
+
 import pandas as pd
 import streamlit as st
 import streamlit.components.v1 as components
@@ -611,7 +616,7 @@ def basculer_jeu_joue(jeu_id: str, actif: bool, payload: dict = None):
     if actif and payload:
         if jeu_id not in tous:
             payload_save = dict(payload)
-            payload_save["ajoute_a"] = datetime.now().strftime("%H:%M:%S")
+            payload_save["ajoute_a"] = maintenant_fr().strftime("%H:%M:%S")
             tous[jeu_id] = payload_save
     else:
         tous.pop(jeu_id, None)
@@ -678,7 +683,7 @@ def determiner_vague_horaire(heure_str: str) -> tuple[str, str]:
 
 
 def detecter_vague_actuelle_auto(vagues_dispo: list) -> str:
-    now_hm = datetime.now().strftime("%H:%M")
+    now_hm = maintenant_fr().strftime("%H:%M")
     _, lbl_now = determiner_vague_horaire(now_hm)
     if lbl_now in vagues_dispo:
         return lbl_now
@@ -698,7 +703,7 @@ def determiner_statut_match_auto(date_str: str, heure_str: str, live_info: dict 
     dt_ko = parse_dt_match(date_str, heure_str)
     if not dt_ko:
         return "A_VENIR", "⏳ À venir"
-    diff = (datetime.now() - dt_ko).total_seconds() / 60.0
+    diff = (maintenant_fr() - dt_ko).total_seconds() / 60.0
     if diff < -75:
         return "A_VENIR", "⏳ À venir"
     if -75 <= diff < 0:
@@ -747,7 +752,7 @@ def _lire_cotes_joueur(entree: dict) -> tuple[float, float, float]:
 def _badge_horaire_ticket(ticket: dict) -> str:
     ko_h = str(ticket.get("premier_ko_heure") or "--:--").strip()
     ko_dt = ticket.get("premier_ko_dt")
-    if isinstance(ko_dt, datetime) and ko_dt <= datetime.now():
+    if isinstance(ko_dt, datetime) and ko_dt <= maintenant_fr():
         return f'<span class="ko-badge-live">🔴 EN COURS ({_esc(ko_h)})</span>'
     return f'<span class="ko-badge-av">🕒 À jouer avant {_esc(ko_h)}</span>'
 
@@ -956,7 +961,7 @@ def _formater_age_alerte(ts_debut: float, heure_debut: str) -> str:
 def filtrer_alertes_2_radars_live(tous_live: dict, date_str: str, ligues_choisies: list = None) -> list:
     histo = charger_alertes_histo()
     maintenant_ts = time.time()
-    heure_now_str = datetime.now().strftime("%H:%M")
+    heure_now_str = maintenant_fr().strftime("%H:%M")
     filtre_l = set(ligues_choisies) if ligues_choisies else set(TOUS_NOMS_LIGUES)
 
     cands = []
@@ -1202,7 +1207,7 @@ Réponds UNIQUEMENT en JSON strict :
     return {
         "match": match_nom, "competition": competition, "date": date_str, "heure": heure_str,
         "joueurs_bruts": joueurs_bruts, "contexte_match": ctx, "resultat": res_calc,
-        "maj": datetime.now().strftime("%H:%M"),
+        "maj": maintenant_fr().strftime("%H:%M"),
     }
 
 
@@ -1256,7 +1261,7 @@ def appliquer_verdict_compos_sur_analyse(val_analyse: dict, verdict_compo: dict)
     nv = dict(val_analyse)
     nv["joueurs_bruts"] = jb_maj
     nv["resultat"] = res_calc
-    nv["maj"] = datetime.now().strftime("%H:%M")
+    nv["maj"] = maintenant_fr().strftime("%H:%M")
     return nv
 
 
@@ -1425,7 +1430,7 @@ def recalculer_live_complet(val_analyse: dict, live_existant: dict | None, minut
         "minute": m_cur, "score_dom": sd, "score_ext": se, "faits_match": faits,
         "buteurs_live_liste": buteurs_liste,
         "termine": est_termine,
-        "classement_live": live_rows, "maj_live": datetime.now().strftime("%H:%M:%S"),
+        "classement_live": live_rows, "maj_live": maintenant_fr().strftime("%H:%M:%S"),
     }
 
 
@@ -1521,7 +1526,7 @@ def executer_pilote_automatique_global(
 def collecter_pool_mixte_combis(analyses_jour_dict: dict, seuil_min: float = 75.0, vague_filtre: str = None, compos_h60_uniquement: bool = True) -> tuple[list, list]:
     cotes_mem = charger_cotes_combis()
     joueurs_u, opts_legs = [], []
-    maintenant = datetime.now()
+    maintenant = maintenant_fr()
     for v_a in analyses_jour_dict.values():
         res = v_a.get("resultat", {})
         est_h60 = bool(res.get("mode_h60", False))
