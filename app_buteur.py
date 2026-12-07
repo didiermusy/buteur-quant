@@ -142,16 +142,23 @@ def recuperer_compos_espn_autonome(match_nom: str, dt_cible: date) -> dict | Non
                                 "tirs_cadres": int(float(st_map.get("shotsontarget") or 0)),
                                 "tirs_totaux": int(float(st_map.get("totalshots") or 0)),
                                 "cartons_jaunes": int(float(st_map.get("yellowcards") or 0)),
+                                "remplace": bool(ent.get("subbedOut", False)),
                             }
 
                     buteurs_chronologie = []
                     for det in comp.get("details", []):
                         txt_d = str((det.get("type") or {}).get("text", "")).lower()
                         clk_d = str((det.get("clock") or {}).get("displayValue", "")).strip()
-                        for ath in det.get("athletesInvolved", []):
+                        aths = det.get("athletesInvolved", [])
+                        if "substitution" in txt_d and len(aths) >= 2:
+                            nm_sorti = aths[-1].get("displayName", "")
+                            if nm_sorti:
+                                stats_j.setdefault(nm_sorti, {"buts": 0, "passes_d": 0, "tirs_cadres": 0, "tirs_totaux": 0, "cartons_jaunes": 0, "remplace": True})
+                                stats_j[nm_sorti]["remplace"] = True
+                        for ath in aths:
                             nm_a = ath.get("displayName", "")
                             if nm_a and ("goal" in txt_d or "penalty" in txt_d):
-                                stats_j.setdefault(nm_a, {"buts": 0, "passes_d": 0, "tirs_cadres": 0, "tirs_totaux": 0, "cartons_jaunes": 0})
+                                stats_j.setdefault(nm_a, {"buts": 0, "passes_d": 0, "tirs_cadres": 0, "tirs_totaux": 0, "cartons_jaunes": 0, "remplace": False})
                                 stats_j[nm_a]["buts"] = max(stats_j[nm_a]["buts"], 1)
                                 lbl_b = f"⚽ {nm_a} ({clk_d})" if clk_d else f"⚽ {nm_a}"
                                 if lbl_b not in buteurs_chronologie:
@@ -873,6 +880,8 @@ DUREE_MAX_ALERTE_SEC = 18 * 60
 
 
 def evaluer_2_radars_live(j: dict, minute: int, score_dom: int, score_ext: int, faits_match: str = "", match_nom: str = "") -> tuple[str, list, str]:
+    if bool(j.get("Remplacé", False)):
+        return "", [], ""
     sc_live = float(j.get("Score Live", 0.0))
     sc_pm = float(j.get("Score Pré-Match", 0.0))
     if int(j.get("Cartons Jaunes", 0)) >= 1:
@@ -979,7 +988,9 @@ def filtrer_alertes_2_radars_live(tous_live: dict, date_str: str, ligues_choisie
         faits = str(lv.get("faits_match", ""))
 
         for j in lv.get("classement_live", []):
-            # Conditions d'arrêt définitif : carton jaune ou but déjà marqué
+            # Conditions d'arrêt définitif : joueur remplacé, carton jaune ou but déjà marqué
+            if bool(j.get("Remplacé", False)):
+                continue
             if int(j.get("Cartons Jaunes", 0)) >= 1:
                 continue
             if int(j.get("Buts Live", 0)) >= 1 and float(j.get("Créativité xA", 6.5)) < 8.8:
@@ -1366,6 +1377,7 @@ def recalculer_live_complet(val_analyse: dict, live_existant: dict | None, minut
         buts_l = int(prev.get("Buts Live", 0))
         passes_l = int(prev.get("Passes D Live", 0))
         cj_l = int(prev.get("Cartons Jaunes", 0))
+        remplace_l = bool(prev.get("Remplacé", False))
         ts_dernier_tir = float(prev.get("Ts Dernier Tir") or 0.0)
         delta_10m = 0
 
@@ -1378,6 +1390,7 @@ def recalculer_live_complet(val_analyse: dict, live_existant: dict | None, minut
                     buts_l = max(buts_l, int(st_e.get("buts", 0)))
                     passes_l = max(passes_l, int(st_e.get("passes_d", 0)))
                     cj_l = max(cj_l, int(st_e.get("cartons_jaunes", 0)))
+                    remplace_l = remplace_l or bool(st_e.get("remplace", False))
                     if tirs_tot > old_t:
                         delta_10m = tirs_tot - old_t
                         ts_dernier_tir = now_ts
@@ -1421,11 +1434,12 @@ def recalculer_live_complet(val_analyse: dict, live_existant: dict | None, minut
             "Tirs Cadrés": tirs_cad, "Tirs Totaux": tirs_tot, "Delta Tirs 10m": delta_10m,
             "Ts Dernier Tir": ts_dernier_tir,
             "Buts Live": buts_l, "Passes D Live": passes_l, "Cartons Jaunes": cj_l,
+            "Remplacé": remplace_l,
             "Match Ouvert": est_over, "Penalty Taker": pen_taker,
             "Contexte": j.get("Contexte", ""),
         }
         tier_r, _, m_cons = evaluer_2_radars_live(row_j, m_cur, sd, se, faits, val_analyse["match"])
-        row_j["Conseil Live"] = f"[{tier_r}] {m_cons}" if tier_r else "⏸️ Observation"
+        row_j["Conseil Live"] = "🔄 Remplacé" if remplace_l else (f"[{tier_r}] {m_cons}" if tier_r else "⏸ Observation")
         live_rows.append(row_j)
 
     live_rows.sort(key=lambda x: x["Score Live"], reverse=True)
