@@ -41,7 +41,7 @@ DUREE_TIR_SIEGE_SEC = 8 * 60
 
 
 # ==============================================================================
-# PERSISTANCE LOCALE + SYNCHRONISATION AUTOMATIQUE GITHUB (MISSION 2)
+# PERSISTANCE LOCALE + SYNCHRONISATION AUTOMATIQUE GITHUB
 # ==============================================================================
 def charger_json_local(path: str) -> dict:
     if os.path.exists(path):
@@ -110,7 +110,7 @@ def sync_fichier_vers_github(
                 sha_existant = meta.get("sha")
                 distant_b64 = str(meta.get("content", "")).replace("\n", "").replace("\r", "")
                 if distant_b64 == contenu_b64:
-                    return True  # Aucun changement réel : on économise l'appel API
+                    return True
         except urllib.error.HTTPError as e:
             if e.code != 404:
                 return False
@@ -552,13 +552,11 @@ def evaluer_2_radars_live(
     if est_pen:
         preuves.append("🎯 Tireur Penalty N°1")
 
-    # VERROU 2 : Seuil renforcé sur +++ SIÈGE (2+ tirs cadrés OU score >= 96.5 avec tir < 8 min)
     cote_ok_ppp = (cote_live == 0.0 or cote_live >= 2.10)
     condition_siege_forte = (tirs_cad >= 2) or (sc_live >= 96.5 and tirs_cad >= 1 and tir_recent_8m)
     if 25 <= minute <= 72 and sc_live >= 93.0 and condition_siege_forte and cote_ok_ppp and len(preuves) >= 3:
         return "+++", preuves, marche_conseille
 
-    # ++ VERT CLAIR (Contre-pied / Favori mené)
     cote_ok_pp = (cote_live == 0.0 or cote_live >= 2.30)
     if 35 <= minute <= 70 and sc_pm >= 82.0 and (equipe_menee or sup_num) and tirs_cad >= 1 and cote_ok_pp and len(preuves) >= 3:
         return "++", preuves, marche_conseille
@@ -577,7 +575,6 @@ def _est_alerte_gagnee(marche_str: str, buts: int, passes: int) -> bool:
 
 # ==============================================================================
 # CYCLE CENTRALISÉ : ANTI-RAFALE 4 VERROUS + RELAIS PAR ÉQUIPE + BILAN AUTO
-# (MISSIONS 4, 5, 6)
 # ==============================================================================
 def synchroniser_radars_et_bilan(
     tous_live: dict,
@@ -588,14 +585,6 @@ def synchroniser_radars_et_bilan(
     ntfy_topic: str = "",
     cold_start_silencieux: bool = False,
 ) -> tuple[list, int]:
-    """
-    Met à jour les alertes vivantes (Direct Radar) et le Bilan complet (100 % des alertes).
-    Applique :
-      - Verrou 1 : Max 1 slot actif par équipe (libéré immédiatement dès que le joueur gagne ou sort remplacé -> relais ouvert).
-      - Verrou 2 : Seuil +++ renforcé (2+ tirs cadrés ou >= 96.5 avec tir < 8 min).
-      - Verrou 3 : Rate limiter (max 2 nouvelles alertes par cycle) + Cold-Start Guard.
-      - Verrou 4 : Escalade intelligente (Upgrade-Only de ++ vers +++ uniquement).
-    """
     histo = charger_json_local(histo_path)
     bilan = charger_json_local(bilan_path)
     histo_avant = json.dumps(histo, sort_keys=True)
@@ -605,7 +594,6 @@ def synchroniser_radars_et_bilan(
     heure_now_str = maintenant_fr().strftime("%H:%M")
     filtre_l = set(ligues_choisies) if ligues_choisies else set(TOUS_NOMS_LIGUES)
 
-    # Indexation des statistiques temps réel de tous les joueurs de la journée
     stats_live_index: dict[str, dict] = {}
     match_meta_index: dict[str, dict] = {}
     for lv in tous_live.values():
@@ -617,7 +605,6 @@ def synchroniser_radars_et_bilan(
             sig_j = f"{date_str}|{lv['match']}|{j['Joueur']}"
             stats_live_index[sig_j] = j
 
-    # 1. Résolution automatique des alertes existantes (Bilan + libération des slots)
     equipes_occupees: set[tuple[str, str]] = set()
     for sig, meta in list(histo.items()):
         if not sig.startswith(f"{date_str}|"):
@@ -641,14 +628,12 @@ def synchroniser_radars_et_bilan(
             meta["statut"] = "GAGNE"
             meta["heure_resolution"] = meta.get("heure_resolution") or heure_now_str
         elif est_termine:
-            # Double vérification à +10 min après le coup de sifflet final pour les passes décisives ESPN
             if ts_fin > 0 and (maintenant_ts - ts_fin) < 600 and "PASSE" in str(meta.get("marche_initial", "")).upper():
                 meta["statut"] = "VERIF_FINALE"
             else:
                 meta["statut"] = "PERDU"
                 meta["heure_resolution"] = meta.get("heure_resolution") or heure_now_str
         elif remplace:
-            # Le joueur est sorti sans marquer : il quitte le Direct (libère le slot équipe) et attend FT en PERDU provisoire
             meta["statut"] = "SORTI_ATTENTE_FT"
         else:
             meta["statut"] = "EN_COURS"
@@ -656,7 +641,6 @@ def synchroniser_radars_et_bilan(
             if eq_norm:
                 equipes_occupees.add((meta.get("match", ""), eq_norm))
 
-        # Miroir dans le Bilan exhaustif (gagnants + perdants + en cours)
         if sig in bilan:
             bilan[sig]["statut"] = "GAGNE" if meta["statut"] == "GAGNE" else ("PERDU" if meta["statut"] == "PERDU" else "EN_COURS")
             bilan[sig]["buts_finaux"] = buts
@@ -665,7 +649,6 @@ def synchroniser_radars_et_bilan(
             if meta.get("heure_resolution"):
                 bilan[sig]["heure_resolution"] = meta["heure_resolution"]
 
-    # 2. Détection des nouvelles opportunités & escalades ++ -> +++
     candidats_nouveaux = []
     for lv in tous_live.values():
         if lv.get("date") != date_str or lv.get("termine"):
@@ -688,7 +671,6 @@ def synchroniser_radars_et_bilan(
 
             if sig in histo:
                 meta_ex = histo[sig]
-                # Verrou 4 : Upgrade-Only (uniquement si ++ passe réellement en +++ tant qu'il est EN_COURS)
                 if meta_ex.get("statut") == "EN_COURS" and meta_ex.get("tier_initial") == "++" and tier == "+++":
                     meta_ex["tier_initial"] = "+++"
                     meta_ex["preuves_initiales"] = preuves
@@ -716,13 +698,11 @@ def synchroniser_radars_et_bilan(
                 "se": se,
             })
 
-    # Priorité aux +++ puis au meilleur Score Live
     candidats_nouveaux.sort(
         key=lambda x: (1 if x["tier"] == "+++" else 0, float(x["j"].get("Score Live", 0.0))),
         reverse=True,
     )
 
-    # Verrou 1 (1 slot actif par équipe avec relais) + Verrou 3 (max 2 notifications par cycle)
     nb_notifs_envoyees = 0
     for cand in candidats_nouveaux:
         if nb_notifs_envoyees >= 2:
@@ -732,7 +712,7 @@ def synchroniser_radars_et_bilan(
         eq_norm = norm_txt(j.get("Équipe", ""))
         cle_eq = (lv["match"], eq_norm)
         if eq_norm and cle_eq in equipes_occupees:
-            continue  # Un coéquipier occupe déjà le slot actif de cette équipe
+            continue
 
         sig = cand["sig"]
         cote_snap = round(float(j.get("Cote Buteur Live") or j.get("Cote Buteur") or 2.20), 2)
@@ -780,7 +760,6 @@ def synchroniser_radars_et_bilan(
                 priorite="urgent" if cand["tier"] == "+++" else "high",
             )
 
-    # 3. Assemblage de la liste des alertes EN_COURS pour l'onglet Direct Radar (Mission 5)
     alertes_vivantes = []
     for sig, meta in histo.items():
         if not sig.startswith(f"{date_str}|"):
@@ -819,7 +798,6 @@ def synchroniser_radars_et_bilan(
 
     alertes_vivantes.sort(key=lambda x: x.get("ts_debut", 0.0), reverse=True)
 
-    # Purge des historiques > 7 jours et sauvegarde uniquement si modification réelle
     histo_clean = purger_anciens_matchs(histo, jours_max=7)
     bilan_clean = purger_anciens_matchs(bilan, jours_max=30)
     if json.dumps(histo_clean, sort_keys=True) != histo_avant:
