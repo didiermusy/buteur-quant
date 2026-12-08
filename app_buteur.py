@@ -1428,19 +1428,19 @@ def recalculer_live_complet(val_analyse: dict, live_existant: dict | None, minut
         delta_10m = 0
 
         def _meme_joueur(n_ref: str, n_espn: str) -> bool:
-        a, b = mb.norm_txt(n_ref), mb.norm_txt(n_espn)
-        if not a or not b:
+            a, b = mb.norm_txt(n_ref), mb.norm_txt(n_espn)
+            if not a or not b:
+                return False
+            if a == b:
+                return True
+            pa, pb = a.split(), b.split()
+            if len(pa) >= 2 and len(pb) >= 2 and pa[-1] == pb[-1] and len(pa[-1]) >= 4:
+                return pa[0][0] == pb[0][0]
+            if len(pa) == 1 and len(pa[0]) >= 5 and pa[0] == pb[-1]:
+                return True
+            if len(pb) == 1 and len(pb[0]) >= 5 and pb[0] == pa[-1]:
+                return True
             return False
-        if a == b:
-            return True
-        pa, pb = a.split(), b.split()
-        if len(pa) >= 2 and len(pb) >= 2 and pa[-1] == pb[-1] and len(pa[-1]) >= 4:
-            return pa[0][0] == pb[0][0]
-        if len(pa) == 1 and len(pa[0]) >= 5 and pa[0] == pb[-1]:
-            return True
-        if len(pb) == 1 and len(pb[0]) >= 5 and pb[0] == pa[-1]:
-            return True
-        return False
 
     if espn_data and espn_data.get("stats_joueurs_live"):
         for k_e, st_e in espn_data["stats_joueurs_live"].items():
