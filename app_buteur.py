@@ -1607,12 +1607,19 @@ def executer_pilote_automatique_global(
                 return k_a, appliquer_verdict_compos_sur_analyse(v_a, comp_r)
             return k_a, None
 
+        lot_live_h60 = {}
         with ThreadPoolExecutor(max_workers=min(6, len(taches_h60))) as ex:
             for k_a, v_maj in ex.map(_job_h60, taches_h60):
                 if v_maj is not None:
                     tous_a_cur[k_a] = v_maj
                     sauvegarder_analyse(k_a, v_maj)
+                    lot_live_h60[k_a] = recalculer_live_complet(
+                        v_maj, tous_l_cur.get(k_a), odds_api_key=odds_api_key
+                    )
+                    tous_l_cur[k_a] = lot_live_h60[k_a]
                     a_bouge = True
+        if lot_live_h60:
+            sauvegarder_live_lot(lot_live_h60)
 
     if taches_live:
         def _job_live(item):
@@ -2146,7 +2153,11 @@ if ong == "LIVE":
                     scorers_html = f'<div class="ongoing-scorers-bar">Buteurs &amp; Passeurs : {_esc("  •  ".join(buteurs_list))}</div>'
 
                 joueurs_lines_html = ""
-                for jl in lv_m.get("classement_live", [])[:4]:
+                joueurs_titulaires_live = [
+                    x for x in lv_m.get("classement_live", [])
+                    if not any(k in str(x.get("Contexte", "")).upper() for k in ("BANC", "ABSENT"))
+                ] or lv_m.get("classement_live", [])
+                for jl in joueurs_titulaires_live[:4]:
                     b_cnt = int(jl.get("Buts Live", 0))
                     p_cnt = int(jl.get("Passes D Live", 0))
                     t_cad = int(jl.get("Tirs Cadrés", 0))
