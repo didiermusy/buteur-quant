@@ -5,7 +5,7 @@ import html
 import json
 import urllib.request
 import itertools
-import importlib
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -19,7 +19,6 @@ from google import genai
 from google.genai import types
 
 import moteur_buteur as mb
-importlib.reload(mb)
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
@@ -35,9 +34,9 @@ def _cle_tri_date(date_str: str) -> datetime:
         return datetime.min
 
 
-# =====================================================================
+# ==============================================================================
 # CHAMPIONNATS DISPONIBLES & FILTRAGE AUTOMATIQUE
-# =====================================================================
+# ==============================================================================
 LIGUES_ESPN_BUTEUR = [
     ("fra.1", "Ligue 1"),
     ("eng.1", "Premier League"),
@@ -53,23 +52,38 @@ LIGUES_ESPN_BUTEUR = [
 ]
 TOUS_NOMS_LIGUES = [nom for _, nom in LIGUES_ESPN_BUTEUR]
 
+_CACHE_ESPN_SB: dict[str, tuple[float, dict]] = {}
+
+
+def _espn_scoreboard_json(slug: str, date_iso: str, timeout: float = 4.0) -> dict:
+    cle = f"{slug}_{date_iso}"
+    maintenant = time.time()
+    entree = _CACHE_ESPN_SB.get(cle)
+    if entree and (maintenant - entree[0]) < 60.0:
+        return entree[1]
+    url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={date_iso}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        data = json.loads(r.read().decode("utf-8"))
+    _CACHE_ESPN_SB[cle] = (maintenant, data)
+    return data
+
 
 def recuperer_affiches_jour_espn(dt_cible: date, ligues_choisies: list = None) -> list:
     date_iso = dt_cible.strftime("%Y%m%d")
     affiches = []
     filtre_actif = set(ligues_choisies) if ligues_choisies else set(TOUS_NOMS_LIGUES)
-    for slug, nom_ligue in LIGUES_ESPN_BUTEUR:
-        if nom_ligue not in filtre_actif:
-            continue
-        url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={date_iso}"
+    ligues_cibles = [(s, n) for s, n in LIGUES_ESPN_BUTEUR if n in filtre_actif]
+
+    def _fetch_ligue(item):
+        slug, nom_ligue = item
+        res_local = []
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-            with urllib.request.urlopen(req, timeout=5) as r:
-                data = json.loads(r.read().decode("utf-8"))
+            data = _espn_scoreboard_json(slug, date_iso, timeout=4.0)
             for ev in data.get("events", []):
-                comps = ev.get("competitions", [{}])[0].get("competitors", [])
-                home = next((c["team"]["displayName"] for c in comps if c.get("homeAway") == "home"), "")
-                away = next((c["team"]["displayName"] for c in comps if c.get("homeAway") == "away"), "")
+                compx = ev.get("competitions", [{}])[0].get("competitors", [])
+                home = next((c["team"]["displayName"] for c in compx if c.get("homeAway") == "home"), "")
+                away = next((c["team"]["displayName"] for c in compx if c.get("homeAway") == "away"), "")
                 dt_raw = ev.get("date", "")
                 heure_fr = ""
                 if dt_raw:
@@ -79,7 +93,7 @@ def recuperer_affiches_jour_espn(dt_cible: date, ligues_choisies: list = None) -
                     except Exception:
                         pass
                 if home and away:
-                    affiches.append({
+                    res_local.append({
                         "match": f"{home} - {away}",
                         "competition": nom_ligue,
                         "heure": heure_fr,
@@ -87,11 +101,17 @@ def recuperer_affiches_jour_espn(dt_cible: date, ligues_choisies: list = None) -
                         "slug": slug,
                     })
         except Exception:
-            continue
+            pass
+        return res_local
+
+    if ligues_cibles:
+        with ThreadPoolExecutor(max_workers=min(8, len(ligues_cibles))) as ex:
+            for lot in ex.map(_fetch_ligue, ligues_cibles):
+                affiches.extend(lot)
     return sorted(affiches, key=lambda x: x.get("heure") or "99:99")
 
 
-def recuperer_compos_espn_autonome(match_nom: str, dt_cible: date) -> dict | None:
+def recuperer_compos_espn_autonome(match_nom: str, dt_cible: date, competition_hint: str = "") -> dict | None:
     if hasattr(mb, "recuperer_compos_espn_auto"):
         try:
             return mb.recuperer_compos_espn_auto(match_nom, dt_cible)
@@ -102,12 +122,13 @@ def recuperer_compos_espn_autonome(match_nom: str, dt_cible: date) -> dict | Non
         return None
     h_n, a_n = mb.norm_txt(parties[0]), mb.norm_txt(parties[1])
     date_iso = dt_cible.strftime("%Y%m%d")
-    for slug, _ in LIGUES_ESPN_BUTEUR:
-        url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={date_iso}"
+    ligues_ordonnees = sorted(
+        LIGUES_ESPN_BUTEUR,
+        key=lambda item: 0 if competition_hint and item[1].lower() == competition_hint.strip().lower() else 1,
+    )
+    for slug, _ in ligues_ordonnees:
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-            with urllib.request.urlopen(req, timeout=4) as r:
-                data = json.loads(r.read().decode("utf-8"))
+            data = _espn_scoreboard_json(slug, date_iso, timeout=4.0)
             for ev in data.get("events", []):
                 comp = ev.get("competitions", [{}])[0]
                 comps = comp.get("competitors", [])
@@ -593,6 +614,23 @@ def sauver_json(path: str, data: dict):
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
+def _purger_anciens_matchs(d: dict, jours_max: int = 7) -> dict:
+    if not isinstance(d, dict) or len(d) <= 15:
+        return d
+    limite = (maintenant_fr() - timedelta(days=jours_max)).date()
+    propre = {}
+    for k, v in d.items():
+        dt_str = v.get("date", "") if isinstance(v, dict) else ""
+        if not dt_str and "|" in str(k):
+            dt_str = str(k).split("|", 1)[0].strip()
+        try:
+            if datetime.strptime(str(dt_str).strip(), "%d/%m/%Y").date() >= limite:
+                propre[k] = v
+        except Exception:
+            propre[k] = v
+    return propre
+
+
 def charger_analyses() -> dict: return charger_json(FICHIER_ANALYSES)
 def charger_live() -> dict: return charger_json(FICHIER_LIVE)
 def charger_cotes_combis() -> dict: return charger_json(FICHIER_COTES_COMBIS)
@@ -601,17 +639,23 @@ def charger_alertes_histo() -> dict: return charger_json(FICHIER_ALERTES_HISTO)
 
 
 def sauvegarder_analyse(cle: str, payload: dict):
-    toutes = charger_analyses()
+    toutes = _purger_anciens_matchs(charger_analyses())
     toutes[cle] = payload
     sauver_json(FICHIER_ANALYSES, toutes)
 
 
 def sauvegarder_live(cle: str, payload: dict):
-    tous = charger_live()
+    tous = _purger_anciens_matchs(charger_live())
     tous[cle] = payload
     sauver_json(FICHIER_LIVE, tous)
 
 
+def sauvegarder_live_lot(maj_dict: dict):
+    if not maj_dict:
+        return
+    tous = _purger_anciens_matchs(charger_live())
+    tous.update(maj_dict)
+    sauver_json(FICHIER_LIVE, tous)
 def sauvegarder_cotes_combis(d: dict):
     cur = charger_cotes_combis()
     cur.update(d)
@@ -1276,10 +1320,10 @@ def appliquer_verdict_compos_sur_analyse(val_analyse: dict, verdict_compo: dict)
     return nv
 
 
-def _extraire_stats_espn_live_match(match_nom: str, date_str: str) -> dict | None:
+def _extraire_stats_espn_live_match(match_nom: str, date_str: str, competition_hint: str = "") -> dict | None:
     try:
         dt_m = datetime.strptime(str(date_str).strip(), "%d/%m/%Y").date()
-        res_espn = recuperer_compos_espn_autonome(match_nom, dt_m)
+        res_espn = recuperer_compos_espn_autonome(match_nom, dt_m, competition_hint=competition_hint)
         if res_espn and res_espn.get("live_events"):
             return res_espn
     except Exception:
@@ -1345,7 +1389,9 @@ def recalculer_live_complet(val_analyse: dict, live_existant: dict | None, minut
     est_termine = bool((live_existant or {}).get("termine", False))
     buteurs_liste = list((live_existant or {}).get("buteurs_live_liste") or [])
 
-    espn_data = _extraire_stats_espn_live_match(val_analyse["match"], val_analyse["date"])
+    espn_data = _extraire_stats_espn_live_match(
+        val_analyse["match"], val_analyse["date"], competition_hint=val_analyse.get("competition", "")
+    )
     if espn_data:
         if minute_forcee is None and espn_data.get("minute_live"):
             m_cur = int(espn_data["minute_live"])
@@ -1381,9 +1427,24 @@ def recalculer_live_complet(val_analyse: dict, live_existant: dict | None, minut
         ts_dernier_tir = float(prev.get("Ts Dernier Tir") or 0.0)
         delta_10m = 0
 
-        if espn_data and espn_data.get("stats_joueurs_live"):
-            for k_e, st_e in espn_data["stats_joueurs_live"].items():
-                if mb.norm_txt(nom) in mb.norm_txt(k_e) or mb.norm_txt(k_e) in mb.norm_txt(nom):
+        def _meme_joueur(n_ref: str, n_espn: str) -> bool:
+        a, b = mb.norm_txt(n_ref), mb.norm_txt(n_espn)
+        if not a or not b:
+            return False
+        if a == b:
+            return True
+        pa, pb = a.split(), b.split()
+        if len(pa) >= 2 and len(pb) >= 2 and pa[-1] == pb[-1] and len(pa[-1]) >= 4:
+            return pa[0][0] == pb[0][0]
+        if len(pa) == 1 and len(pa[0]) >= 5 and pa[0] == pb[-1]:
+            return True
+        if len(pb) == 1 and len(pb[0]) >= 5 and pb[0] == pa[-1]:
+            return True
+        return False
+
+    if espn_data and espn_data.get("stats_joueurs_live"):
+        for k_e, st_e in espn_data["stats_joueurs_live"].items():
+            if _meme_joueur(nom, k_e):
                     old_t = tirs_tot
                     tirs_cad = max(tirs_cad, int(st_e.get("tirs_cadres", 0)))
                     tirs_tot = max(tirs_tot, int(st_e.get("tirs_totaux", 0)))
@@ -1422,7 +1483,7 @@ def recalculer_live_complet(val_analyse: dict, live_existant: dict | None, minut
 
         cote_reelle_api = 0.0
         for k_o, v_o in cotes_odds_live.items():
-            if mb.norm_txt(nom) in k_o or k_o in mb.norm_txt(nom):
+            if _meme_joueur(nom, k_o):
                 cote_reelle_api = v_o
                 break
         cote_live = round(cote_reelle_api, 2) if cote_reelle_api > 1.1 else round(max(1.35, cb_pm * (1.0 + max(0, m_cur - 15) * 0.011)), 2)
@@ -1463,8 +1524,16 @@ def executer_pilote_automatique_global(
     modele_ia: str = "gemini-4-hydrogen",
     audit_auto_actif: bool = True,
     odds_api_key: str = "",
-    max_audits_cycle: int = 3,
+    max_audits_cycle: int = 1,
 ) -> tuple[bool, list]:
+    cle_verrou = f"_pilote_lock_{date_cible_str}"
+    maintenant_ts = time.time()
+    dernier_run = float(st.session_state.get(cle_verrou, 0.0))
+    cache_key_aff = f"aff_auto_{date_cible_str}_{'_'.join(sorted(ligues_choisies))}"
+    if (maintenant_ts - dernier_run) < 30.0 and cache_key_aff in st.session_state:
+        return False, st.session_state.get(cache_key_aff, [])
+    st.session_state[cle_verrou] = maintenant_ts
+
     try:
         dt_cible = datetime.strptime(str(date_cible_str).strip(), "%d/%m/%Y").date()
     except Exception:
@@ -1472,10 +1541,9 @@ def executer_pilote_automatique_global(
 
     a_bouge = False
 
-    cache_key_aff = f"aff_auto_{date_cible_str}_{'_'.join(sorted(ligues_choisies))}"
     ts_last_scan = float(st.session_state.get(f"{cache_key_aff}_ts", 0.0))
     affiches = st.session_state.get(cache_key_aff)
-    if affiches is None or (time.time() - ts_last_scan) > 900:
+    if affiches is None or (time.time() - ts_last_scan) > 600:
         affiches = recuperer_affiches_jour_espn(dt_cible, ligues_choisies)
         st.session_state[cache_key_aff] = affiches
         st.session_state[f"{cache_key_aff}_ts"] = time.time()
@@ -1498,7 +1566,7 @@ def executer_pilote_automatique_global(
                 cle_m = f"{date_cible_str}|{af['match']}"
                 if cle_m in tous_a_cur:
                     continue
-                if cle_m in erreurs_session and (time.time() - float(erreurs_session[cle_m])) < 300:
+                if cle_m in erreurs_session and (time.time() - float(erreurs_session[cle_m])) < 900:
                     continue
                 try:
                     res_a = executer_audit_ia_match(
@@ -1513,34 +1581,59 @@ def executer_pilote_automatique_global(
                     erreurs_session[cle_m] = time.time()
 
     tous_l_cur = charger_live()
+    taches_h60 = []
+    taches_live = []
+
     for k_a, v_a in tous_a_cur.items():
         if v_a.get("date") != date_cible_str:
             continue
         if v_a.get("competition") not in filtre_l:
             continue
         st_code, _ = determiner_statut_match_auto(v_a["date"], v_a.get("heure", ""), tous_l_cur.get(k_a))
-        v_travail = v_a
-
-        if not (v_travail.get("resultat") or {}).get("mode_h60") and st_code in ("H60", "EN_COURS"):
-            comp_e = recuperer_compos_espn_autonome(v_travail["match"], dt_cible)
-            if comp_e and comp_e.get("compos_publiees"):
-                v_travail = appliquer_verdict_compos_sur_analyse(v_travail, comp_e)
-                sauvegarder_analyse(k_a, v_travail)
-                a_bouge = True
-
+        if not (v_a.get("resultat") or {}).get("mode_h60") and st_code in ("H60", "EN_COURS"):
+            taches_h60.append((k_a, v_a))
         if st_code in ("EN_COURS", "TERMINE") or k_a in tous_l_cur:
             lv_ancien = tous_l_cur.get(k_a)
-            if lv_ancien and lv_ancien.get("termine"):
-                continue
+            if not (lv_ancien and lv_ancien.get("termine")):
+                taches_live.append((k_a, v_a, lv_ancien))
+
+    if taches_h60:
+        def _job_h60(item):
+            k_a, v_a = item
+            comp_r = recuperer_compos_espn_autonome(
+                v_a["match"], dt_cible, competition_hint=v_a.get("competition", "")
+            )
+            if comp_r and comp_r.get("compos_publiees"):
+                return k_a, appliquer_verdict_compos_sur_analyse(v_a, comp_r)
+            return k_a, None
+
+        with ThreadPoolExecutor(max_workers=min(6, len(taches_h60))) as ex:
+            for k_a, v_maj in ex.map(_job_h60, taches_h60):
+                if v_maj is not None:
+                    tous_a_cur[k_a] = v_maj
+                    sauvegarder_analyse(k_a, v_maj)
+                    a_bouge = True
+
+    if taches_live:
+        def _job_live(item):
+            k_a, v_a, lv_ancien = item
+            v_travail = tous_a_cur.get(k_a, v_a)
             lv_nouveau = recalculer_live_complet(v_travail, lv_ancien, odds_api_key=odds_api_key)
-            sauvegarder_live(k_a, lv_nouveau)
-            if (
-                not lv_ancien
-                or lv_nouveau.get("minute") != lv_ancien.get("minute")
-                or lv_nouveau.get("score_dom") != lv_ancien.get("score_dom")
-                or lv_nouveau.get("score_ext") != lv_ancien.get("score_ext")
-            ):
-                a_bouge = True
+            return k_a, lv_ancien, lv_nouveau
+
+        lot_live_sauvegarde = {}
+        with ThreadPoolExecutor(max_workers=min(6, len(taches_live))) as ex:
+            for k_a, lv_ancien, lv_nouveau in ex.map(_job_live, taches_live):
+                lot_live_sauvegarde[k_a] = lv_nouveau
+                if (
+                    not lv_ancien
+                    or lv_nouveau.get("minute") != lv_ancien.get("minute")
+                    or lv_nouveau.get("score_dom") != lv_ancien.get("score_dom")
+                    or lv_nouveau.get("score_ext") != lv_ancien.get("score_ext")
+                ):
+                    a_bouge = True
+        if lot_live_sauvegarde:
+            sauvegarder_live_lot(lot_live_sauvegarde)
 
     return a_bouge, affiches
 
@@ -1820,15 +1913,19 @@ with st.sidebar:
         st.rerun()
 
 if pilote_auto_actif:
-    _, affiches_jour_auto = executer_pilote_automatique_global(
-        date_active,
-        ligues_choisies=ligues_choisies,
-        api_key=api_key,
-        modele_ia=modele_ia,
-        audit_auto_actif=audit_auto_actif,
-        odds_api_key=odds_api_key,
-        max_audits_cycle=2,
-    )
+    if not st.session_state.get("_premier_rendu_ok", False):
+        st.session_state["_premier_rendu_ok"] = True
+        affiches_jour_auto = st.session_state.get("affiches_auto_jour") or []
+    else:
+        _, affiches_jour_auto = executer_pilote_automatique_global(
+            date_active,
+            ligues_choisies=ligues_choisies,
+            api_key=api_key,
+            modele_ia=modele_ia,
+            audit_auto_actif=audit_auto_actif,
+            odds_api_key=odds_api_key,
+            max_audits_cycle=2,
+        )
 else:
     affiches_jour_auto = st.session_state.get("affiches_auto_jour") or []
 
