@@ -1442,66 +1442,66 @@ def recalculer_live_complet(val_analyse: dict, live_existant: dict | None, minut
                 return True
             return False
 
-    if espn_data and espn_data.get("stats_joueurs_live"):
-        for k_e, st_e in espn_data["stats_joueurs_live"].items():
-            if _meme_joueur(nom, k_e):
-                    old_t = tirs_tot
-                    tirs_cad = max(tirs_cad, int(st_e.get("tirs_cadres", 0)))
-                    tirs_tot = max(tirs_tot, int(st_e.get("tirs_totaux", 0)))
-                    buts_l = max(buts_l, int(st_e.get("buts", 0)))
-                    passes_l = max(passes_l, int(st_e.get("passes_d", 0)))
-                    cj_l = max(cj_l, int(st_e.get("cartons_jaunes", 0)))
-                    remplace_l = remplace_l or bool(st_e.get("remplace", False))
-                    if tirs_tot > old_t:
-                        delta_10m = tirs_tot - old_t
-                        ts_dernier_tir = now_ts
-
-        if ts_dernier_tir > 0 and (now_ts - ts_dernier_tir) <= DUREE_MEMOIRE_TIR_SEC:
-            delta_10m = max(delta_10m, 1)
-
-        bonus = 0.0
-        if tirs_cad >= 2: bonus += 5.5
-        elif tirs_cad == 1: bonus += 2.5
-        if tirs_tot >= 4: bonus += 2.0
-        if "siège" in faits.lower(): bonus += 3.5
-        if "rouge" in faits.lower(): bonus += 7.0
-        if abs(sd - se) == 1 and m_cur >= 50: bonus += 5.5
-        if "super-sub" in str(j.get("Contexte", "")).lower() and m_cur >= 46: bonus += 4.5
-        if est_over: bonus += 2.0
-        if pen_taker: bonus += 2.0
-
-        malus = 0.0
-        if m_cur > 70: malus += (m_cur - 70) * 0.85
-        elif m_cur > 55: malus += (m_cur - 55) * 0.35
-        elif m_cur > 35: malus += (m_cur - 35) * 0.15
-        if cj_l >= 1 and 38 <= m_cur <= 74: malus += 6.5
-
-        sc_live = round(max(1.0, min(99.5, sc_base + bonus - malus)), 1)
-        cle_j = f"{val_analyse['date']}|{val_analyse['match']}|{nom}"
-        cb_pm, _, _ = _lire_cotes_joueur(cotes_mem.get(cle_j) or {})
-        cb_pm = cb_pm or float(j.get("Cote Buteur") or 2.40)
-
-        cote_reelle_api = 0.0
-        for k_o, v_o in cotes_odds_live.items():
-            if _meme_joueur(nom, k_o):
-                cote_reelle_api = v_o
-                break
-        cote_live = round(cote_reelle_api, 2) if cote_reelle_api > 1.1 else round(max(1.35, cb_pm * (1.0 + max(0, m_cur - 15) * 0.011)), 2)
-
-        row_j = {
-            "Joueur": nom, "Équipe": j["Équipe"], "Score Pré-Match": sc_base, "Score Live": sc_live,
-            "Évolution": round(sc_live - sc_base, 1), "Créativité xA": crea_xa,
-            "Cote Buteur": cb_pm, "Cote Buteur Live": cote_live,
-            "Tirs Cadrés": tirs_cad, "Tirs Totaux": tirs_tot, "Delta Tirs 10m": delta_10m,
-            "Ts Dernier Tir": ts_dernier_tir,
-            "Buts Live": buts_l, "Passes D Live": passes_l, "Cartons Jaunes": cj_l,
-            "Remplacé": remplace_l,
-            "Match Ouvert": est_over, "Penalty Taker": pen_taker,
-            "Contexte": j.get("Contexte", ""),
-        }
-        tier_r, _, m_cons = evaluer_2_radars_live(row_j, m_cur, sd, se, faits, val_analyse["match"])
-        row_j["Conseil Live"] = "🔄 Remplacé" if remplace_l else (f"[{tier_r}] {m_cons}" if tier_r else "⏸ Observation")
-        live_rows.append(row_j)
+        if espn_data and espn_data.get("stats_joueurs_live"):
+            for k_e, st_e in espn_data["stats_joueurs_live"].items():
+                if _meme_joueur(nom, k_e):
+                        old_t = tirs_tot
+                        tirs_cad = max(tirs_cad, int(st_e.get("tirs_cadres", 0)))
+                        tirs_tot = max(tirs_tot, int(st_e.get("tirs_totaux", 0)))
+                        buts_l = max(buts_l, int(st_e.get("buts", 0)))
+                        passes_l = max(passes_l, int(st_e.get("passes_d", 0)))
+                        cj_l = max(cj_l, int(st_e.get("cartons_jaunes", 0)))
+                        remplace_l = remplace_l or bool(st_e.get("remplace", False))
+                        if tirs_tot > old_t:
+                            delta_10m = tirs_tot - old_t
+                            ts_dernier_tir = now_ts
+    
+            if ts_dernier_tir > 0 and (now_ts - ts_dernier_tir) <= DUREE_MEMOIRE_TIR_SEC:
+                delta_10m = max(delta_10m, 1)
+    
+            bonus = 0.0
+            if tirs_cad >= 2: bonus += 5.5
+            elif tirs_cad == 1: bonus += 2.5
+            if tirs_tot >= 4: bonus += 2.0
+            if "siège" in faits.lower(): bonus += 3.5
+            if "rouge" in faits.lower(): bonus += 7.0
+            if abs(sd - se) == 1 and m_cur >= 50: bonus += 5.5
+            if "super-sub" in str(j.get("Contexte", "")).lower() and m_cur >= 46: bonus += 4.5
+            if est_over: bonus += 2.0
+            if pen_taker: bonus += 2.0
+    
+            malus = 0.0
+            if m_cur > 70: malus += (m_cur - 70) * 0.85
+            elif m_cur > 55: malus += (m_cur - 55) * 0.35
+            elif m_cur > 35: malus += (m_cur - 35) * 0.15
+            if cj_l >= 1 and 38 <= m_cur <= 74: malus += 6.5
+    
+            sc_live = round(max(1.0, min(99.5, sc_base + bonus - malus)), 1)
+            cle_j = f"{val_analyse['date']}|{val_analyse['match']}|{nom}"
+            cb_pm, _, _ = _lire_cotes_joueur(cotes_mem.get(cle_j) or {})
+            cb_pm = cb_pm or float(j.get("Cote Buteur") or 2.40)
+    
+            cote_reelle_api = 0.0
+            for k_o, v_o in cotes_odds_live.items():
+                if _meme_joueur(nom, k_o):
+                    cote_reelle_api = v_o
+                    break
+            cote_live = round(cote_reelle_api, 2) if cote_reelle_api > 1.1 else round(max(1.35, cb_pm * (1.0 + max(0, m_cur - 15) * 0.011)), 2)
+    
+            row_j = {
+                "Joueur": nom, "Équipe": j["Équipe"], "Score Pré-Match": sc_base, "Score Live": sc_live,
+                "Évolution": round(sc_live - sc_base, 1), "Créativité xA": crea_xa,
+                "Cote Buteur": cb_pm, "Cote Buteur Live": cote_live,
+                "Tirs Cadrés": tirs_cad, "Tirs Totaux": tirs_tot, "Delta Tirs 10m": delta_10m,
+                "Ts Dernier Tir": ts_dernier_tir,
+                "Buts Live": buts_l, "Passes D Live": passes_l, "Cartons Jaunes": cj_l,
+                "Remplacé": remplace_l,
+                "Match Ouvert": est_over, "Penalty Taker": pen_taker,
+                "Contexte": j.get("Contexte", ""),
+            }
+            tier_r, _, m_cons = evaluer_2_radars_live(row_j, m_cur, sd, se, faits, val_analyse["match"])
+            row_j["Conseil Live"] = "🔄 Remplacé" if remplace_l else (f"[{tier_r}] {m_cons}" if tier_r else "⏸ Observation")
+            live_rows.append(row_j)
 
     live_rows.sort(key=lambda x: x["Score Live"], reverse=True)
     return {
