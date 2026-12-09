@@ -998,7 +998,7 @@ def executer_pilote_automatique_global(
     date_cible_str: str,
     ligues_choisies: list,
     api_key: str = "",
-    modele_ia: str = "gemini-2.5-flash",
+    modele_ia: str = "gemini-3.5-flash-lite",
     audit_auto_actif: bool = True,
     odds_api_key: str = "",
     max_audits_cycle: int = 1,
@@ -1388,7 +1388,7 @@ with st.sidebar:
     odds_api_key = st.text_input("Clé The Odds API (cotes FR ANJ)", value=cfg.get("odds_api_key", ""), type="password")
     github_token = st.text_input("GitHub Token (persistance cloud)", value=cfg.get("github_token", ""), type="password")
     github_repo = st.text_input("Dépôt GitHub (pseudo/repo)", value=cfg.get("github_repo", ""), placeholder="ex: monpseudo/buteur-quant")
-    modele_ia = st.selectbox("Modèle IA (économique par défaut)", ["gemini-2.5-flash", "gemini-2.5-pro"], index=0)
+    modele_ia = st.selectbox("Modèle IA (économique par défaut)", ["gemini-3.5-flash-lite", "gemini-2.5-pro"], index=0)
 
     if st.button("💾 Enregistrer ma config", use_container_width=True):
         sauvegarder_config(api_key, odds_api_key, ntfy_topic, github_token, github_repo, ligues_choisies, audit_auto_actif)
