@@ -430,7 +430,12 @@ def basculer_jeu_joue(jeu_id: str, actif: bool, payload: dict = None):
 
 
 def get_gemini_client(key: str):
-    return genai.Client(api_key=key.strip()) if (key and key.strip()) else None
+    if not key or not key.strip():
+        return None
+    k = key.strip()
+    if k.startswith("AQ."):
+        return genai.Client(vertexai=True, api_key=k)
+    return genai.Client(api_key=k)
 
 
 def extraire_json_propre(texte: str) -> dict:
