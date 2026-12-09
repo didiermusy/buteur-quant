@@ -1,0 +1,30 @@
+{
+  "09/12/2026|Borussia Dortmund - Internazionale|Felix Nmecha": {
+    "sig": "09/12/2026|Borussia Dortmund - Internazionale|Felix Nmecha",
+    "date": "09/12/2026",
+    "competition": "Ligue des Champions",
+    "match": "Borussia Dortmund - Internazionale",
+    "joueur": "Felix Nmecha",
+    "equipe": "Borussia Dortmund",
+    "radar_tier": "++",
+    "tier_initial": "++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 1 tir cadré / 2 tirs",
+      "🔥 Favori mené au score (0-1) — Cote remontée",
+      "🔥 Match Ouvert (Over)"
+    ],
+    "score_live_initial": 93.9,
+    "score_pm": 84.2,
+    "cote_alerte": 5.44,
+    "minute_alerte": 56,
+    "score_match_alerte": "0 - 1",
+    "ts_debut": 1796851123.203469,
+    "heure_debut": "22:18",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": false
+  }
+}
