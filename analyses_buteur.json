@@ -1925,7 +1925,7 @@
         "nom": "Florian Thauvin",
         "equipe": "Lens",
         "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 2.8,
         "cote_decisif": 1.95,
         "cote_passeur": 3.8,
@@ -2061,7 +2061,7 @@
         "nom": "Jens Petter Hauge",
         "equipe": "Bodo/Glimt",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.1,
         "cote_decisif": 2.1,
         "cote_passeur": 3.6,
@@ -2095,7 +2095,7 @@
         "nom": "Andreas Helmersen",
         "equipe": "Bodo/Glimt",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.9,
         "cote_decisif": 2.0,
         "cote_passeur": 4.5,
@@ -2163,7 +2163,7 @@
         "nom": "Ulrik Saltnes",
         "equipe": "Bodo/Glimt",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 4.0,
         "cote_decisif": 2.7,
         "cote_passeur": 4.0,
@@ -2205,32 +2205,32 @@
       "match": "Lens - Bodo/Glimt",
       "competition": "Ligue des Champions",
       "date": "09/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
-        {
-          "Joueur": "Andreas Helmersen",
-          "Équipe": "Bodo/Glimt",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 93.6,
-          "Score Décisif": 88.0,
-          "Cote Buteur": 2.9,
-          "Cote Décisif": 2.0,
-          "Contexte": "🎯 PEN • 🔥 OVER — Buteur en grande forme, opportuniste face à l'arrière-garde lensoise en difficulté.",
-          "Rang": 1
-        },
         {
           "Joueur": "Jens Petter Hauge",
           "Équipe": "Bodo/Glimt",
           "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 87.6,
-          "Score Décisif": 90.7,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 89.1,
+          "Score Décisif": 92.2,
           "Cote Buteur": 3.1,
           "Cote Décisif": 2.1,
           "Contexte": "🔥 OVER — Principal danger offensif norvégien, percussion constante face à une défense perméable.",
+          "Rang": 1
+        },
+        {
+          "Joueur": "Florian Thauvin",
+          "Équipe": "Lens",
+          "Poste": "AD",
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 86.1,
+          "Score Décisif": 94.3,
+          "Cote Buteur": 2.8,
+          "Cote Décisif": 1.95,
+          "Contexte": "🎯 PEN • 📐 CPA • 🔥 OVER — Leader technique et tireur de penalty, fort volume de passes clés.",
           "Rang": 2
         },
         {
@@ -2247,19 +2247,6 @@
           "Rang": 3
         },
         {
-          "Joueur": "Florian Thauvin",
-          "Équipe": "Lens",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 84.6,
-          "Score Décisif": 92.8,
-          "Cote Buteur": 2.8,
-          "Cote Décisif": 1.95,
-          "Contexte": "🎯 PEN • 📐 CPA • 🔥 OVER — Leader technique et tireur de penalty, fort volume de passes clés.",
-          "Rang": 4
-        },
-        {
           "Joueur": "Philip Zinckernagel",
           "Équipe": "Bodo/Glimt",
           "Poste": "AD",
@@ -2270,20 +2257,7 @@
           "Cote Buteur": 3.4,
           "Cote Décisif": 2.25,
           "Contexte": "📐 CPA • 🔥 OVER — Créateur clé sur le flanc droit, excellent pour alimenter ses attaquants.",
-          "Rang": 5
-        },
-        {
-          "Joueur": "Ulrik Saltnes",
-          "Équipe": "Bodo/Glimt",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 84.2,
-          "Score Décisif": 88.5,
-          "Cote Buteur": 4.0,
-          "Cote Décisif": 2.7,
-          "Contexte": "🔥 OVER — Maître à jouer au milieu, opportunités régulières de passes décisives en transition.",
-          "Rang": 6
+          "Rang": 4
         },
         {
           "Joueur": "Abdukodir Khusanov",
@@ -2296,7 +2270,20 @@
           "Cote Buteur": 3.2,
           "Cote Décisif": 2.2,
           "Contexte": "🔥 OVER",
-          "Rang": 7
+          "Rang": 5
+        },
+        {
+          "Joueur": "Andreas Helmersen",
+          "Équipe": "Bodo/Glimt",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 79.6,
+          "Score Décisif": 76.0,
+          "Cote Buteur": 2.9,
+          "Cote Décisif": 2.0,
+          "Contexte": "🎯 PEN • 🔥 OVER — Buteur en grande forme, opportuniste face à l'arrière-garde lensoise en difficulté.",
+          "Rang": 6
         },
         {
           "Joueur": "Adrien Thomasson",
@@ -2309,13 +2296,26 @@
           "Cote Buteur": 3.6,
           "Cote Décisif": 2.4,
           "Contexte": "📐 CPA • 🔥 OVER — Volume de jeu important au milieu et projections dans les 30 derniers mètres.",
+          "Rang": 7
+        },
+        {
+          "Joueur": "Ulrik Saltnes",
+          "Équipe": "Bodo/Glimt",
+          "Poste": "MOC",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 70.2,
+          "Score Décisif": 76.5,
+          "Cote Buteur": 4.0,
+          "Cote Décisif": 2.7,
+          "Contexte": "🔥 OVER — Maître à jouer au milieu, opportunités régulières de passes décisives en transition.",
           "Rang": 8
         }
       ],
-      "source_compo": "Analyses statistiques et compositions probables (Presses / UEFA)",
+      "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "18:43"
+    "maj": "20:14"
   },
   "09/12/2026|Liverpool - FC Porto": {
     "match": "Liverpool - FC Porto",
