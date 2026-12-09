@@ -1,13 +1,19 @@
 import os
 import re
+import json
 import time
-from datetime import datetime
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
+
+from google import genai
+from google.genai import types
 import moteur_buteur as mb
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 FICHIER_CONFIG = os.path.join(BASE_DIR, "config_buteur.json")
 FICHIER_ANALYSES = os.path.join(BASE_DIR, "analyses_buteur.json")
 FICHIER_LIVE = os.path.join(BASE_DIR, "live_buteur.json")
+FICHIER_COTES_COMBIS = os.path.join(BASE_DIR, "cotes_combis_buteur.json")
 FICHIER_HISTO = os.path.join(BASE_DIR, "alertes_radar_histo.json")
 FICHIER_BILAN = os.path.join(BASE_DIR, "bilan_lives.json")
 
@@ -22,6 +28,150 @@ def _parse_dt(date_str: str, heure_str: str):
         )
     except Exception:
         return None
+
+
+def _extraire_json_propre(texte: str) -> dict:
+    m = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", texte, re.DOTALL)
+    brut = m.group(1) if m else texte
+    d, f = brut.find("{"), brut.rfind("}")
+    if d != -1 and f != -1:
+        brut = brut[d:f + 1]
+    return json.loads(brut)
+
+
+def _recuperer_affiches_jour_espn(dt_cible: date, ligues_choisies: list) -> list:
+    date_iso = dt_cible.strftime("%Y%m%d")
+    affiches = []
+    filtre_actif = set(ligues_choisies) if ligues_choisies else set(mb.TOUS_NOMS_LIGUES)
+    for slug, nom_ligue in mb.LIGUES_ESPN_BUTEUR:
+        if nom_ligue not in filtre_actif:
+            continue
+        try:
+            data = mb.espn_scoreboard_json(slug, date_iso, timeout=4.0)
+            for ev in data.get("events", []):
+                compx = ev.get("competitions", [{}])[0].get("competitors", [])
+                home = next((c["team"]["displayName"] for c in compx if c.get("homeAway") == "home"), "")
+                away = next((c["team"]["displayName"] for c in compx if c.get("homeAway") == "away"), "")
+                dt_raw = ev.get("date", "")
+                heure_fr = ""
+                if dt_raw:
+                    try:
+                        dt_utc = datetime.strptime(dt_raw[:16], "%Y-%m-%dT%H:%M").replace(tzinfo=ZoneInfo("UTC"))
+                        heure_fr = dt_utc.astimezone(ZoneInfo("Europe/Paris")).strftime("%H:%M")
+                    except Exception:
+                        pass
+                if home and away:
+                    affiches.append({
+                        "match": f"{home} - {away}",
+                        "competition": nom_ligue,
+                        "heure": heure_fr,
+                    })
+        except Exception:
+            continue
+    return sorted(affiches, key=lambda x: x.get("heure") or "99:99")
+
+
+def _auditer_match_autonome(client, modele: str, match_nom: str, competition: str, date_str: str, heure_str: str) -> dict:
+    prompt = f"""
+Agis comme un analyste quantitatif senior spécialisé dans la prédiction de buteurs et passeurs décisifs au football.
+Recherche sur le web les données réelles à jour (cotes françaises ANJ / Winamax / Betclic / Unibet) pour :
+- Match : {match_nom} ({competition}) — Date : {date_str} à {heure_str}
+- Mode : PRÉ-MATCH
+
+Analyse les 8 à 10 joueurs offensifs majeurs des deux équipes. Vérifie impérativement les blessés, suspendus et compositions probables ou officielles.
+Renseigne également le contexte du match :
+- "match_ouvert_over": true si match à fort potentiel de buts (Over 2,5 / 3,5 attendu, défenses perméables, rythme élevé)
+- "match_ferme_under": true si match fermé/tactique à faible score attendu (Under 2,5)
+- "domicile_favori": true si l'équipe à domicile est nettement favorite à marquer plusieurs buts
+
+Réponds UNIQUEMENT en JSON strict :
+{{
+  "compos_officielles_trouvees": false,
+  "source_compo": "Source",
+  "contexte_match": {{
+    "match_ouvert_over": true,
+    "match_ferme_under": false,
+    "domicile_favori": true,
+    "arbitre_strict_penalties": false,
+    "meteo_difficile": false
+  }},
+  "joueurs": [
+    {{
+      "nom": "Nom",
+      "equipe": "Équipe",
+      "poste": "BU / AG / AD / MOC",
+      "statut_compo": "TITULAIRE PROBABLE",
+      "cote_winamax": 2.45,
+      "cote_decisif": 1.72,
+      "cote_passeur": 4.20,
+      "notes": {{
+        "tirs_surface": 8.4,
+        "xg_90": 8.2,
+        "duel_defensif": 7.8,
+        "minutes_attendues": 9.0,
+        "forme_recente": 8.5,
+        "tirs_cadres_90": 8.1,
+        "creativite_xa": 7.6,
+        "passes_cles": 7.5,
+        "qualite_service": 8.0,
+        "importance_match": 8.5,
+        "historique_adversaire": 7.5,
+        "momentum_equipe": 8.4
+      }},
+      "flags": {{
+        "penalty_taker": true,
+        "cpa_taker": false,
+        "super_sub": false,
+        "domicile_favori": true,
+        "jeu_aerien_fort": false,
+        "gardien_adverse_fragile": false,
+        "fatigue_europe": false,
+        "retour_blessure": false
+      }},
+      "justification_courte": "Synthèse chiffrée en 1 ligne"
+    }}
+  ]
+}}
+"""
+    resp = client.models.generate_content(
+        model=modele,
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            tools=[types.Tool(google_search=types.GoogleSearch())],
+            temperature=0.0,
+            seed=42,
+        ),
+    )
+    data = _extraire_json_propre(resp.text)
+    compos_ok = bool(data.get("compos_officielles_trouvees", False))
+    ctx = data.get("contexte_match") or {}
+    joueurs_bruts = data.get("joueurs") or []
+
+    res_calc = mb.analyser_match_buteurs(
+        match_nom=match_nom, competition=competition, date_match=date_str,
+        joueurs_bruts=joueurs_bruts, contexte_match=ctx, mode_h60=compos_ok,
+    )
+    res_calc["source_compo"] = data.get("source_compo", "")
+    res_calc["heure"] = heure_str
+
+    cotes_mem = mb.charger_json_local(FICHIER_COTES_COMBIS)
+    a_maj_cotes = False
+    for jb in joueurs_bruts:
+        nom_j = str(jb.get("nom", "")).strip()
+        cb = float(jb.get("cote_winamax") or 0.0)
+        cd = float(jb.get("cote_decisif") or 0.0)
+        cp = float(jb.get("cote_passeur") or 0.0)
+        if nom_j and (cb >= 1.15 or cd >= 1.13 or cp >= 1.50):
+            cotes_mem[f"{date_str}|{match_nom}|{nom_j}"] = {"buteur": cb, "decisif": cd, "passeur": cp}
+            a_maj_cotes = True
+    if a_maj_cotes:
+        mb.sauver_json_local(FICHIER_COTES_COMBIS, cotes_mem)
+
+    return {
+        "match": match_nom, "competition": competition, "date": date_str, "heure": heure_str,
+        "joueurs_bruts": joueurs_bruts, "contexte_match": ctx, "resultat": res_calc,
+        "maj": mb.maintenant_fr().strftime("%H:%M"),
+    }
 
 
 def _recalculer_match_live(val_analyse: dict, live_existant: dict | None) -> dict:
@@ -172,10 +322,12 @@ def _recalculer_match_live(val_analyse: dict, live_existant: dict | None) -> dic
     }
 
 
-def executer_cycle_autonome():
+def executer_cycle_autonome(auditer_nouveaux: bool = True):
     cfg = mb.charger_json_local(FICHIER_CONFIG)
     ntfy_topic = os.environ.get("NTFY_TOPIC") or cfg.get("ntfy_topic", "")
-    ligues = cfg.get("ligues_choisies") or mb.TOUS_NOMS_LIGUES
+    gemini_key = os.environ.get("GEMINI_API_KEY") or cfg.get("api_key", "")
+    ligues_def = ["Ligue 1", "Premier League", "La Liga", "Serie A", "Bundesliga", "Ligue des Champions"]
+    ligues = cfg.get("ligues_choisies") or ligues_def
 
     now_fr = mb.maintenant_fr()
     date_str = now_fr.strftime("%d/%m/%Y")
@@ -185,13 +337,35 @@ def executer_cycle_autonome():
     tous_l = mb.charger_json_local(FICHIER_LIVE)
     a_bouge = False
 
+    # 1. Audit pré-match 100 % autonome des matchs du jour manquants (max 3 par cycle cron)
+    if auditer_nouveaux and gemini_key:
+        affiches = _recuperer_affiches_jour_espn(dt_cible, ligues)
+        cli = genai.Client(api_key=gemini_key.strip())
+        nb_aud = 0
+        for af in affiches:
+            if nb_aud >= 3:
+                break
+            cle_m = f"{date_str}|{af['match']}"
+            if cle_m in tous_a:
+                continue
+            try:
+                res_a = _auditer_match_autonome(
+                    cli, "gemini-3.5-flash-lite", af["match"], af["competition"], date_str, af.get("heure", "")
+                )
+                tous_a[cle_m] = res_a
+                a_bouge = True
+                nb_aud += 1
+                print(f"[AUTO-AUDIT] {af['match']} audite avec succes.")
+            except Exception as e:
+                print(f"[AUTO-AUDIT ERREUR] {af['match']}: {e}")
+
+    # 2. Mise à jour H-60 & Scan Direct Live
     for k_a, v_a in list(tous_a.items()):
         if v_a.get("date") != date_str:
             continue
         dt_ko = _parse_dt(v_a["date"], v_a.get("heure", ""))
         diff_min = ((now_fr - dt_ko).total_seconds() / 60.0) if dt_ko else 0.0
 
-        # Mise à jour auto H-60
         if not (v_a.get("resultat") or {}).get("mode_h60") and -75 <= diff_min <= 120:
             comp_r = mb.recuperer_compos_espn_auto(v_a["match"], dt_cible, v_a.get("competition", ""))
             if comp_r and comp_r.get("compos_publiees"):
@@ -199,7 +373,6 @@ def executer_cycle_autonome():
                 tous_a[k_a] = v_a
                 a_bouge = True
 
-        # Scan direct + double vérification post-match (+15 min pour passes décisives)
         lv_prev = tous_l.get(k_a)
         ts_fin = float((lv_prev or {}).get("ts_termine") or 0.0)
         en_fenetre_live = (-5 <= diff_min <= 165) or (lv_prev and not lv_prev.get("termine"))
@@ -226,8 +399,7 @@ def executer_cycle_autonome():
 
 
 if __name__ == "__main__":
-    # Boucle de 2 passages espacés de 28 secondes dans un même job cron GitHub Actions
     for i in range(2):
-        executer_cycle_autonome()
+        executer_cycle_autonome(auditer_nouveaux=(i == 0))
         if i == 0:
             time.sleep(28)
