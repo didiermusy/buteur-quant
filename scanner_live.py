@@ -87,7 +87,7 @@ def _recalculer_match_live(val_analyse: dict, live_existant: dict | None) -> dic
                 buts_l = max(buts_l, int(st_e.get("buts", 0)))
                 passes_l = max(passes_l, int(st_e.get("passes_d", 0)))
                 cj_l = max(cj_l, int(st_e.get("cartons_jaunes", 0)))
-                remplace_l = remplace_l or bool(st_e.get("remplace", False))
+                remplace_l = bool(st_e.get("remplace", False))
                 if tirs_tot > old_t:
                     delta_10m = tirs_tot - old_t
                     ts_dernier_tir = now_ts
