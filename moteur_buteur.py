@@ -368,11 +368,13 @@ def recuperer_compos_espn_auto(match_nom: str, dt_cible: date, competition_hint:
 
                     tits, remps = [], []
                     stats_j = {}
+                    roster_present = False
                     for r_team in sum_data.get("rosters", []):
                         for ent in r_team.get("roster", []):
                             nm_p = (ent.get("athlete") or {}).get("displayName", "")
                             if not nm_p:
                                 continue
+                            roster_present = True
                             if ent.get("starter"):
                                 tits.append(nm_p)
                             else:
@@ -384,7 +386,7 @@ def recuperer_compos_espn_auto(match_nom: str, dt_cible: date, competition_hint:
                                 "tirs_cadres": int(float(st_map.get("shotsontarget") or 0)),
                                 "tirs_totaux": int(float(st_map.get("totalshots") or 0)),
                                 "cartons_jaunes": int(float(st_map.get("yellowcards") or 0)),
-                                "remplace": bool(ent.get("subbedOut", False)),
+                                "remplace": bool(ent.get("subbedOut") is True),
                             }
 
                     buteurs_chronologie = []
@@ -393,12 +395,20 @@ def recuperer_compos_espn_auto(match_nom: str, dt_cible: date, competition_hint:
                         txt_d = str((det.get("type") or {}).get("text", "")).lower()
                         clk_d = str((det.get("clock") or {}).get("displayValue", "")).strip()
                         aths = det.get("athletesInvolved") or det.get("participants") or []
-                        if "substitution" in txt_d and len(aths) >= 2:
-                            ath_out = aths[-1].get("athlete") if isinstance(aths[-1].get("athlete"), dict) else aths[-1]
-                            nm_sorti = (ath_out or {}).get("displayName", "")
+
+                        # Détection fiable du joueur réellement sorti uniquement si le roster n'a pas déjà tranché
+                        if "substitution" in txt_d and aths and not roster_present:
+                            nm_sorti = ""
+                            for raw_s in aths:
+                                role_s = str(raw_s.get("role") or (raw_s.get("type") or {}).get("text") or "").lower()
+                                if "out" in role_s or "off" in role_s:
+                                    ath_o = raw_s.get("athlete") if isinstance(raw_s.get("athlete"), dict) else raw_s
+                                    nm_sorti = (ath_o or {}).get("displayName", "")
+                                    break
                             if nm_sorti:
                                 stats_j.setdefault(nm_sorti, {"buts": 0, "passes_d": 0, "tirs_cadres": 0, "tirs_totaux": 0, "cartons_jaunes": 0, "remplace": True})
                                 stats_j[nm_sorti]["remplace"] = True
+
                         for idx_a, raw_a in enumerate(aths):
                             ath = raw_a.get("athlete") if isinstance(raw_a.get("athlete"), dict) else raw_a
                             nm_a = (ath or {}).get("displayName", "")
