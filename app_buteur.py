@@ -674,7 +674,7 @@ def render_section(titre: str, sous_titre: str = "", dot_color: str = "#38bdf8")
 
 
 # =====================================================================
-# 3. MOTEUR IA (GEMINI 2.5 FLASH PAR DÉFAUT — MISSION 1)
+# 3. MOTEUR IA (GEMINI 3.5 FLASH-LITE PAR DÉFAUT — MISSION 1)
 # =====================================================================
 def executer_audit_ia_match(client, modele: str, match_nom: str, competition: str, date_str: str, heure_str: str, forcer_h60: bool = False) -> dict:
     prompt = f"""
@@ -914,7 +914,7 @@ def recalculer_live_complet(val_analyse: dict, live_existant: dict | None, odds_
                 buts_l = max(buts_l, int(st_e.get("buts", 0)))
                 passes_l = max(passes_l, int(st_e.get("passes_d", 0)))
                 cj_l = max(cj_l, int(st_e.get("cartons_jaunes", 0)))
-                remplace_l = remplace_l or bool(st_e.get("remplace", False))
+                remplace_l = bool(st_e.get("remplace", False))
                 if tirs_tot > old_t:
                     delta_10m = tirs_tot - old_t
                     ts_dernier_tir = now_ts
@@ -1454,7 +1454,7 @@ chip_bilan = f'<span class="status-chip">📊 Bilan {nb_bilan_g}✅ / {nb_bilan_
 
 st.markdown(
     f'<div class="top-bar"><div><div class="top-bar-title">⚽ BUTEUR_QUANT PRO</div>'
-    f'<div class="top-bar-sub">Gemini 2.5 Flash • Scan Autonome • Anti-Rafale 4 Verrous • Bilan &amp; ROI Auto</div></div>'
+    f'<div class="top-bar-sub">Gemini 3.5 Flash-Lite • Scan Autonome • Anti-Rafale 4 Verrous • Bilan &amp; ROI Auto</div></div>'
     f'<div><span class="status-chip">📅 {_esc(date_active)}</span>{chip_pilote}{chip_gh}{chip_ppp}{chip_pp}{chip_bilan}</div></div>',
     unsafe_allow_html=True,
 )
@@ -1755,7 +1755,7 @@ elif ong == "TICKETS":
 
 
 # =====================================================================
-# ONGLET 3 : PROGRAMME & AUDITS PRÉ-MATCH (GEMINI 2.5 FLASH)
+# ONGLET 3 : PROGRAMME & AUDITS PRÉ-MATCH (GEMINI 3.5 FLASH-LITE)
 # =====================================================================
 elif ong == "PREMATCH":
     affiches_dispo = affiches_jour_auto or []
