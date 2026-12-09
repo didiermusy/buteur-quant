@@ -1,6 +1,6 @@
 name: Radar Live Buteur Autonome
 on:
-  schedule: [{ cron: '*/5 11-23 * * *' }]
+  schedule: [{ cron: '*/20 11-23 * * *' }]
   workflow_dispatch: {}
 permissions:
   contents: write
