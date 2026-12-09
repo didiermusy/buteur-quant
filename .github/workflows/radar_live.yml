@@ -1,16 +1,36 @@
 name: Radar Live Buteur Autonome
 on:
-  schedule: [{ cron: '*/20 11-23 * * *' }]
+  schedule:
+    - cron: '*/20 11-23 * * *'
   workflow_dispatch: {}
+
 permissions:
   contents: write
+
 jobs:
   scan-live:
     runs-on: ubuntu-latest
     steps:
-      [
-        { name: "Récupération du dépôt", uses: "actions/checkout@v4" },
-        { name: "Configuration Python", uses: "actions/setup-python@v5", with: { python-version: "3.11" } },
-        { name: "Exécution du scanner autonome (cycle 28s)", env: { NTFY_TOPIC: "${{ secrets.NTFY_TOPIC }}" }, run: "python scanner_live.py" },
-        { name: "Sauvegarde automatique des résultats et du bilan", run: "git config user.name 'ButeurQuant Bot' && git config user.email 'bot@buteurquant.local' && git add analyses_buteur.json live_buteur.json alertes_radar_histo.json bilan_lives.json 2>/dev/null || true && (git diff --cached --quiet || (git commit -m 'chore(live): sync radar & bilan' && (git pull --rebase origin main || true) && git push))" }
-      ]
+      - name: Récupération du dépôt
+        uses: actions/checkout@v4
+
+      - name: Configuration Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Installation dépendances
+        run: pip install google-genai tzdata
+
+      - name: Exécution du scanner autonome (cycle 28s)
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scanner_live.py
+
+      - name: Sauvegarde automatique des résultats et du bilan
+        run: |
+          git config user.name 'ButeurQuant Bot'
+          git config user.email 'bot@buteurquant.local'
+          git add analyses_buteur.json live_buteur.json cotes_combis_buteur.json alertes_radar_histo.json bilan_lives.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "chore(live): auto-scan radar & bilan" && git push)
