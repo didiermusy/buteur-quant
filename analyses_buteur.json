@@ -9752,7 +9752,7 @@
         "nom": "Charles De Ketelaere",
         "equipe": "Atalanta",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 2.75,
         "cote_decisif": 1.85,
         "cote_passeur": 2.8,
@@ -9786,7 +9786,7 @@
         "nom": "Lazar Samardžić",
         "equipe": "Atalanta",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 3.1,
         "cote_decisif": 2.1,
         "cote_passeur": 3.2,
@@ -9820,7 +9820,7 @@
         "nom": "Davide Zappacosta",
         "equipe": "Atalanta",
         "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 4.5,
         "cote_decisif": 2.9,
         "cote_passeur": 3.9,
@@ -9854,7 +9854,7 @@
         "nom": "Reginaldo Ramires",
         "equipe": "Riga FC",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 4.2,
         "cote_decisif": 3.1,
         "cote_passeur": 6.5,
@@ -9964,7 +9964,7 @@
       "match": "Riga FC - Atalanta",
       "competition": "Conference League",
       "date": "10/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Mateo Retegui",
@@ -9993,56 +9993,30 @@
           "Rang": 2
         },
         {
-          "Joueur": "Reginaldo Ramires",
-          "Équipe": "Riga FC",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 79.5,
-          "Score Décisif": 73.9,
-          "Cote Buteur": 4.2,
-          "Cote Décisif": 3.1,
-          "Contexte": "🎯 PEN • 🔥 OVER — Principal danger offensif de Riga, ciblé pour exploiter les largesses défensives italiennes.",
-          "Rang": 3
-        },
-        {
           "Joueur": "Charles De Ketelaere",
           "Équipe": "Atalanta",
           "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 77.5,
-          "Score Décisif": 87.2,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 79.0,
+          "Score Décisif": 88.7,
           "Cote Buteur": 2.75,
           "Cote Décisif": 1.85,
           "Contexte": "📐 CPA • 🔥 OVER — Principal rampe de lancement et créateur d'occasions (xA élevé).",
-          "Rang": 4
-        },
-        {
-          "Joueur": "Lazar Samardžić",
-          "Équipe": "Atalanta",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 73.8,
-          "Score Décisif": 83.3,
-          "Cote Buteur": 3.1,
-          "Cote Décisif": 2.1,
-          "Contexte": "📐 CPA • 🔥 OVER — Excellente qualité de frappe lointaine et de coups de pied arrêtés.",
-          "Rang": 5
+          "Rang": 3
         },
         {
           "Joueur": "Davide Zappacosta",
           "Équipe": "Atalanta",
           "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 69.9,
-          "Score Décisif": 76.5,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 71.4,
+          "Score Décisif": 78.0,
           "Cote Buteur": 4.5,
           "Cote Décisif": 2.9,
           "Contexte": "🔥 OVER — Piston offensif très actif dans le couloir droit avec des centres constants.",
-          "Rang": 6
+          "Rang": 4
         },
         {
           "Joueur": "Marko Regža",
@@ -10055,7 +10029,7 @@
           "Cote Buteur": 5.0,
           "Cote Décisif": 3.6,
           "Contexte": "🔥 OVER — Ailier percutant capable de trancher en contre-attaque.",
-          "Rang": 7
+          "Rang": 5
         },
         {
           "Joueur": "Eduards Daskevics",
@@ -10068,13 +10042,39 @@
           "Cote Buteur": 5.5,
           "Cote Décisif": 3.9,
           "Contexte": "📐 CPA • 🔥 OVER — Principal executant des coups de pied arrêtés pour les Lituaniens/Lettons.",
+          "Rang": 6
+        },
+        {
+          "Joueur": "Reginaldo Ramires",
+          "Équipe": "Riga FC",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 65.5,
+          "Score Décisif": 61.9,
+          "Cote Buteur": 4.2,
+          "Cote Décisif": 3.1,
+          "Contexte": "🎯 PEN • 🔥 OVER — Principal danger offensif de Riga, ciblé pour exploiter les largesses défensives italiennes.",
+          "Rang": 7
+        },
+        {
+          "Joueur": "Lazar Samardžić",
+          "Équipe": "Atalanta",
+          "Poste": "MOC",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 59.8,
+          "Score Décisif": 71.3,
+          "Cote Buteur": 3.1,
+          "Cote Décisif": 2.1,
+          "Contexte": "📐 CPA • 🔥 OVER — Excellente qualité de frappe lointaine et de coups de pied arrêtés.",
           "Rang": 8
         }
       ],
-      "source_compo": "Winamax / Sofascore / UEFA Proche du coup d'envoi",
+      "source_compo": "ESPN Live",
       "heure": "18:45"
     },
-    "maj": "17:00"
+    "maj": "18:01"
   },
   "10/12/2026|SC Freiburg - Panathinaikos": {
     "match": "SC Freiburg - Panathinaikos",
