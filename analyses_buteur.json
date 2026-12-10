@@ -12981,7 +12981,7 @@
         "nom": "Everton Bala",
         "equipe": "Levski Sofia",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.4,
         "cote_decisif": 2.3,
         "cote_passeur": 3.6,
@@ -13083,7 +13083,7 @@
         "nom": "Thomas Lehne Olsen",
         "equipe": "Lillestrom",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.8,
         "cote_decisif": 2.7,
         "cote_passeur": 5.2,
@@ -13117,7 +13117,7 @@
         "nom": "Ylldren Ibrahimaj",
         "equipe": "Lillestrom",
         "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 4.5,
         "cote_decisif": 3.2,
         "cote_passeur": 4.2,
@@ -13227,7 +13227,7 @@
       "match": "Levski Sofia - Lillestrom",
       "competition": "Ligue Europa",
       "date": "10/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Aleksandar Kolev",
@@ -13246,10 +13246,10 @@
           "Joueur": "Everton Bala",
           "Équipe": "Levski Sofia",
           "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 65.0,
-          "Score Décisif": 73.1,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 66.5,
+          "Score Décisif": 74.6,
           "Cote Buteur": 3.4,
           "Cote Décisif": 2.3,
           "Contexte": "📐 CPA — Animateur principal sur l'aile gauche et pourvoyeur de centres.",
@@ -13259,10 +13259,10 @@
           "Joueur": "Thomas Lehne Olsen",
           "Équipe": "Lillestrom",
           "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 64.4,
-          "Score Décisif": 60.0,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 65.9,
+          "Score Décisif": 61.5,
           "Cote Buteur": 3.8,
           "Cote Décisif": 2.7,
           "Contexte": "🎯 PEN — Atout numéro un des Norvégiens dans une attaque en manque d'efficacité.",
@@ -13285,10 +13285,10 @@
           "Joueur": "Ylldren Ibrahimaj",
           "Équipe": "Lillestrom",
           "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 53.6,
-          "Score Décisif": 64.6,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 55.1,
+          "Score Décisif": 66.1,
           "Cote Buteur": 4.5,
           "Cote Décisif": 3.2,
           "Contexte": "📐 CPA — Créateur principal et chargé des coups de pied arrêtés pour Lillestrom.",
@@ -13334,10 +13334,10 @@
           "Rang": 8
         }
       ],
-      "source_compo": "Analyses pré-match UEFA / Whoscored / Flashscore",
+      "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "17:06"
+    "maj": "20:17"
   },
   "10/12/2026|Lyon - Union St.-Gilloise": {
     "match": "Lyon - Union St.-Gilloise",
@@ -15490,7 +15490,7 @@
       "match": "Egnatia - Kauno Zalgiris",
       "competition": "Conference League",
       "date": "10/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Redon Xhixha",
@@ -15558,10 +15558,10 @@
           "Rang": 5
         }
       ],
-      "source_compo": "UEFA / Flashscore Proables",
+      "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "17:08"
+    "maj": "20:17"
   },
   "AZ Alkmaar - SK Sturm Graz": {
     "profil_match": "match_ouvert_over",
