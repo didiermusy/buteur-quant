@@ -15700,5 +15700,51 @@
     "slug_espn": "uefa.europa",
     "date_audit": "2026-12-10 17:19",
     "h60_verrouille": false
+  },
+  "Hapoel Be'er - Juventus": {
+    "profil_match": "match_ouvert_over",
+    "xg_estime": 3.1,
+    "resume_tactique": "La Juventus dispose de l'attaque la plus prolifique de la compétition et fait face à une défense de Hapoel Be'er Sheva en grande difficulté européenne. Les Bianconeri devraient largement dominer les débats et multiplier les situations franches dans le camp adverse.",
+    "joueurs": [
+      {
+        "nom": "Randal Kolo Muani",
+        "equipe": "Juventus",
+        "role": "Buteur / Penalty",
+        "proba": 65.0,
+        "cote": 1.95,
+        "argument": "Principal point d'ancrage offensif de l'équipe de Spalletti et tireur désigné des penalties, il cumule une excellente dynamique récente."
+      },
+      {
+        "nom": "Nico Gonzalez",
+        "equipe": "Juventus",
+        "role": "Buteur",
+        "proba": 52.0,
+        "cote": 2.5,
+        "argument": "Très actif sur le plan offensif dans le couloir, ses projections dans la surface adverse font peser une menace constante sur les arrières-gardes friables."
+      },
+      {
+        "nom": "Jeff Ekhator",
+        "equipe": "Juventus",
+        "role": "Buteur",
+        "proba": 48.0,
+        "cote": 2.7,
+        "argument": "Aligné dans le secteur offensif pour dynamiser le front de l'attaque, il profite des espaces laissés par l'adversaire pour se procurer des occasions nettes."
+      },
+      {
+        "nom": "Nikola Zlatanovic",
+        "equipe": "Hapoel Be'er Sheva",
+        "role": "Buteur",
+        "proba": 22.0,
+        "cote": 4.5,
+        "argument": "Principal atout offensif de l'équipe israélienne, il représente la piste la plus crédible en contre-attaque pour sauver l'honneur de son équipe."
+      }
+    ],
+    "affiche": "Hapoel Be'er - Juventus",
+    "competition": "Ligue Europa",
+    "heure": "18:45",
+    "id_espn": "401915499",
+    "slug_espn": "uefa.europa",
+    "date_audit": "2026-12-10 17:19",
+    "h60_verrouille": false
   }
 }
