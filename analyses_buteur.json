@@ -15608,5 +15608,51 @@
     "slug_espn": "uefa.europa",
     "date_audit": "2026-12-10 17:19",
     "h60_verrouille": false
+  },
+  "Anderlecht - TSG Hoffenheim": {
+    "profil_match": "match_ouvert_over",
+    "xg_estime": 3.1,
+    "resume_tactique": "Les deux formations affichent des stats offensives solides en Ligue Europa et des transitions rapides qui favorisent un jeu débridé. Les largesses défensives constatées des deux côtés laissent présager un match riche en occasions et un score cumulé élevé.",
+    "joueurs": [
+      {
+        "nom": "Andrej Kramaric",
+        "equipe": "TSG Hoffenheim",
+        "role": "Buteur / Penalty",
+        "proba": 42.0,
+        "cote": 2.3,
+        "argument": "Maître à jouer et tireur numéro un des penalties pour Hoffenheim, doté d'une excellente vision et d'un volume de tirs élevé."
+      },
+      {
+        "nom": "Adam Hlozek",
+        "equipe": "TSG Hoffenheim",
+        "role": "Buteur",
+        "proba": 38.5,
+        "cote": 2.6,
+        "argument": "Attaquant très actif dans les trente derniers mètres, capable de faire peser une menace constante par sa frappe de loin et ses appels."
+      },
+      {
+        "nom": "Danylo Sikan",
+        "equipe": "Anderlecht",
+        "role": "Buteur",
+        "proba": 39.0,
+        "cote": 2.55,
+        "argument": "Principal point d'ancrage de l'attaque anderlechtoise, redoutable dans la surface et particulièrement en forme à domicile."
+      },
+      {
+        "nom": "Mario Stroeykens",
+        "equipe": "Anderlecht",
+        "role": "Passeur / Buteur",
+        "proba": 31.0,
+        "cote": 3.4,
+        "argument": "Milieu offensif créatif très influent dans la transition, souvent à l'origine des derniers ballons dangereux et des phases arrêtées."
+      }
+    ],
+    "affiche": "Anderlecht - TSG Hoffenheim",
+    "competition": "Ligue Europa",
+    "heure": "18:45",
+    "id_espn": "401915511",
+    "slug_espn": "uefa.europa",
+    "date_audit": "2026-12-10 17:19",
+    "h60_verrouille": false
   }
 }
