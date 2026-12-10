@@ -199,5 +199,32 @@
     "buts_finaux": 0,
     "passes_finales": 0,
     "remplace": false
+  },
+  "10/12/2026|Lech Poznan - Ferencvaros|Kristoffer Zachariassen": {
+    "sig": "10/12/2026|Lech Poznan - Ferencvaros|Kristoffer Zachariassen",
+    "date": "10/12/2026",
+    "competition": "Ligue Europa",
+    "match": "Lech Poznan - Ferencvaros",
+    "joueur": "Kristoffer Zachariassen",
+    "equipe": "Ferencvaros",
+    "radar_tier": "++",
+    "tier_initial": "++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "preuves_initiales": [
+      "🎯 1 tir cadré / 1 tirs",
+      "🔥 Favori mené au score (2-1) — Cote remontée",
+      "🔥 Match Ouvert (Over)"
+    ],
+    "score_live_initial": 90.9,
+    "score_pm": 84.4,
+    "cote_alerte": 4.8,
+    "minute_alerte": 65,
+    "score_match_alerte": "2 - 1",
+    "ts_debut": 1796937726.9975145,
+    "heure_debut": "22:22",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": false
   }
 }
