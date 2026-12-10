@@ -11339,7 +11339,7 @@
         "nom": "Evanilson",
         "equipe": "AFC Bournemouth",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.1,
         "cote_decisif": 1.55,
         "cote_passeur": 3.8,
@@ -11407,7 +11407,7 @@
         "nom": "Justin Kluivert",
         "equipe": "AFC Bournemouth",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.8,
         "cote_decisif": 1.9,
         "cote_passeur": 3.2,
@@ -11441,7 +11441,7 @@
         "nom": "Marcus Tavernier",
         "equipe": "AFC Bournemouth",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 3.1,
         "cote_decisif": 2.1,
         "cote_passeur": 3.4,
@@ -11543,7 +11543,7 @@
         "nom": "Matej Vydra",
         "equipe": "Viktoria Plzen",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 4.8,
         "cote_decisif": 3.4,
         "cote_passeur": 6.0,
@@ -11619,21 +11619,8 @@
       "match": "AFC Bournemouth - Viktoria Plzen",
       "competition": "Ligue Europa",
       "date": "10/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
-        {
-          "Joueur": "Evanilson",
-          "Équipe": "AFC Bournemouth",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 91.0,
-          "Score Décisif": 86.6,
-          "Cote Buteur": 2.1,
-          "Cote Décisif": 1.55,
-          "Contexte": "🎯 PEN • 🔥 OVER — Principal point d'ancrage offensif et tireur de penalties pour Bournemouth à domicile.",
-          "Rang": 1
-        },
         {
           "Joueur": "Pavel Sulc",
           "Équipe": "Viktoria Plzen",
@@ -11645,7 +11632,7 @@
           "Cote Buteur": 4.5,
           "Cote Décisif": 3.1,
           "Contexte": "🎯 PEN • 🔥 OVER — Principal danger offensif et métronome de Plzen dans les transitions rapides.",
-          "Rang": 2
+          "Rang": 1
         },
         {
           "Joueur": "Antoine Semenyo",
@@ -11658,33 +11645,7 @@
           "Cote Buteur": 2.65,
           "Cote Décisif": 1.85,
           "Contexte": "🔥 OVER — Percutant sur l'aile droite, gros volume de tirs et capacité à casser les lignes.",
-          "Rang": 3
-        },
-        {
-          "Joueur": "Justin Kluivert",
-          "Équipe": "AFC Bournemouth",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 81.1,
-          "Score Décisif": 88.9,
-          "Cote Buteur": 2.8,
-          "Cote Décisif": 1.9,
-          "Contexte": "📐 CPA • 🔥 OVER — Créateur principal entre les lignes et impliqué sur les coups de pied arrêtés.",
-          "Rang": 4
-        },
-        {
-          "Joueur": "Marcus Tavernier",
-          "Équipe": "AFC Bournemouth",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 80.8,
-          "Score Décisif": 89.6,
-          "Cote Buteur": 3.1,
-          "Cote Décisif": 2.1,
-          "Contexte": "📐 CPA • 🔥 OVER — Excellente qualité de centre et danger constant sur les phases arrêtées.",
-          "Rang": 5
+          "Rang": 2
         },
         {
           "Joueur": "Alex Baena",
@@ -11697,20 +11658,20 @@
           "Cote Buteur": 3.4,
           "Cote Décisif": 2.2,
           "Contexte": "📐 CPA • 🔥 OVER — Maestro technique doté d'un très haut potentiel de passes décisives.",
-          "Rang": 6
+          "Rang": 3
         },
         {
-          "Joueur": "Matej Vydra",
-          "Équipe": "Viktoria Plzen",
+          "Joueur": "Evanilson",
+          "Équipe": "AFC Bournemouth",
           "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 77.7,
-          "Score Décisif": 77.5,
-          "Cote Buteur": 4.8,
-          "Cote Décisif": 3.4,
-          "Contexte": "🔥 OVER — Attaquant d'expérience capable de peser sur les contres pour le club tchèque.",
-          "Rang": 7
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 77.0,
+          "Score Décisif": 74.6,
+          "Cote Buteur": 2.1,
+          "Cote Décisif": 1.55,
+          "Contexte": "🎯 PEN • 🔥 OVER — Principal point d'ancrage offensif et tireur de penalties pour Bournemouth à domicile.",
+          "Rang": 4
         },
         {
           "Joueur": "Cadu",
@@ -11723,13 +11684,52 @@
           "Cote Buteur": 5.5,
           "Cote Décisif": 3.8,
           "Contexte": "📐 CPA • 🔥 OVER",
+          "Rang": 5
+        },
+        {
+          "Joueur": "Justin Kluivert",
+          "Équipe": "AFC Bournemouth",
+          "Poste": "MOC",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 67.1,
+          "Score Décisif": 76.9,
+          "Cote Buteur": 2.8,
+          "Cote Décisif": 1.9,
+          "Contexte": "📐 CPA • 🔥 OVER — Créateur principal entre les lignes et impliqué sur les coups de pied arrêtés.",
+          "Rang": 6
+        },
+        {
+          "Joueur": "Marcus Tavernier",
+          "Équipe": "AFC Bournemouth",
+          "Poste": "AG",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 66.8,
+          "Score Décisif": 77.6,
+          "Cote Buteur": 3.1,
+          "Cote Décisif": 2.1,
+          "Contexte": "📐 CPA • 🔥 OVER — Excellente qualité de centre et danger constant sur les phases arrêtées.",
+          "Rang": 7
+        },
+        {
+          "Joueur": "Matej Vydra",
+          "Équipe": "Viktoria Plzen",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 63.7,
+          "Score Décisif": 65.5,
+          "Cote Buteur": 4.8,
+          "Cote Décisif": 3.4,
+          "Contexte": "🔥 OVER — Attaquant d'expérience capable de peser sur les contres pour le club tchèque.",
           "Rang": 8
         }
       ],
-      "source_compo": "Prédictions basées sur les tendances tactiques de l'UEFA Europa League",
+      "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "17:05"
+    "maj": "20:17"
   },
   "10/12/2026|Bayer Leverkusen - Besiktas": {
     "match": "Bayer Leverkusen - Besiktas",
