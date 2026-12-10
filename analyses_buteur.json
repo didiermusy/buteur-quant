@@ -16067,7 +16067,7 @@
         "nom": "Christian Pulisic",
         "equipe": "AC Milan",
         "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.85,
         "cote_decisif": 1.9,
         "cote_passeur": 3.2,
@@ -16169,7 +16169,7 @@
         "nom": "Wilson Isidor",
         "equipe": "Sunderland",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 4.2,
         "cote_decisif": 2.9,
         "cote_passeur": 5.5,
@@ -16313,7 +16313,7 @@
       "match": "AC Milan - Sunderland",
       "competition": "Ligue Europa",
       "date": "10/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Álvaro Morata",
@@ -16329,6 +16329,19 @@
           "Rang": 1
         },
         {
+          "Joueur": "Wilson Isidor",
+          "Équipe": "Sunderland",
+          "Poste": "BU",
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 77.3,
+          "Score Décisif": 73.3,
+          "Cote Buteur": 4.2,
+          "Cote Décisif": 2.9,
+          "Contexte": "🎯 PEN — Atout offensif numéro un des Black Cats pour exploiter les contres à San Siro.",
+          "Rang": 2
+        },
+        {
           "Joueur": "Rafael Leão",
           "Équipe": "AC Milan",
           "Poste": "AG",
@@ -16339,33 +16352,7 @@
           "Cote Buteur": 2.5,
           "Cote Décisif": 1.75,
           "Contexte": "Impact explosif sur le flanc gauche, grosse capacité de percussion face à un bloc compact.",
-          "Rang": 2
-        },
-        {
-          "Joueur": "Christian Pulisic",
-          "Équipe": "AC Milan",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 75.8,
-          "Score Décisif": 82.2,
-          "Cote Buteur": 2.85,
-          "Cote Décisif": 1.9,
-          "Contexte": "📐 CPA — Principal créateur milanais sur l'aile droite, omniprésent dans les phases de transition et phases arrêtées.",
           "Rang": 3
-        },
-        {
-          "Joueur": "Wilson Isidor",
-          "Équipe": "Sunderland",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 75.8,
-          "Score Décisif": 71.8,
-          "Cote Buteur": 4.2,
-          "Cote Décisif": 2.9,
-          "Contexte": "🎯 PEN — Atout offensif numéro un des Black Cats pour exploiter les contres à San Siro.",
-          "Rang": 4
         },
         {
           "Joueur": "Tijjani Reijnders",
@@ -16378,7 +16365,7 @@
           "Cote Buteur": 3.75,
           "Cote Décisif": 2.4,
           "Contexte": "Propulseur du milieu de terrain, précieux dans la projection et la dernière passe.",
-          "Rang": 5
+          "Rang": 4
         },
         {
           "Joueur": "Jobe Bellingham",
@@ -16391,7 +16378,7 @@
           "Cote Buteur": 4.5,
           "Cote Décisif": 3.1,
           "Contexte": "Milieu box-to-box influent, danger constant sur les seconds ballons et projections axiales.",
-          "Rang": 6
+          "Rang": 5
         },
         {
           "Joueur": "Jack Clarke",
@@ -16404,7 +16391,7 @@
           "Cote Buteur": 4.8,
           "Cote Décisif": 3.2,
           "Contexte": "📐 CPA — Créateur clé sur le couloir gauche, responsable des inspirations techniques et phases arrêtées.",
-          "Rang": 7
+          "Rang": 6
         },
         {
           "Joueur": "Patrick Roberts",
@@ -16417,13 +16404,26 @@
           "Cote Buteur": 5.2,
           "Cote Décisif": 3.5,
           "Contexte": "Joueur technique excentré chargé de conserver le ballon et d'aspirer le bloc milanais.",
+          "Rang": 7
+        },
+        {
+          "Joueur": "Christian Pulisic",
+          "Équipe": "AC Milan",
+          "Poste": "AD",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 61.8,
+          "Score Décisif": 70.2,
+          "Cote Buteur": 2.85,
+          "Cote Décisif": 1.9,
+          "Contexte": "📐 CPA — Principal créateur milanais sur l'aile droite, omniprésent dans les phases de transition et phases arrêtées.",
           "Rang": 8
         }
       ],
-      "source_compo": "Winamax / Betclic / Sofascore Pre-match Preview",
+      "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "17:31"
+    "maj": "20:17"
   },
   "10/12/2026|FC Thun - KAA Gent": {
     "match": "FC Thun - KAA Gent",
