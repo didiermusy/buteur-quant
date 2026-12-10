@@ -12592,7 +12592,7 @@
         "nom": "Mikael Ishak",
         "equipe": "Lech Poznan",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.7,
         "cote_decisif": 1.85,
         "cote_passeur": 4.5,
@@ -12626,7 +12626,7 @@
         "nom": "Franko Kovacevic",
         "equipe": "Ferencvaros",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.45,
         "cote_decisif": 1.7,
         "cote_passeur": 4.0,
@@ -12694,7 +12694,7 @@
         "nom": "Kristoffer Zachariassen",
         "equipe": "Ferencvaros",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.1,
         "cote_decisif": 2.05,
         "cote_passeur": 3.5,
@@ -12728,7 +12728,7 @@
         "nom": "Leo Bengtsson",
         "equipe": "Lech Poznan",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.4,
         "cote_decisif": 2.2,
         "cote_passeur": 3.8,
@@ -12762,7 +12762,7 @@
         "nom": "Patrik Walemark",
         "equipe": "Lech Poznan",
         "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.6,
         "cote_decisif": 2.35,
         "cote_passeur": 4.0,
@@ -12838,34 +12838,8 @@
       "match": "Lech Poznan - Ferencvaros",
       "competition": "Ligue Europa",
       "date": "10/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
-        {
-          "Joueur": "Franko Kovacevic",
-          "Équipe": "Ferencvaros",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 92.8,
-          "Score Décisif": 85.5,
-          "Cote Buteur": 2.45,
-          "Cote Décisif": 1.7,
-          "Contexte": "🎯 PEN • 🔥 OVER — Attaquant en grande forme face à la perméable défense polonaise.",
-          "Rang": 1
-        },
-        {
-          "Joueur": "Mikael Ishak",
-          "Équipe": "Lech Poznan",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 85.1,
-          "Score Décisif": 79.4,
-          "Cote Buteur": 2.7,
-          "Cote Décisif": 1.85,
-          "Contexte": "🎯 PEN • 🔥 OVER — Point d'ancrage offensif majeur et tireur de penalties indiscutable pour Lech.",
-          "Rang": 2
-        },
         {
           "Joueur": "Luis Palma",
           "Équipe": "Ferencvaros",
@@ -12877,7 +12851,20 @@
           "Cote Buteur": 2.85,
           "Cote Décisif": 1.9,
           "Contexte": "📐 CPA • 🔥 OVER — Redoutable frappeur de loin et spécialiste des balles arrêtées.",
-          "Rang": 3
+          "Rang": 1
+        },
+        {
+          "Joueur": "Kristoffer Zachariassen",
+          "Équipe": "Ferencvaros",
+          "Poste": "MOC",
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 84.4,
+          "Score Décisif": 90.9,
+          "Cote Buteur": 3.1,
+          "Cote Décisif": 2.05,
+          "Contexte": "📐 CPA • 🔥 OVER — Maestro offensif et créateur clé, double impact but/passe.",
+          "Rang": 2
         },
         {
           "Joueur": "Bamidele Yusuf",
@@ -12890,52 +12877,65 @@
           "Cote Buteur": 2.7,
           "Cote Décisif": 1.8,
           "Contexte": "🔥 OVER — Ailier percutant et très influent dans les transitions rapides hongroises.",
-          "Rang": 4
+          "Rang": 3
         },
         {
-          "Joueur": "Kristoffer Zachariassen",
+          "Joueur": "Franko Kovacevic",
           "Équipe": "Ferencvaros",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 82.9,
-          "Score Décisif": 89.4,
-          "Cote Buteur": 3.1,
-          "Cote Décisif": 2.05,
-          "Contexte": "📐 CPA • 🔥 OVER — Maestro offensif et créateur clé, double impact but/passe.",
-          "Rang": 5
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 78.8,
+          "Score Décisif": 73.5,
+          "Cote Buteur": 2.45,
+          "Cote Décisif": 1.7,
+          "Contexte": "🎯 PEN • 🔥 OVER — Attaquant en grande forme face à la perméable défense polonaise.",
+          "Rang": 4
         },
         {
           "Joueur": "Leo Bengtsson",
           "Équipe": "Lech Poznan",
           "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 76.0,
-          "Score Décisif": 81.9,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 77.5,
+          "Score Décisif": 83.4,
           "Cote Buteur": 3.4,
           "Cote Décisif": 2.2,
           "Contexte": "📐 CPA • 🔥 OVER — Principale arme offensive des locaux sur le côté gauche et sur coups de pied arrêtés.",
-          "Rang": 6
+          "Rang": 5
         },
         {
           "Joueur": "Patrik Walemark",
           "Équipe": "Lech Poznan",
           "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 74.1,
-          "Score Décisif": 77.1,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 75.6,
+          "Score Décisif": 78.6,
           "Cote Buteur": 3.6,
           "Cote Décisif": 2.35,
           "Contexte": "🔥 OVER — Ailier droit technique capable de faire la différence par la percussion.",
+          "Rang": 6
+        },
+        {
+          "Joueur": "Mikael Ishak",
+          "Équipe": "Lech Poznan",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 71.1,
+          "Score Décisif": 67.4,
+          "Cote Buteur": 2.7,
+          "Cote Décisif": 1.85,
+          "Contexte": "🎯 PEN • 🔥 OVER — Point d'ancrage offensif majeur et tireur de penalties indiscutable pour Lech.",
           "Rang": 7
         }
       ],
-      "source_compo": "Unibet / UEFA Europa League Press",
+      "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "17:05"
+    "maj": "20:17"
   },
   "10/12/2026|Levski Sofia - Lillestrom": {
     "match": "Levski Sofia - Lillestrom",
@@ -12981,7 +12981,7 @@
         "nom": "Everton Bala",
         "equipe": "Levski Sofia",
         "poste": "AG",
-        "statut_compo": "TITULAIRE OFFICIEL",
+        "statut_compo": "TITULAIRE PROBABLE",
         "cote_winamax": 3.4,
         "cote_decisif": 2.3,
         "cote_passeur": 3.6,
@@ -13083,7 +13083,7 @@
         "nom": "Thomas Lehne Olsen",
         "equipe": "Lillestrom",
         "poste": "BU",
-        "statut_compo": "TITULAIRE OFFICIEL",
+        "statut_compo": "TITULAIRE PROBABLE",
         "cote_winamax": 3.8,
         "cote_decisif": 2.7,
         "cote_passeur": 5.2,
@@ -13117,7 +13117,7 @@
         "nom": "Ylldren Ibrahimaj",
         "equipe": "Lillestrom",
         "poste": "AD",
-        "statut_compo": "TITULAIRE OFFICIEL",
+        "statut_compo": "TITULAIRE PROBABLE",
         "cote_winamax": 4.5,
         "cote_decisif": 3.2,
         "cote_passeur": 4.2,
@@ -13227,7 +13227,7 @@
       "match": "Levski Sofia - Lillestrom",
       "competition": "Ligue Europa",
       "date": "10/12/2026",
-      "mode_h60": true,
+      "mode_h60": false,
       "classement_complet": [
         {
           "Joueur": "Aleksandar Kolev",
@@ -13246,10 +13246,10 @@
           "Joueur": "Everton Bala",
           "Équipe": "Levski Sofia",
           "Poste": "AG",
-          "Statut Compo": "TITULAIRE OFFICIEL",
-          "Couverture %": 100.0,
-          "Score Buteur": 66.5,
-          "Score Décisif": 74.6,
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 65.0,
+          "Score Décisif": 73.1,
           "Cote Buteur": 3.4,
           "Cote Décisif": 2.3,
           "Contexte": "📐 CPA — Animateur principal sur l'aile gauche et pourvoyeur de centres.",
@@ -13259,10 +13259,10 @@
           "Joueur": "Thomas Lehne Olsen",
           "Équipe": "Lillestrom",
           "Poste": "BU",
-          "Statut Compo": "TITULAIRE OFFICIEL",
-          "Couverture %": 100.0,
-          "Score Buteur": 65.9,
-          "Score Décisif": 61.5,
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 64.4,
+          "Score Décisif": 60.0,
           "Cote Buteur": 3.8,
           "Cote Décisif": 2.7,
           "Contexte": "🎯 PEN — Atout numéro un des Norvégiens dans une attaque en manque d'efficacité.",
@@ -13285,10 +13285,10 @@
           "Joueur": "Ylldren Ibrahimaj",
           "Équipe": "Lillestrom",
           "Poste": "AD",
-          "Statut Compo": "TITULAIRE OFFICIEL",
-          "Couverture %": 100.0,
-          "Score Buteur": 55.1,
-          "Score Décisif": 66.1,
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 53.6,
+          "Score Décisif": 64.6,
           "Cote Buteur": 4.5,
           "Cote Décisif": 3.2,
           "Contexte": "📐 CPA — Créateur principal et chargé des coups de pied arrêtés pour Lillestrom.",
@@ -13334,10 +13334,10 @@
           "Rang": 8
         }
       ],
-      "source_compo": "ESPN Live",
+      "source_compo": "Analyses pré-match UEFA / Whoscored / Flashscore",
       "heure": "21:00"
     },
-    "maj": "20:17"
+    "maj": "17:06"
   },
   "10/12/2026|Lyon - Union St.-Gilloise": {
     "match": "Lyon - Union St.-Gilloise",
@@ -13451,7 +13451,7 @@
         "nom": "Ernest Nuamah",
         "equipe": "Lyon",
         "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 3.3,
         "cote_decisif": 2.2,
         "cote_passeur": 3.9,
@@ -13485,7 +13485,7 @@
         "nom": "Raul Florucz",
         "equipe": "Union St.-Gilloise",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 3.75,
         "cote_decisif": 2.5,
         "cote_passeur": 4.5,
@@ -13561,7 +13561,7 @@
       "match": "Lyon - Union St.-Gilloise",
       "competition": "Ligue Europa",
       "date": "10/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Alexandre Lacazette",
@@ -13577,19 +13577,6 @@
           "Rang": 1
         },
         {
-          "Joueur": "Raul Florucz",
-          "Équipe": "Union St.-Gilloise",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 88.5,
-          "Score Décisif": 84.9,
-          "Cote Buteur": 3.75,
-          "Cote Décisif": 2.5,
-          "Contexte": "🎯 PEN • 🔥 OVER — Meilleur canonnier de l'Union cette saison, principal point d'ancrage offensif.",
-          "Rang": 2
-        },
-        {
           "Joueur": "Malick Fofana",
           "Équipe": "Lyon",
           "Poste": "AG",
@@ -13600,20 +13587,7 @@
           "Cote Buteur": 3.1,
           "Cote Décisif": 2.1,
           "Contexte": "🔥 OVER — Perforateur explosif sur l'aile gauche, gros volume de passes clés et percussions.",
-          "Rang": 3
-        },
-        {
-          "Joueur": "Ernest Nuamah",
-          "Équipe": "Lyon",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 79.4,
-          "Score Décisif": 80.0,
-          "Cote Buteur": 3.3,
-          "Cote Décisif": 2.2,
-          "Contexte": "🔥 OVER — Profondeur et vitesse sur l'aile droite pour étirer le bloc belge.",
-          "Rang": 4
+          "Rang": 2
         },
         {
           "Joueur": "Franck Ivan Burgess",
@@ -13626,7 +13600,7 @@
           "Cote Buteur": 4.2,
           "Cote Décisif": 2.8,
           "Contexte": "📐 CPA • 🔥 OVER — Plaque tournante offensive et responsable des coups de pied arrêtés excentrés.",
-          "Rang": 5
+          "Rang": 3
         },
         {
           "Joueur": "Rayan Cherki",
@@ -13639,13 +13613,39 @@
           "Cote Buteur": 3.4,
           "Cote Décisif": 1.9,
           "Contexte": "📐 CPA • 🔥 OVER — Maestro technique et créateur numéro un, favori logique pour les offrandes et passes décisives.",
+          "Rang": 4
+        },
+        {
+          "Joueur": "Raul Florucz",
+          "Équipe": "Union St.-Gilloise",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 74.5,
+          "Score Décisif": 72.9,
+          "Cote Buteur": 3.75,
+          "Cote Décisif": 2.5,
+          "Contexte": "🎯 PEN • 🔥 OVER — Meilleur canonnier de l'Union cette saison, principal point d'ancrage offensif.",
+          "Rang": 5
+        },
+        {
+          "Joueur": "Ernest Nuamah",
+          "Équipe": "Lyon",
+          "Poste": "AD",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 65.4,
+          "Score Décisif": 68.0,
+          "Cote Buteur": 3.3,
+          "Cote Décisif": 2.2,
+          "Contexte": "🔥 OVER — Profondeur et vitesse sur l'aile droite pour étirer le bloc belge.",
           "Rang": 6
         }
       ],
-      "source_compo": "UEFA / Whoscored Problables",
+      "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "17:07"
+    "maj": "20:17"
   },
   "10/12/2026|RB Salzburg - Sparta Prague": {
     "match": "RB Salzburg - Sparta Prague",
