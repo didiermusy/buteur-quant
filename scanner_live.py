@@ -39,6 +39,44 @@ def _extraire_json_propre(texte: str) -> dict:
     return json.loads(brut)
 
 
+def _us_vers_dec(ml):
+    """Convertit une cote américaine ESPN (+150 / -200) en cote décimale."""
+    try:
+        v = float(ml)
+        if v == 0:
+            return None
+        return round(1.0 + (v / 100.0), 2) if v > 0 else round(1.0 + (100.0 / abs(v)), 2)
+    except Exception:
+        return None
+
+
+def _est_match_ultra_ouvert(comp_espn: dict, seuil_over: float = 1.75, seuil_fav: float = 1.55) -> bool:
+    """
+    Pré-filtre gratuit sur les cotes ESPN avant tout appel IA :
+    Conserve uniquement les matchs ultra-ouverts (Over/Under >= 2.75, Over 2.5 <= 1.75,
+    ou gros favori <= 1.55) pour éliminer les matchs fermés à 0 €.
+    """
+    odds_list = comp_espn.get("odds") or []
+    if not odds_list:
+        return True  # Cotes non encore publiées : on conserve par sécurité
+
+    o = odds_list[0]
+    ou_line = o.get("overUnder")
+    over_dec = _us_vers_dec(o.get("overOdds"))
+    home_dec = _us_vers_dec((o.get("homeTeamOdds") or {}).get("moneyLine"))
+    away_dec = _us_vers_dec((o.get("awayTeamOdds") or {}).get("moneyLine"))
+
+    if ou_line is not None and float(ou_line) >= 2.75:
+        return True
+    if ou_line is not None and float(ou_line) == 2.5 and over_dec is not None and over_dec <= seuil_over:
+        return True
+    if (home_dec is not None and home_dec <= seuil_fav) or (away_dec is not None and away_dec <= seuil_fav):
+        return True
+    if ou_line is None and home_dec is None and away_dec is None:
+        return True
+    return False
+
+
 def _recuperer_affiches_jour_espn(dt_cible: date, ligues_choisies: list) -> list:
     date_iso = dt_cible.strftime("%Y%m%d")
     affiches = []
@@ -49,7 +87,10 @@ def _recuperer_affiches_jour_espn(dt_cible: date, ligues_choisies: list) -> list
         try:
             data = mb.espn_scoreboard_json(slug, date_iso, timeout=4.0)
             for ev in data.get("events", []):
-                compx = ev.get("competitions", [{}])[0].get("competitors", [])
+                comp0 = (ev.get("competitions") or [{}])[0]
+                if not _est_match_ultra_ouvert(comp0):
+                    continue
+                compx = comp0.get("competitors", [])
                 home = next((c["team"]["displayName"] for c in compx if c.get("homeAway") == "home"), "")
                 away = next((c["team"]["displayName"] for c in compx if c.get("homeAway") == "away"), "")
                 dt_raw = ev.get("date", "")
@@ -337,7 +378,7 @@ def executer_cycle_autonome(auditer_nouveaux: bool = True):
     tous_l = mb.charger_json_local(FICHIER_LIVE)
     a_bouge = False
 
-    # 1. Audit pré-match 100 % autonome des matchs du jour manquants (max 3 par cycle cron)
+    # 1. Audit pré-match 100 % autonome des matchs ouverts du jour manquants (max 3 par cycle cron)
     if auditer_nouveaux and gemini_key:
         affiches = _recuperer_affiches_jour_espn(dt_cible, ligues)
         cli = genai.Client(api_key=gemini_key.strip())
