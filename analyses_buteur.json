@@ -8169,7 +8169,7 @@
         "nom": "Borja Mayoral",
         "equipe": "Getafe",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 1.95,
         "cote_decisif": 1.5,
         "cote_passeur": 3.75,
@@ -8271,7 +8271,7 @@
         "nom": "Johan Mojica",
         "equipe": "Getafe",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 4.5,
         "cote_decisif": 3.0,
         "cote_passeur": 3.2,
@@ -8407,7 +8407,7 @@
         "nom": "Marc Domi",
         "equipe": "Inter D'Escaldes",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 7.0,
         "cote_decisif": 5.2,
         "cote_passeur": 5.5,
@@ -8449,21 +8449,8 @@
       "match": "Getafe - Inter D'Escaldes",
       "competition": "Conference League",
       "date": "10/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
-        {
-          "Joueur": "Borja Mayoral",
-          "Équipe": "Getafe",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 70.0,
-          "Score Décisif": 58.5,
-          "Cote Buteur": 1.95,
-          "Cote Décisif": 1.5,
-          "Contexte": "🎯 PEN — Principal point d'ancrage offensif de Getafe et tireur de penalties désigné.",
-          "Rang": 1
-        },
         {
           "Joueur": "Carles Perez",
           "Équipe": "Getafe",
@@ -8475,6 +8462,19 @@
           "Cote Buteur": 3.1,
           "Cote Décisif": 2.2,
           "Contexte": "📐 CPA — Ailier percutant chargé d'animer le côté droit et de délivrer des centres.",
+          "Rang": 1
+        },
+        {
+          "Joueur": "Borja Mayoral",
+          "Équipe": "Getafe",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 56.0,
+          "Score Décisif": 46.5,
+          "Cote Buteur": 1.95,
+          "Cote Décisif": 1.5,
+          "Contexte": "🎯 PEN — Principal point d'ancrage offensif de Getafe et tireur de penalties désigné.",
           "Rang": 2
         },
         {
@@ -8517,19 +8517,6 @@
           "Rang": 5
         },
         {
-          "Joueur": "Johan Mojica",
-          "Équipe": "Getafe",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 49.4,
-          "Score Décisif": 66.8,
-          "Cote Buteur": 4.5,
-          "Cote Décisif": 3.0,
-          "Contexte": "📐 CPA — Gros volume de projection offensive sur son couloir gauche et fort pourvoyeur de centres.",
-          "Rang": 6
-        },
-        {
           "Joueur": "Andreu Ramos",
           "Équipe": "Inter D'Escaldes",
           "Poste": "AG",
@@ -8540,26 +8527,39 @@
           "Cote Buteur": 6.5,
           "Cote Décisif": 4.8,
           "Contexte": "📐 CPA — Joueur capable de dynamiser les transitions rapides et chargé des phases arrêtées excentrées.",
+          "Rang": 6
+        },
+        {
+          "Joueur": "Johan Mojica",
+          "Équipe": "Getafe",
+          "Poste": "AG",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 35.4,
+          "Score Décisif": 54.8,
+          "Cote Buteur": 4.5,
+          "Cote Décisif": 3.0,
+          "Contexte": "📐 CPA — Gros volume de projection offensive sur son couloir gauche et fort pourvoyeur de centres.",
           "Rang": 7
         },
         {
           "Joueur": "Marc Domi",
           "Équipe": "Inter D'Escaldes",
           "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 40.2,
-          "Score Décisif": 55.7,
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 26.2,
+          "Score Décisif": 43.7,
           "Cote Buteur": 7.0,
           "Cote Décisif": 5.2,
           "Contexte": "📐 CPA — Créateur au milieu chargé de relier le jeu face à une pression espagnole intense.",
           "Rang": 8
         }
       ],
-      "source_compo": "MARCA / Presse spécialisée",
+      "source_compo": "ESPN Live",
       "heure": "18:45"
     },
-    "maj": "17:00"
+    "maj": "17:48"
   },
   "10/12/2026|Iberia 1999 - Red Star Belgrade": {
     "match": "Iberia 1999 - Red Star Belgrade",
