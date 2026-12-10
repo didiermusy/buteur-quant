@@ -1,1058 +1,2072 @@
-import streamlit as st
-import streamlit.components.v1 as components
-import requests
-import json
 import os
 import re
 import time
-import base64
-from datetime import datetime, timedelta
+import html
+import json
+import urllib.request
+import itertools
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
+
+import pandas as pd
+import streamlit as st
+import streamlit.components.v1 as components
 from google import genai
 from google.genai import types
 
-# =====================================================================
-# CONFIGURATION DE LA PAGE & STYLE MOBILE DARK
-# =====================================================================
-st.set_page_config(
-    page_title="BUTEUR-QUANT PRO",
-    page_icon="⚽",
-    layout="wide",
-    initial_sidebar_state="collapsed"
-)
+import moteur_buteur as mb
 
-TZ_PARIS = ZoneInfo("Europe/Paris")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+
+def maintenant_fr() -> datetime:
+    return mb.maintenant_fr()
+
+
+def _esc(val) -> str:
+    return html.escape(str(val if val is not None else ""))
+
+
+def _cle_tri_date(date_str: str) -> datetime:
+    try:
+        return datetime.strptime(str(date_str).strip(), "%d/%m/%Y")
+    except Exception:
+        return datetime.min
+
+
+LIGUES_ESPN_BUTEUR = mb.LIGUES_ESPN_BUTEUR
+TOUS_NOMS_LIGUES = mb.TOUS_NOMS_LIGUES
+
+
+def _ligues_par_defaut() -> list:
+    cibles = [
+        "Ligue 1",
+        "Premier League",
+        "La Liga",
+        "Serie A",
+        "Bundesliga",
+        "Ligue des Champions",
+        "Europa League",
+        "Conference League",
+    ]
+    trouvees = [
+        nom for nom in TOUS_NOMS_LIGUES
+        if any(c.lower() in nom.lower() or nom.lower() in c.lower() for c in cibles)
+    ]
+    return trouvees or list(TOUS_NOMS_LIGUES)
+
+
+def recuperer_affiches_jour_espn(dt_cible: date, ligues_choisies: list = None) -> list:
+    date_iso = dt_cible.strftime("%Y%m%d")
+    affiches = []
+    filtre_actif = set(ligues_choisies) if ligues_choisies else set(TOUS_NOMS_LIGUES)
+    ligues_cibles = [(s, n) for s, n in LIGUES_ESPN_BUTEUR if n in filtre_actif]
+
+    def _fetch_ligue(item):
+        slug, nom_ligue = item
+        res_local = []
+        try:
+            data = mb.espn_scoreboard_json(slug, date_iso, timeout=4.0)
+            for ev in data.get("events", []):
+                compx = ev.get("competitions", [{}])[0].get("competitors", [])
+                home = next((c["team"]["displayName"] for c in compx if c.get("homeAway") == "home"), "")
+                away = next((c["team"]["displayName"] for c in compx if c.get("homeAway") == "away"), "")
+                dt_raw = ev.get("date", "")
+                heure_fr = ""
+                if dt_raw:
+                    try:
+                        dt_utc = datetime.strptime(dt_raw[:16], "%Y-%m-%dT%H:%M").replace(tzinfo=ZoneInfo("UTC"))
+                        heure_fr = dt_utc.astimezone(ZoneInfo("Europe/Paris")).strftime("%H:%M")
+                    except Exception:
+                        pass
+                if home and away:
+                    res_local.append({
+                        "match": f"{home} - {away}",
+                        "competition": nom_ligue,
+                        "heure": heure_fr,
+                        "event_id": ev.get("id", ""),
+                        "slug": slug,
+                    })
+        except Exception:
+            pass
+        return res_local
+
+    if ligues_cibles:
+        with ThreadPoolExecutor(max_workers=min(8, len(ligues_cibles))) as ex:
+            for lot in ex.map(_fetch_ligue, ligues_cibles):
+                affiches.extend(lot)
+    return sorted(affiches, key=lambda x: x.get("heure") or "99:99")
+
+
+# =====================================================================
+# 1. CONFIGURATION PAGE & DESIGN MOBILE / DESKTOP (MISSION 7)
+# =====================================================================
+st.set_page_config(page_title="Buteur_Quant Pro", page_icon="⚽", layout="wide", initial_sidebar_state="collapsed")
 
 st.markdown("""
 <style>
-    .stApp { background-color: #0b0f19; color: #f1f5f9; }
-    .block-container { padding-top: 1rem; padding-bottom: 3rem; max-width: 960px; }
-    .bq-card {
-        background: linear-gradient(145deg, #131b2e, #0f1626);
-        border: 1px solid #1e293b;
-        border-radius: 14px;
-        padding: 14px 16px;
-        margin-bottom: 12px;
-        box-shadow: 0 4px 14px rgba(0,0,0,0.35);
+    .stApp { background: linear-gradient(180deg, #090f1d 0%, #050811 100%); color: #f8fafc; font-family: "Inter", "Segoe UI", system-ui, sans-serif; }
+    footer, #MainMenu, .stDeployButton { visibility: hidden; display: none !important; }
+    header[data-testid="stHeader"] { background: rgba(5, 8, 17, 0.7) !important; backdrop-filter: blur(8px); }
+    .block-container { padding-top: 1.0rem !important; padding-bottom: 2.5rem !important; max-width: 1420px; }
+    section[data-testid="stSidebar"] { background: #0a1120 !important; border-right: 1px solid rgba(148, 163, 184, 0.14) !important; }
+    section[data-testid="stSidebar"] .block-container { padding-top: 1.1rem !important; padding-bottom: 1.5rem !important; }
+
+    .sidebar-header-box {
+        background: linear-gradient(135deg, #111c33 0%, #0b1222 100%);
+        border: 1px solid rgba(56, 189, 248, 0.30); border-left: 4px solid #38bdf8;
+        border-radius: 12px; padding: 0.70rem 0.85rem; margin-bottom: 0.75rem;
     }
-    .bq-card-alert-max {
-        background: linear-gradient(145deg, #063729, #0a2922);
-        border: 2px solid #10b981;
-        border-radius: 14px;
-        padding: 14px 16px;
-        margin-bottom: 12px;
+    .sidebar-header-title { font-size: 1.02rem; font-weight: 900; color: #ffffff; }
+    .sidebar-header-sub { font-size: 0.75rem; color: #94a3b8; margin-top: 0.15rem; }
+
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.8rem; background: #0f172a; border: 1px solid rgba(148, 163, 184, 0.16); border-left: 5px solid #38bdf8; border-radius: 14px; padding: 0.85rem 1.2rem; margin-bottom: 0.85rem; }
+    .top-bar-title { font-size: 1.32rem; font-weight: 900; letter-spacing: -0.02em; color: #ffffff; }
+    .top-bar-sub { font-size: 0.80rem; color: #94a3b8; margin-top: 0.12rem; }
+    .status-chip { display: inline-block; padding: 0.26rem 0.70rem; border-radius: 999px; font-size: 0.76rem; font-weight: 800; background: #1e293b; border: 1px solid rgba(148, 163, 184, 0.25); color: #e2e8f0; margin: 0.15rem 0.25rem 0 0; }
+    .status-chip-ok     { background: rgba(16, 185, 129, 0.18); border-color: #34d399; color: #6ee7b7; }
+    .status-chip-darkg  { background: #065f46; border-color: #10b981; color: #ecfdf5; }
+    .status-chip-lightg { background: rgba(74, 222, 128, 0.20); border-color: #4ade80; color: #bbf7d0; }
+
+    div.stButton > button, button[data-testid="stBaseButton-primary"], button[data-testid="baseButton-primary"], button[data-testid="stBaseButton-secondary"], button[data-testid="baseButton-secondary"] {
+        border-radius: 11px !important; font-weight: 800 !important; font-size: 0.88rem !important;
+        padding: 0.54rem 0.90rem !important; min-height: 46px !important; transition: all 0.15s ease !important;
     }
-    .bq-card-alert-mid {
-        background: linear-gradient(145deg, #2b2108, #1e1808);
-        border: 1px solid #f59e0b;
-        border-radius: 14px;
-        padding: 14px 16px;
-        margin-bottom: 12px;
+    div.stButton > button[kind="primary"], button[data-testid="stBaseButton-primary"], button[data-testid="baseButton-primary"] {
+        background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%) !important; color: #ffffff !important; border: 1px solid #38bdf8 !important;
     }
-    .bq-badge-live {
-        background: #dc2626; color: white; font-weight: 700;
-        padding: 2px 8px; border-radius: 999px; font-size: 0.78rem;
+    div.stButton > button[kind="secondary"], button[data-testid="stBaseButton-secondary"], button[data-testid="baseButton-secondary"] {
+        background: #131c31 !important; color: #cbd5e1 !important; border: 1px solid rgba(148, 163, 184, 0.22) !important;
     }
-    .bq-badge-comp {
-        background: #1d4ed8; color: #dbeafe; font-weight: 600;
-        padding: 2px 8px; border-radius: 6px; font-size: 0.75rem;
+    section[data-testid="stSidebar"] div.stButton > button {
+        min-height: 38px !important; padding: 0.36rem 0.60rem !important; font-size: 0.80rem !important;
     }
-    .bq-badge-h60 {
-        background: #059669; color: white; font-weight: 700;
-        padding: 2px 8px; border-radius: 6px; font-size: 0.75rem;
+
+    /* LES 4 GRANDS ONGLETS PLEINE LARGEUR */
+    div.stElementContainer:has(.nav-marker) + div[data-testid="stHorizontalBlock"],
+    div[data-testid="stElementContainer"]:has(.nav-marker) + div[data-testid="stHorizontalBlock"] {
+        background: #0d1424 !important; border: 1px solid rgba(148, 163, 184, 0.22) !important;
+        border-radius: 16px !important; padding: 0.45rem !important; margin-bottom: 1.0rem !important; gap: 0.50rem !important;
     }
-    .bq-player-row {
-        background: rgba(15, 23, 42, 0.75);
-        border: 1px solid #1e293b;
-        border-radius: 10px;
-        padding: 10px 12px;
-        margin-top: 8px;
+    div.stElementContainer:has(.nav-marker) + div[data-testid="stHorizontalBlock"] button,
+    div[data-testid="stElementContainer"]:has(.nav-marker) + div[data-testid="stHorizontalBlock"] button {
+        min-height: 68px !important; border-radius: 13px !important; padding: 0.65rem 0.90rem !important;
+        text-align: left !important; justify-content: flex-start !important;
     }
-    .stButton > button {
-        border-radius: 10px;
-        font-weight: 600;
-        min-height: 44px;
+    div.stElementContainer:has(.nav-marker) + div[data-testid="stHorizontalBlock"] button p,
+    div[data-testid="stElementContainer"]:has(.nav-marker) + div[data-testid="stHorizontalBlock"] button p {
+        font-size: 0.90rem !important; font-weight: 800 !important; line-height: 1.30 !important; white-space: pre-line !important;
     }
+    div[data-testid="stElementContainer"]:has(.nav-marker) + div[data-testid="stHorizontalBlock"] [data-testid="stColumn"]:nth-child(1) button[data-testid="stBaseButton-primary"] {
+        background: linear-gradient(135deg, rgba(6, 95, 70, 0.65) 0%, rgba(15, 23, 42, 0.96) 100%) !important;
+        border: 2px solid #10b981 !important; color: #ffffff !important;
+    }
+    div[data-testid="stElementContainer"]:has(.nav-marker) + div[data-testid="stHorizontalBlock"] [data-testid="stColumn"]:nth-child(2) button[data-testid="stBaseButton-primary"] {
+        background: linear-gradient(135deg, rgba(245, 158, 11, 0.35) 0%, rgba(15, 23, 42, 0.96) 100%) !important;
+        border: 2px solid #fbbf24 !important; color: #ffffff !important;
+    }
+    div[data-testid="stElementContainer"]:has(.nav-marker) + div[data-testid="stHorizontalBlock"] [data-testid="stColumn"]:nth-child(3) button[data-testid="stBaseButton-primary"] {
+        background: linear-gradient(135deg, rgba(2, 132, 199, 0.38) 0%, rgba(15, 23, 42, 0.96) 100%) !important;
+        border: 2px solid #38bdf8 !important; color: #ffffff !important;
+    }
+    div[data-testid="stElementContainer"]:has(.nav-marker) + div[data-testid="stHorizontalBlock"] [data-testid="stColumn"]:nth-child(4) button[data-testid="stBaseButton-primary"] {
+        background: linear-gradient(135deg, rgba(16, 185, 129, 0.42) 0%, rgba(6, 78, 59, 0.92) 100%) !important;
+        border: 2px solid #34d399 !important; color: #ffffff !important;
+    }
+
+    /* LES 3 BOUTONS COLORÉS DU RADAR LIVE */
+    div[data-testid="stElementContainer"]:has(.radar-filter-marker) + div[data-testid="stHorizontalBlock"],
+    div.stElementContainer:has(.radar-filter-marker) + div[data-testid="stHorizontalBlock"] {
+        background: #0b1120 !important; border: 1px solid rgba(148, 163, 184, 0.18) !important;
+        border-radius: 14px !important; padding: 0.45rem !important; margin: 0.65rem 0 1.0rem 0 !important; gap: 0.55rem !important;
+    }
+    div[data-testid="stElementContainer"]:has(.radar-filter-marker) + div[data-testid="stHorizontalBlock"] [data-testid="stColumn"]:nth-child(2) button,
+    div.stElementContainer:has(.radar-filter-marker) + div[data-testid="stHorizontalBlock"] > div:nth-child(2) button {
+        background: linear-gradient(135deg, #064e3b 0%, #065f46 100%) !important;
+        border: 2px solid #10b981 !important; color: #ecfdf5 !important;
+        box-shadow: 0 3px 12px rgba(6, 95, 70, 0.45) !important;
+    }
+    div[data-testid="stElementContainer"]:has(.radar-filter-marker) + div[data-testid="stHorizontalBlock"] [data-testid="stColumn"]:nth-child(3) button,
+    div.stElementContainer:has(.radar-filter-marker) + div[data-testid="stHorizontalBlock"] > div:nth-child(3) button {
+        background: linear-gradient(135deg, #16a34a 0%, #22c55e 100%) !important;
+        border: 2px solid #86efac !important; color: #04130a !important;
+        box-shadow: 0 3px 12px rgba(34, 197, 94, 0.35) !important;
+    }
+
+    .action-guide {
+        display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem;
+        background: #111b30; border: 1px solid rgba(56, 189, 248, 0.35); border-left: 5px solid #38bdf8;
+        border-radius: 12px; padding: 0.78rem 1.1rem; margin-bottom: 0.90rem; font-size: 0.90rem; color: #e2e8f0;
+    }
+    .action-guide-gold { border-color: rgba(245, 158, 11, 0.45); border-left-color: #fbbf24; }
+    .action-guide-ok   { border-color: rgba(16, 185, 129, 0.55); border-left-color: #10b981; background: rgba(6, 78, 59, 0.25); }
+
+    .sec-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; border-bottom: 1px solid rgba(148, 163, 184, 0.14); padding-bottom: 0.45rem; margin: 1.25rem 0 0.80rem 0; }
+    .sec-title { font-size: 1.06rem; font-weight: 900; color: #ffffff; }
+    .sec-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 0.55rem; vertical-align: middle; }
+    .sec-sub { font-size: 0.79rem; color: #94a3b8; font-weight: 600; }
+
+    .match-banner { background: linear-gradient(135deg, #162238 0%, #0f172a 100%); border: 1px solid rgba(56, 189, 248, 0.25); border-left: 5px solid #38bdf8; border-radius: 12px; padding: 0.85rem 1.15rem; margin-bottom: 0.9rem; }
+    .match-banner-title { font-size: 1.12rem; font-weight: 900; color: #ffffff; }
+    .match-banner-sub { font-size: 0.81rem; color: #94a3b8; margin-top: 0.18rem; }
+
+    /* CARTES DES 2 RADARS LIVE */
+    .live-alert-ppp {
+        background: linear-gradient(135deg, rgba(6, 78, 59, 0.76) 0%, rgba(4, 47, 36, 0.88) 50%, #09121e 100%);
+        border: 2.5px solid #10b981; border-left: 10px solid #059669;
+        border-radius: 16px; padding: 1.05rem 1.2rem; margin-bottom: 0.55rem;
+        box-shadow: 0 0 28px rgba(16, 185, 129, 0.28);
+    }
+    .live-alert-pp {
+        background: linear-gradient(135deg, rgba(22, 163, 74, 0.34) 0%, rgba(20, 83, 45, 0.50) 50%, #0b1322 100%);
+        border: 2px solid #4ade80; border-left: 10px solid #22c55e;
+        border-radius: 16px; padding: 1.05rem 1.2rem; margin-bottom: 0.55rem;
+        box-shadow: 0 0 22px rgba(74, 222, 128, 0.20);
+    }
+
+    .badge-tier-ppp { font-size: 0.84rem; font-weight: 900; padding: 0.26rem 0.72rem; border-radius: 8px; background: #065f46; color: #ecfdf5; border: 1.5px solid #34d399; }
+    .badge-tier-pp  { font-size: 0.84rem; font-weight: 900; padding: 0.26rem 0.72rem; border-radius: 8px; background: #4ade80; color: #04130a; border: 1.5px solid #bbf7d0; }
+    .badge-age-alert { font-size: 0.78rem; font-weight: 800; padding: 0.24rem 0.64rem; border-radius: 8px; background: rgba(56, 189, 248, 0.16); color: #bae6fd; border: 1px solid rgba(56, 189, 248, 0.38); }
+
+    .live-match-strip {
+        display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.55rem;
+        background: rgba(6, 11, 22, 0.88); border: 1px solid rgba(148, 163, 184, 0.28);
+        border-radius: 10px; padding: 0.58rem 0.90rem; margin-bottom: 0.80rem;
+    }
+    .live-match-name { font-size: 1.16rem; font-weight: 900; color: #ffffff; }
+    .live-comp-badge { font-size: 0.74rem; font-weight: 900; padding: 0.20rem 0.56rem; border-radius: 6px; background: rgba(56, 189, 248, 0.18); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.42); margin-right: 0.45rem; text-transform: uppercase; }
+    .live-clock-badge { font-size: 0.85rem; font-weight: 900; padding: 0.24rem 0.68rem; border-radius: 8px; background: rgba(239, 68, 68, 0.25); color: #fca5a5; border: 1px solid #ef4444; }
+    .live-player-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.55rem; margin-bottom: 0.58rem; }
+    .live-player-name { font-size: 1.30rem; font-weight: 900; color: #ffffff; }
+    .live-team-sub { font-size: 0.90rem; font-weight: 700; color: #cbd5e1; margin-left: 0.40rem; }
+    .live-market-ppp { font-size: 0.90rem; font-weight: 900; padding: 0.34rem 0.86rem; border-radius: 8px; background: #10b981; color: #03150e; }
+    .live-market-pp  { font-size: 0.90rem; font-weight: 900; padding: 0.34rem 0.86rem; border-radius: 8px; background: #4ade80; color: #04130a; }
+    .live-proofs-box { background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(148, 163, 184, 0.16); border-radius: 9px; padding: 0.62rem 0.85rem; font-size: 0.86rem; color: #f1f5f9; line-height: 1.5; }
+    .live-radar-empty { background: #0f172a; border: 1px dashed rgba(148, 163, 184, 0.32); border-radius: 14px; padding: 1.25rem 1.1rem; text-align: center; color: #94a3b8; margin-bottom: 1rem; }
+
+    .score-gauge-wrap { background: rgba(15, 23, 42, 0.9); border-radius: 999px; height: 7px; width: 100%; overflow: hidden; margin-bottom: 0.60rem; border: 1px solid rgba(148, 163, 184, 0.18); }
+    .score-gauge-fill-ppp { background: linear-gradient(90deg, #10b981, #34d399); height: 100%; border-radius: 999px; }
+    .score-gauge-fill-pp  { background: linear-gradient(90deg, #22c55e, #86efac); height: 100%; border-radius: 999px; }
+
+    /* MATCHS EN COURS */
+    .ongoing-card { background: linear-gradient(155deg, #111c33 0%, #0b1222 100%); border: 1px solid rgba(56, 189, 248, 0.32); border-left: 5px solid #ef4444; border-radius: 15px; padding: 1rem 1.15rem; margin-bottom: 0.95rem; }
+    .ongoing-hdr { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; padding-bottom: 0.6rem; margin-bottom: 0.65rem; border-bottom: 1px solid rgba(148, 163, 184, 0.16); }
+    .ongoing-ko { font-size: 0.78rem; font-weight: 900; padding: 0.20rem 0.56rem; border-radius: 6px; background: #1e293b; color: #e2e8f0; border: 1px solid rgba(148, 163, 184, 0.28); margin-right: 0.45rem; }
+    .ongoing-teams { font-size: 1.10rem; font-weight: 900; color: #ffffff; }
+    .ongoing-score-box { display: flex; align-items: center; gap: 0.5rem; background: #060b16; border: 1px solid rgba(239, 68, 68, 0.55); border-radius: 9px; padding: 0.28rem 0.78rem; }
+    .ongoing-score { font-size: 1.16rem; font-weight: 900; color: #ffffff; }
+    .ongoing-min { font-size: 0.82rem; font-weight: 900; color: #fca5a5; }
+    .ongoing-scorers-bar { background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(52, 211, 153, 0.35); border-radius: 8px; padding: 0.45rem 0.75rem; margin-bottom: 0.65rem; font-size: 0.83rem; font-weight: 800; color: #6ee7b7; }
+    .ongoing-player-line { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.45rem; background: rgba(15, 23, 42, 0.82); border: 1px solid rgba(148, 163, 184, 0.14); border-radius: 8px; padding: 0.48rem 0.72rem; margin-bottom: 0.38rem; font-size: 0.84rem; }
+    .ongoing-player-hit { background: rgba(6, 78, 59, 0.38) !important; border-color: #10b981 !important; }
+
+    /* TICKETS & BILAN */
+    .combi-card { background: #10182b; border: 1px solid rgba(148, 163, 184, 0.20); border-radius: 14px; padding: 1rem 1.15rem; margin-bottom: 0.55rem; }
+    .combi-card-safest { border: 2.5px solid #10b981 !important; background: linear-gradient(155deg, rgba(6, 78, 59, 0.42) 0%, #0d1729 65%) !important; }
+    .combi-card-won  { border: 2px solid #10b981 !important; background: linear-gradient(155deg, rgba(6, 95, 70, 0.48) 0%, #091815 65%) !important; }
+    .combi-card-lost { border: 2px solid #ef4444 !important; background: linear-gradient(155deg, rgba(127, 29, 29, 0.35) 0%, #10182b 65%) !important; opacity: 0.92; }
+    .combi-card-live { border: 2px solid #f59e0b !important; background: linear-gradient(155deg, rgba(120, 53, 15, 0.35) 0%, #10182b 65%) !important; }
+
+    .combi-hdr { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.55rem; padding-bottom: 0.45rem; border-bottom: 1px solid rgba(148, 163, 184, 0.15); }
+    .combi-title { font-size: 0.98rem; font-weight: 900; color: #ffffff; }
+    .combi-odds { font-size: 1.02rem; font-weight: 900; padding: 0.24rem 0.72rem; border-radius: 8px; }
+    .safest-crown { display: inline-block; font-size: 0.74rem; font-weight: 900; padding: 0.20rem 0.62rem; border-radius: 7px; background: #10b981; color: #04130d; margin-left: 0.45rem; }
+    .ev-crown { display: inline-block; font-size: 0.74rem; font-weight: 900; padding: 0.20rem 0.62rem; border-radius: 7px; background: #fbbf24; color: #050810; margin-left: 0.45rem; }
+    .st-pill-gagnant { display: inline-block; font-size: 0.76rem; font-weight: 900; padding: 0.20rem 0.65rem; border-radius: 7px; background: #10b981; color: #04130d; margin-left: 0.45rem; }
+    .st-pill-perdant { display: inline-block; font-size: 0.76rem; font-weight: 900; padding: 0.20rem 0.65rem; border-radius: 7px; background: #ef4444; color: #ffffff; margin-left: 0.45rem; }
+    .st-pill-encours { display: inline-block; font-size: 0.76rem; font-weight: 900; padding: 0.20rem 0.65rem; border-radius: 7px; background: rgba(245, 158, 11, 0.24); border: 1px solid #fbbf24; color: #fde68a; margin-left: 0.45rem; }
+
+    .ko-badge-av { display: inline-block; font-size: 0.74rem; font-weight: 900; padding: 0.20rem 0.62rem; border-radius: 7px; background: rgba(16, 185, 129, 0.18); border: 1px solid #34d399; color: #6ee7b7; margin-left: 0.45rem; }
+    .ko-badge-live { display: inline-block; font-size: 0.74rem; font-weight: 900; padding: 0.20rem 0.62rem; border-radius: 7px; background: rgba(239, 68, 68, 0.22); border: 1px solid #f87171; color: #fca5a5; margin-left: 0.45rem; }
+
+    .combi-leg { background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(148, 163, 184, 0.15); border-radius: 10px; padding: 0.62rem 0.85rem; margin-bottom: 0.48rem; display: flex; justify-content: space-between; align-items: center; gap: 0.65rem; font-size: 0.86rem; }
+    .combi-leg-won { background: rgba(6, 78, 59, 0.42) !important; border: 1.5px solid #10b981 !important; }
+    .combi-leg-lost { background: rgba(127, 29, 29, 0.28) !important; border: 1px solid rgba(239, 68, 68, 0.45) !important; opacity: 0.78; }
+
+    .mkt-pill-buteur { display: inline-block; font-size: 0.76rem; font-weight: 900; padding: 0.20rem 0.58rem; border-radius: 6px; background: rgba(244, 63, 94, 0.24); border: 1px solid #fb7185; color: #ffe4e6; margin-right: 0.45rem; }
+    .mkt-pill-passeur { display: inline-block; font-size: 0.76rem; font-weight: 900; padding: 0.20rem 0.58rem; border-radius: 6px; background: rgba(14, 165, 233, 0.26); border: 1px solid #38bdf8; color: #e0f2fe; margin-right: 0.45rem; }
+    .mkt-pill-decisif { display: inline-block; font-size: 0.76rem; font-weight: 900; padding: 0.20rem 0.58rem; border-radius: 6px; background: rgba(168, 85, 247, 0.26); border: 1px solid #c084fc; color: #f3e8ff; margin-right: 0.45rem; }
+    .leg-hit-badge { display: inline-block; font-size: 0.76rem; font-weight: 900; padding: 0.20rem 0.62rem; border-radius: 6px; background: #10b981; color: #04130d; margin-left: 0.45rem; }
+    .leg-miss-badge { display: inline-block; font-size: 0.74rem; font-weight: 900; padding: 0.18rem 0.55rem; border-radius: 6px; background: rgba(239, 68, 68, 0.25); border: 1px solid #f87171; color: #fca5a5; margin-left: 0.45rem; }
+    .leg-live-badge { display: inline-block; font-size: 0.72rem; font-weight: 800; padding: 0.16rem 0.50rem; border-radius: 6px; background: rgba(245, 158, 11, 0.20); border: 1px solid #fbbf24; color: #fde68a; margin-left: 0.45rem; }
+    .over-badge { display: inline-block; font-size: 0.68rem; font-weight: 900; padding: 0.12rem 0.45rem; border-radius: 5px; background: rgba(245, 158, 11, 0.18); border: 1px solid rgba(251, 191, 36, 0.50); color: #fbbf24; margin-left: 0.35rem; }
+    .pen-badge { display: inline-block; font-size: 0.68rem; font-weight: 900; padding: 0.12rem 0.45rem; border-radius: 5px; background: rgba(16, 185, 129, 0.18); border: 1px solid rgba(52, 211, 153, 0.50); color: #34d399; margin-left: 0.35rem; }
+
+    .kpi-mini { background: #10182b; border: 1px solid rgba(148, 163, 184, 0.18); border-radius: 12px; padding: 0.80rem 1rem; margin-bottom: 0.85rem; }
+    .kpi-mini-lbl { font-size: 0.72rem; color: #94a3b8; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; }
+    .kpi-mini-val { font-size: 1.48rem; font-weight: 900; color: #ffffff; margin-top: 0.15rem; }
+
+    textarea, input, div[data-baseweb="textarea"] > div, div[data-baseweb="input"] > div, div[data-baseweb="base-input"] {
+        background-color: #0e1628 !important; color: #f8fafc !important; -webkit-text-fill-color: #f8fafc !important;
+        border-color: rgba(148, 163, 184, 0.28) !important; caret-color: #38bdf8 !important;
+    }
+    button[data-testid="stExpandSidebarButton"], button[data-testid="baseButton-header"] {
+        background-color: #1e293b !important; color: #38bdf8 !important; border: 1px solid #38bdf8 !important; border-radius: 8px !important;
+    }
+    div[data-testid="stExpander"] { background: #0e1628 !important; border: 1px solid rgba(148, 163, 184, 0.18) !important; border-radius: 12px !important; }
+    div[role="radiogroup"] label, div[role="radiogroup"] label p, div[role="radiogroup"] span,
+    div[data-testid="stCheckbox"] label, div[data-testid="stCheckbox"] p { color: #f8fafc !important; font-weight: 800 !important; }
 </style>
 """, unsafe_allow_html=True)
 
-# =====================================================================
-# CONSTANTES, COMPÉTITIONS & FICHIERS DE DONNÉES
-# =====================================================================
-FICHIER_CONFIG = "config_buteur.json"
-FICHIER_MATCHS = "matchs_jour.json"
-FICHIER_ANALYSES = "analyses_buteur.json"
-FICHIER_LIVE = "live_buteur.json"
-FICHIER_BILAN = "bilan_buteur.json"
-
-COMPETITIONS_ESPN = {
-    "Ligue des Champions": "uefa.champions",
-    "Ligue Europa": "uefa.europa",
-    "Conference League": "uefa.europa.conf",
-    "Ligue 1": "fra.1",
-    "Premier League": "eng.1",
-    "La Liga": "esp.1",
-    "Serie A": "ita.1",
-    "Bundesliga": "ger.1",
-    "Eredivisie": "ned.1",
-    "Liga Portugal": "por.1",
-    "Pro League": "bel.1",
-}
-
-GROUPE_EUROPE = ["Ligue des Champions", "Ligue Europa", "Conference League"]
-GROUPE_TOP_C1 = ["Ligue des Champions", "Ligue 1", "Premier League", "La Liga", "Serie A", "Bundesliga"]
-
-MODELES_DISPO = [
-    "gemini-3.5-flash-lite",
-    "gemini-3.8-flash",
-    "gemini-2.5-flash",
-]
-
-# =====================================================================
-# UTILITAIRES JSON & SYNCHRONISATION GITHUB
-# =====================================================================
-def lire_json(chemin, defaut):
-    if os.path.exists(chemin):
-        try:
-            with open(chemin, "r", encoding="utf-8") as f:
-                return json.load(f)
-        except Exception:
-            pass
-    return defaut
-
-def ecrire_json_local(chemin, data):
-    try:
-        with open(chemin, "w", encoding="utf-8") as f:
-            json.dump(data, f, ensure_ascii=False, indent=2)
-    except Exception:
-        pass
-
-def get_secret(cle, defaut=""):
-    try:
-        if cle in st.secrets:
-            return str(st.secrets[cle]).strip()
-    except Exception:
-        pass
-    return os.environ.get(cle, defaut).strip()
-
-def charger_config():
-    cfg_defaut = {
-        "api_key": get_secret("GEMINI_API_KEY", ""),
-        "odds_api_key": get_secret("ODDS_API_KEY", ""),
-        "ntfy_topic": get_secret("NTFY_TOPIC", "buteur_quant_didier_2026"),
-        "github_token": get_secret("GITHUB_TOKEN", ""),
-        "github_repo": get_secret("GITHUB_REPO", "didiermusy/buteur-quant"),
-        "modele_ia": "gemini-3.5-flash-lite",
-        "ligues_actives": list(COMPETITIONS_ESPN.keys()),
-        "pilote_auto": True,
-        "filtre_ultra_ouvert": True,
-        "seuil_over_25": 1.75,
-        "seuil_favori": 1.55,
-    }
-    sauve = lire_json(FICHIER_CONFIG, {})
-    for k, v in cfg_defaut.items():
-        if k not in sauve or (k in ["api_key", "odds_api_key", "github_token"] and not sauve[k]):
-            sauve[k] = v
-    if sauve.get("modele_ia") not in MODELES_DISPO:
-        sauve["modele_ia"] = "gemini-3.5-flash-lite"
-    return sauve
-
-def pousser_fichier_github(chemin_fichier, contenu_obj, cfg, message_commit="Auto-update Buteur-Quant"):
-    ecrire_json_local(chemin_fichier, contenu_obj)
-    token = cfg.get("github_token", "").strip()
-    repo = cfg.get("github_repo", "").strip()
-    if not token or not repo or "/" not in repo:
-        return False
-    url = f"https://api.github.com/repos/{repo}/contents/{chemin_fichier}"
-    headers = {
-        "Authorization": f"token {token}",
-        "Accept": "application/vnd.github.v3+json"
-    }
-    try:
-        r_get = requests.get(url, headers=headers, timeout=8)
-        sha = r_get.json().get("sha") if r_get.status_code == 200 else None
-        contenu_str = json.dumps(contenu_obj, ensure_ascii=False, indent=2)
-        payload = {
-            "message": message_commit,
-            "content": base64.b64encode(contenu_str.encode("utf-8")).decode("utf-8"),
-        }
-        if sha:
-            payload["sha"] = sha
-        r_put = requests.put(url, headers=headers, json=payload, timeout=10)
-        return r_put.status_code in (200, 201)
-    except Exception:
-        return False
-
-def envoyer_push_ntfy(titre, message, topic, priorite="high"):
-    if not topic:
-        return False
-    try:
-        requests.post(
-            f"https://ntfy.sh/{topic.strip()}",
-            data=message.encode("utf-8"),
-            headers={
-                "Title": titre.encode("latin-1", "ignore").decode("latin-1"),
-                "Priority": priorite,
-                "Tags": "soccer,rotating_light"
-            },
-            timeout=6
-        )
-        return True
-    except Exception:
-        return False
-
-def jouer_son_alerte():
-    components.html("""
+components.html(
+    """
     <script>
-    try {
-        const ctx = new (window.AudioContext || window.webkitAudioContext)();
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-        osc.type = 'triangle';
-        osc.frequency.setValueAtTime(880, ctx.currentTime);
-        osc.frequency.setValueAtTime(1174.66, ctx.currentTime + 0.15);
-        gain.gain.setValueAtTime(0.25, ctx.currentTime);
-        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.45);
-        osc.connect(gain);
-        gain.connect(ctx.destination);
-        osc.start();
-        osc.stop(ctx.currentTime + 0.45);
-    } catch(e) {}
+    (function() {
+        const w = window.parent || window;
+        if (!w._bqAudioInit) {
+            w._bqAudioInit = true;
+            w._bqPlayAlarm = function() {
+                try {
+                    const AC = w.AudioContext || w.webkitAudioContext;
+                    if (!w._bqCtx) w._bqCtx = new AC();
+                    if (w._bqCtx.state === "suspended") w._bqCtx.resume();
+                    const ctx = w._bqCtx;
+                    const notes = [880, 1174.66, 1318.51, 1760, 2093, 2637];
+                    notes.forEach((freq, i) => {
+                        const osc = ctx.createOscillator();
+                        const gain = ctx.createGain();
+                        osc.type = "triangle";
+                        osc.frequency.setValueAtTime(freq, ctx.currentTime + i * 0.14);
+                        gain.gain.setValueAtTime(0.001, ctx.currentTime + i * 0.14);
+                        gain.gain.exponentialRampToValueAtTime(0.42, ctx.currentTime + i * 0.14 + 0.03);
+                        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.14 + 0.36);
+                        osc.connect(gain); gain.connect(ctx.destination);
+                        osc.start(ctx.currentTime + i * 0.14);
+                        osc.stop(ctx.currentTime + i * 0.14 + 0.38);
+                    });
+                } catch(e) {}
+            };
+            const unlock = function() {
+                try {
+                    const AC = w.AudioContext || w.webkitAudioContext;
+                    if (!w._bqCtx) w._bqCtx = new AC();
+                    if (w._bqCtx.state === "suspended") w._bqCtx.resume();
+                } catch(e) {}
+            };
+            w.document.addEventListener("click", unlock, { passive: true });
+            w.document.addEventListener("keydown", unlock, { passive: true });
+        }
+    })();
     </script>
-    """, height=0)
+    """,
+    height=0,
+)
+
 
 # =====================================================================
-# PRÉ-FILTRE GRATUIT ESPN « MATCHS ULTRA-OUVERTS » (0 €)
+# 2. PERSISTANCE LOCALE & SYNCHRONISATION GITHUB (MISSION 2)
 # =====================================================================
-def _us_vers_dec(ml):
-    """Convertit une cote américaine ESPN (+150 / -200) en cote décimale."""
+FICHIER_CONFIG = os.path.join(BASE_DIR, "config_buteur.json")
+FICHIER_ANALYSES = os.path.join(BASE_DIR, "analyses_buteur.json")
+FICHIER_LIVE = os.path.join(BASE_DIR, "live_buteur.json")
+FICHIER_COTES_COMBIS = os.path.join(BASE_DIR, "cotes_combis_buteur.json")
+FICHIER_JEUX_JOUES = os.path.join(BASE_DIR, "jeux_joues_buteur.json")
+FICHIER_ALERTES_HISTO = os.path.join(BASE_DIR, "alertes_radar_histo.json")
+FICHIER_BILAN_LIVES = os.path.join(BASE_DIR, "bilan_lives.json")
+
+
+def _lire_secret_streamlit(nom: str, defaut: str = "") -> str:
     try:
-        v = float(ml)
-        if v == 0:
-            return None
-        return round(1 + (v / 100.0), 2) if v > 0 else round(1 + (100.0 / abs(v)), 2)
+        if nom in st.secrets:
+            return str(st.secrets[nom]).strip()
+    except Exception:
+        pass
+    return os.environ.get(nom, defaut)
+
+
+def charger_config() -> dict:
+    cfg = mb.charger_json_local(FICHIER_CONFIG)
+    ligues_def = _ligues_par_defaut()
+    ligues_sauv = cfg.get("ligues_choisies")
+    if not isinstance(ligues_sauv, list) or not ligues_sauv:
+        ligues_sauv = ligues_def
+    else:
+        ligues_sauv = [x for x in ligues_sauv if x in TOUS_NOMS_LIGUES] or ligues_def
+    return {
+        "api_key": cfg.get("api_key") or _lire_secret_streamlit("GEMINI_API_KEY", ""),
+        "odds_api_key": cfg.get("odds_api_key") or _lire_secret_streamlit("ODDS_API_KEY", ""),
+        "ntfy_topic": cfg.get("ntfy_topic") or _lire_secret_streamlit("NTFY_TOPIC", ""),
+        "github_token": cfg.get("github_token") or _lire_secret_streamlit("GITHUB_TOKEN", ""),
+        "github_repo": cfg.get("github_repo") or _lire_secret_streamlit("GITHUB_REPO", ""),
+        "ligues_choisies": ligues_sauv,
+        "audit_auto_actif": bool(cfg.get("audit_auto_actif", True)),
+        "modele_ia": cfg.get("modele_ia") or "gemini-3.5-flash-lite",
+    }
+
+
+def sauvegarder_config(api_k: str, odds_k: str, ntfy_top: str, gh_tok: str, gh_repo: str, ligues_list: list, audit_auto: bool, modele_ia: str = "gemini-3.5-flash-lite"):
+    mb.sauver_json_local(FICHIER_CONFIG, {
+        "api_key": api_k.strip(),
+        "odds_api_key": odds_k.strip(),
+        "ntfy_topic": ntfy_top.strip(),
+        "github_token": gh_tok.strip(),
+        "github_repo": gh_repo.strip(),
+        "ligues_choisies": ligues_list,
+        "audit_auto_actif": bool(audit_auto),
+        "modele_ia": modele_ia,
+    })
+    if gh_tok.strip() and gh_repo.strip():
+        mb.sync_fichier_vers_github(FICHIER_CONFIG, "config_buteur.json", gh_tok.strip(), gh_repo.strip(), message_commit="update config_buteur.json")
+
+
+def _sync_gh(local_path: str, repo_name: str, msg: str = ""):
+    gh_tok = st.session_state.get("_gh_token", "")
+    gh_rep = st.session_state.get("_gh_repo", "")
+    if gh_tok and gh_rep:
+        mb.sync_fichier_vers_github(local_path, repo_name, gh_tok, gh_rep, message_commit=msg)
+
+
+def charger_analyses() -> dict: return mb.charger_json_local(FICHIER_ANALYSES)
+def charger_live() -> dict: return mb.charger_json_local(FICHIER_LIVE)
+def charger_cotes_combis() -> dict: return mb.charger_json_local(FICHIER_COTES_COMBIS)
+def charger_jeux_joues() -> dict: return mb.charger_json_local(FICHIER_JEUX_JOUES)
+def charger_bilan_lives() -> dict: return mb.charger_json_local(FICHIER_BILAN_LIVES)
+
+
+def sauvegarder_analyse(cle: str, payload: dict):
+    toutes = mb.purger_anciens_matchs(charger_analyses())
+    toutes[cle] = payload
+    mb.sauver_json_local(FICHIER_ANALYSES, toutes)
+    _sync_gh(FICHIER_ANALYSES, "analyses_buteur.json", f"audit: {cle}")
+
+
+def sauvegarder_live(cle: str, payload: dict):
+    tous = mb.purger_anciens_matchs(charger_live())
+    tous[cle] = payload
+    mb.sauver_json_local(FICHIER_LIVE, tous)
+
+
+def sauvegarder_live_lot(maj_dict: dict):
+    if not maj_dict:
+        return
+    tous = mb.purger_anciens_matchs(charger_live())
+    tous.update(maj_dict)
+    mb.sauver_json_local(FICHIER_LIVE, tous)
+
+
+def sauvegarder_cotes_combis(d: dict):
+    cur = charger_cotes_combis()
+    cur.update(d)
+    mb.sauver_json_local(FICHIER_COTES_COMBIS, cur)
+
+
+def basculer_jeu_joue(jeu_id: str, actif: bool, payload: dict = None):
+    tous = charger_jeux_joues()
+    if actif and payload:
+        if jeu_id not in tous:
+            payload_save = dict(payload)
+            payload_save["ajoute_a"] = maintenant_fr().strftime("%H:%M:%S")
+            tous[jeu_id] = payload_save
+    else:
+        tous.pop(jeu_id, None)
+    mb.sauver_json_local(FICHIER_JEUX_JOUES, tous)
+    _sync_gh(FICHIER_JEUX_JOUES, "jeux_joues_buteur.json", "update jeux joues")
+
+
+def get_gemini_client(key: str):
+    return genai.Client(api_key=key.strip()) if (key and key.strip()) else None
+
+
+def extraire_json_propre(texte: str) -> dict:
+    m = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", texte, re.DOTALL)
+    brut = m.group(1) if m else texte
+    d, f = brut.find("{"), brut.rfind("}")
+    if d != -1 and f != -1:
+        brut = brut[d:f + 1]
+    return json.loads(brut)
+
+
+def parse_dt_match(date_str: str, heure_str: str):
+    m_h = re.search(r"(\d{1,2})\s*[:hH]\s*(\d{2})", str(heure_str or ""))
+    if not m_h:
+        return None
+    try:
+        dt_d = datetime.strptime(str(date_str).strip(), "%d/%m/%Y")
+        return dt_d.replace(hour=int(m_h.group(1)), minute=int(m_h.group(2)), second=0)
     except Exception:
         return None
 
-def est_match_ultra_ouvert(comp_espn, cfg):
-    """
-    Filtre gratuit avant tout appel IA :
-    Conserve uniquement les matchs très ouverts (Over/Under >= 2.75, Over 2.5 <= seuil,
-    ou gros favori <= seuil) afin d'économiser 55% à 65% des crédits Gemini.
-    """
-    if not cfg.get("filtre_ultra_ouvert", True):
-        return True, "Filtre désactivé"
 
-    odds_list = comp_espn.get("odds") or []
-    if not odds_list:
-        return True, "Cotes non publiées (conservé)"
+def determiner_vague_horaire(heure_str: str) -> tuple[str, str]:
+    m = re.search(r"(\d{1,2})\s*[:hH]\s*(\d{2})", str(heure_str or ""))
+    if not m:
+        return "V_AUTRE", "Autres horaires"
+    mins = int(m.group(1)) * 60 + int(m.group(2))
+    if mins < 15 * 60:
+        return "V1_MATIN", "🌅 Vague 1 (Avant 15h00)"
+    if mins <= 18 * 60 + 15:
+        return "V2_APREM", "☀️ Vague 2 (15h00 – 18h15)"
+    if mins <= 20 * 60 + 15:
+        return "V3_SOIREE", "🌆 Vague 3 (18h30 – 20h15)"
+    return "V4_PRIME", "🌙 Vague 4 (20h30 – 23h59)"
 
-    o = odds_list[0]
-    ou_line = o.get("overUnder")
-    over_dec = _us_vers_dec(o.get("overOdds"))
-    home_dec = _us_vers_dec((o.get("homeTeamOdds") or {}).get("moneyLine"))
-    away_dec = _us_vers_dec((o.get("awayTeamOdds") or {}).get("moneyLine"))
 
-    seuil_over = float(cfg.get("seuil_over_25", 1.75))
-    seuil_fav = float(cfg.get("seuil_favori", 1.55))
+def detecter_vague_actuelle_auto(vagues_dispo: list) -> str:
+    now_hm = maintenant_fr().strftime("%H:%M")
+    _, lbl_now = determiner_vague_horaire(now_hm)
+    if lbl_now in vagues_dispo:
+        return lbl_now
+    for v in vagues_dispo:
+        if v != "Toutes les vagues":
+            return v
+    return "Toutes les vagues"
 
-    if ou_line is not None and float(ou_line) >= 2.75:
-        return True, f"Ligne O/U {ou_line}"
 
-    if ou_line is not None and float(ou_line) == 2.5 and over_dec is not None and over_dec <= seuil_over:
-        return True, f"Over 2.5 @{over_dec}"
+def determiner_statut_match_auto(date_str: str, heure_str: str, live_info: dict = None) -> tuple[str, str]:
+    if live_info:
+        min_l = int(live_info.get("minute", 0))
+        if live_info.get("termine") or (min_l >= 90 and any(k in str(live_info.get("faits_match", "")).lower() for k in ("terminé", "fin", "ft", "final"))):
+            return "TERMINE", "🏁 Terminé"
+        if min_l > 0:
+            return "EN_COURS", f"🔴 Direct ({min_l}')"
+    dt_ko = parse_dt_match(date_str, heure_str)
+    if not dt_ko:
+        return "A_VENIR", "⏳ À venir"
+    diff = (maintenant_fr() - dt_ko).total_seconds() / 60.0
+    if diff < -75:
+        return "A_VENIR", "⏳ À venir"
+    if -75 <= diff < 0:
+        return "H60", "🟢 Fenêtre H-60"
+    if 0 <= diff <= 145:
+        return "EN_COURS", f"🔴 Direct (~{min(90, int(diff))}')"
+    return "TERMINE", "🏁 Terminé"
 
-    if home_dec is not None and home_dec <= seuil_fav:
-        return True, f"Favori Dom @{home_dec}"
 
-    if away_dec is not None and away_dec <= seuil_fav:
-        return True, f"Favori Ext @{away_dec}"
+def calculer_score_passeur(score_decisif: float, creativite_xa: float) -> float:
+    return round(min(99.5, max(0.0, float(score_decisif) * 0.62 + float(creativite_xa) * 3.85)), 1)
 
-    if ou_line is None and home_dec is None and away_dec is None:
-        return True, "Cotes absentes"
 
-    return False, f"Fermé (O/U {ou_line}, Over @{over_dec}, 1/2 @{home_dec}/{away_dec})"
+def calculer_cote_passeur_anj(cote_buteur: float, creativite_xa: float) -> float:
+    cb = max(1.15, float(cote_buteur or 2.50))
+    ratio = 1.48 if creativite_xa >= 8.8 else (1.62 if creativite_xa >= 8.0 else 1.78)
+    return round(min(18.0, max(1.85, cb * ratio)), 2)
+
+
+def evaluer_value_cote(score: float, cote_reelle: float, est_decisif: bool = False) -> dict:
+    sc = max(1.0, min(99.5, float(score)))
+    if est_decisif:
+        p = max(0.08, min(0.84, 0.24 + (sc - 70.0) * 0.0145))
+    else:
+        p = max(0.06, min(0.76, 0.18 + (sc - 70.0) * 0.0125))
+    cote_juste = round(1.0 / p, 2)
+    cote_min_value = round(cote_juste * 1.05, 2)
+    if not cote_reelle or cote_reelle <= 1.01:
+        return {"p_estimee": round(p * 100, 1), "cote_juste": cote_juste, "cote_min_value": cote_min_value, "edge_pct": 0.0, "statut_value": "Cote non saisie"}
+    edge = round(((p * float(cote_reelle)) - 1.0) * 100.0, 1)
+    if edge >= 8.0:
+        st_v = f"💎 GROSSE VALUE (+{edge}%)"
+    elif edge >= 0.0:
+        st_v = f"✅ VALUE OK (+{edge}%)"
+    else:
+        st_v = f"⚠️ COTE TROP BASSE ({edge}%)"
+    return {"p_estimee": round(p * 100, 1), "cote_juste": cote_juste, "cote_min_value": cote_min_value, "edge_pct": edge, "statut_value": st_v}
+
+
+def _lire_cotes_joueur(entree: dict) -> tuple[float, float, float]:
+    if not isinstance(entree, dict):
+        return 0.0, 0.0, 0.0
+    return float(entree.get("buteur") or 0.0), float(entree.get("decisif") or 0.0), float(entree.get("passeur") or 0.0)
+
+
+def _badge_horaire_ticket(ticket: dict) -> str:
+    ko_h = str(ticket.get("premier_ko_heure") or "--:--").strip()
+    ko_dt = ticket.get("premier_ko_dt")
+    if isinstance(ko_dt, datetime) and ko_dt <= maintenant_fr():
+        return f'<span class="ko-badge-live">🔴 EN COURS ({_esc(ko_h)})</span>'
+    return f'<span class="ko-badge-av">🕒 À jouer avant {_esc(ko_h)}</span>'
+
+
+def _evaluer_statut_live_leg(leg: dict, live_jour_dict: dict) -> tuple[str, str]:
+    cle_m = f"{leg['date']}|{leg['match']}"
+    lv = live_jour_dict.get(cle_m)
+    if not lv:
+        return "A_VENIR", ""
+
+    m_type = leg.get("marche_type", "BUTEUR")
+    j_norm = mb.norm_txt(leg.get("joueur", ""))
+    min_l = int(lv.get("minute", 0))
+    est_fini = bool(lv.get("termine")) or (min_l >= 90 and any(k in str(lv.get("faits_match", "")).lower() for k in ("terminé", "fin", "ft", "final")))
+
+    for jl in lv.get("classement_live", []):
+        jl_n = mb.norm_txt(jl.get("Joueur", ""))
+        if j_norm and (j_norm in jl_n or jl_n in j_norm):
+            buts = int(jl.get("Buts Live", 0))
+            passes = int(jl.get("Passes D Live", 0))
+            if m_type == "BUTEUR" and buts >= 1:
+                return "GAGNE", f'<span class="leg-hit-badge">🏆 A MARQUÉ ({buts}⚽) • VALIDÉ</span>'
+            if m_type == "PASSEUR" and passes >= 1:
+                return "GAGNE", f'<span class="leg-hit-badge">🏆 PASSE D ({passes}🅰️) • VALIDÉ</span>'
+            if m_type == "DECISIF" and (buts >= 1 or passes >= 1):
+                detail_dp = f"{buts}⚽" if buts >= 1 else f"{passes}🅰️"
+                return "GAGNE", f'<span class="leg-hit-badge">🏆 DÉCISIF ({detail_dp}) • VALIDÉ</span>'
+            if est_fini:
+                return "PERDU", '<span class="leg-miss-badge">❌ NON VALIDÉ (FT)</span>'
+            if min_l > 0:
+                return "EN_COURS", f'<span class="leg-live-badge">🔴 En cours ({min_l}\')</span>'
+    return "A_VENIR", ""
+
+
+def _evaluer_statut_global_jeu(jeu: dict, live_jour_dict: dict) -> tuple[str, int, int]:
+    legs = jeu.get("legs") or []
+    if not legs:
+        return "EN_COURS", 0, 0
+    nb_g, nb_p = 0, 0
+    for lg in legs:
+        st_c, _ = _evaluer_statut_live_leg(lg, live_jour_dict)
+        if st_c == "GAGNE":
+            nb_g += 1
+        elif st_c == "PERDU":
+            nb_p += 1
+    if nb_p > 0:
+        return "PERDANT", nb_g, len(legs)
+    if nb_g == len(legs):
+        return "GAGNANT", nb_g, len(legs)
+    return "EN_COURS", nb_g, len(legs)
+
+
+def _render_legs_html_ticket(legs: list, badge_bg: str, live_jour_dict: dict) -> tuple[str, int, bool]:
+    legs_html = ""
+    nb_gagnes_tk = 0
+    a_un_perdu_tk = False
+
+    for lg in legs:
+        m_t = lg.get("marche_type", "BUTEUR")
+        if m_t == "PASSEUR":
+            pill_mkt = '<span class="mkt-pill-passeur">🅰️ PASSEUR</span>'
+        elif m_t == "DECISIF":
+            pill_mkt = '<span class="mkt-pill-decisif">⚡ DÉCISIF</span>'
+        else:
+            pill_mkt = '<span class="mkt-pill-buteur">🎯 BUTEUR</span>'
+
+        st_leg_code, st_leg_badge = _evaluer_statut_live_leg(lg, live_jour_dict)
+        leg_cls = "combi-leg"
+        if st_leg_code == "GAGNE":
+            leg_cls += " combi-leg-won"
+            nb_gagnes_tk += 1
+        elif st_leg_code == "PERDU":
+            leg_cls += " combi-leg-lost"
+            a_un_perdu_tk = True
+
+        h_lg = f" • {lg['heure']}" if lg.get("heure") else ""
+        b_over = '<span class="over-badge">🔥 OVER</span>' if lg.get("match_over") else ""
+        b_pen = '<span class="pen-badge">PEN</span>' if lg.get("pen_taker") else ('<span class="pen-badge">CPA</span>' if lg.get("cpa_taker") else "")
+        b_compo = '<span class="pen-badge">H-60 OK</span>' if lg.get("compo_ok") else ""
+
+        legs_html += (
+            f'<div class="{leg_cls}"><div>{pill_mkt}<strong>{_esc(lg["joueur"])}</strong> ({_esc(lg["match"])}{_esc(h_lg)}){b_over}{b_pen}{b_compo}{st_leg_badge}<br>'
+            f'<span style="color:#94a3b8;font-size:0.78rem;">Score {lg["score"]}/100 • EV {lg.get("edge_pct", 0):+.1f}%</span></div>'
+            f'<div style="font-weight:900;color:{badge_bg};font-size:1.05rem;">{lg["cote"]:.2f}</div></div>'
+        )
+    return legs_html, nb_gagnes_tk, a_un_perdu_tk
+
+
+def _serialiser_legs_pour_jeu(legs: list) -> list:
+    out = []
+    for lg in legs:
+        out.append({
+            "cle": lg.get("cle", ""),
+            "marche_type": lg.get("marche_type", "BUTEUR"),
+            "date": lg.get("date", ""),
+            "heure": lg.get("heure", ""),
+            "match": lg.get("match", ""),
+            "joueur": lg.get("joueur", ""),
+            "equipe": lg.get("equipe", ""),
+            "compo_ok": bool(lg.get("compo_ok", False)),
+            "score": float(lg.get("score", 0.0)),
+            "cote": float(lg.get("cote", 1.0)),
+            "edge_pct": float(lg.get("edge_pct", 0.0)),
+            "match_over": bool(lg.get("match_over", False)),
+            "pen_taker": bool(lg.get("pen_taker", False)),
+            "cpa_taker": bool(lg.get("cpa_taker", False)),
+        })
+    return out
+
+
+def jouer_sonnerie_alerte_pc():
+    components.html(
+        """
+        <script>
+        (function() {
+            const w = window.parent || window;
+            if (typeof w._bqPlayAlarm === "function") {
+                w._bqPlayAlarm();
+            }
+        })();
+        </script>
+        """,
+        height=0,
+    )
+
+
+def render_section(titre: str, sous_titre: str = "", dot_color: str = "#38bdf8"):
+    st.markdown(
+        f'<div class="sec-head">'
+        f'<div class="sec-title"><span class="sec-dot" style="background:{dot_color};"></span>{_esc(titre)}</div>'
+        f'<div class="sec-sub">{_esc(sous_titre)}</div>'
+        f'</div>',
+        unsafe_allow_html=True,
+    )
+
 
 # =====================================================================
-# RÉCUPÉRATION DU PROGRAMME ESPN & COMPOSITIONS H-60 (0 €)
+# 3. MOTEUR IA (GEMINI 3.5 FLASH-LITE PAR DÉFAUT — MISSION 1)
 # =====================================================================
-def recuperer_programme_espn(cfg, date_str=None):
-    if not date_str:
-        date_str = datetime.now(TZ_PARIS).strftime("%Y%m%d")
+def executer_audit_ia_match(client, modele: str, match_nom: str, competition: str, date_str: str, heure_str: str, forcer_h60: bool = False) -> dict:
+    prompt = f"""
+Agis comme un analyste quantitatif senior spécialisé dans la prédiction de buteurs et passeurs décisifs au football.
+Recherche sur le web les données réelles à jour (cotes françaises ANJ / Winamax / Betclic / Unibet) pour :
+- Match : {match_nom} ({competition}) — Date : {date_str} à {heure_str}
+- Mode : {"H-60 COMPOSITIONS OFFICIELLES" if forcer_h60 else "PRÉ-MATCH"}
 
-    ligues_choisies = cfg.get("ligues_actives", list(COMPETITIONS_ESPN.keys()))
-    matchs_trouves = []
-    matchs_filtres_fermes = 0
+Analyse les 8 à 10 joueurs offensifs majeurs des deux équipes. Vérifie impérativement les blessés, suspendus et compositions probables ou officielles.
+Renseigne également le contexte du match :
+- "match_ouvert_over": true si match à fort potentiel de buts (Over 2,5 / 3,5 attendu, défenses perméables, rythme élevé)
+- "match_ferme_under": true si match fermé/tactique à faible score attendu (Under 2,5)
+- "domicile_favori": true si l'équipe à domicile est nettement favorite à marquer plusieurs buts
 
-    for nom_ligue in ligues_choisies:
-        slug = COMPETITIONS_ESPN.get(nom_ligue)
-        if not slug:
-            continue
-        url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={date_str}"
-        try:
-            r = requests.get(url, timeout=8)
-            if r.status_code != 200:
-                continue
-            data = r.json()
-            for ev in data.get("events", []):
-                comp = (ev.get("competitions") or [{}])[0]
-                ouvert, raison_filtre = est_match_ultra_ouvert(comp, cfg)
-                if not ouvert:
-                    matchs_filtres_fermes += 1
-                    continue
-
-                competitors = comp.get("competitors", [])
-                if len(competitors) < 2:
-                    continue
-                home = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0])
-                away = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1])
-
-                nom_dom = home.get("team", {}).get("displayName", "Domicile")
-                nom_ext = away.get("team", {}).get("displayName", "Extérieur")
-                affiche = f"{nom_dom} - {nom_ext}"
-
-                date_iso = ev.get("date", "")
-                try:
-                    dt_utc = datetime.fromisoformat(date_iso.replace("Z", "+00:00"))
-                    dt_fr = dt_utc.astimezone(TZ_PARIS)
-                    heure_str = dt_fr.strftime("%H:%M")
-                    ts_kickoff = dt_fr.timestamp()
-                except Exception:
-                    heure_str = "20:00"
-                    ts_kickoff = 0
-
-                status_obj = comp.get("status", {}).get("type", {})
-                etat = status_obj.get("state", "pre")
-
-                matchs_trouves.append({
-                    "id_espn": str(ev.get("id", "")),
-                    "slug_espn": slug,
-                    "competition": nom_ligue,
-                    "affiche": affiche,
-                    "domicile": nom_dom,
-                    "exterieur": nom_ext,
-                    "heure": heure_str,
-                    "ts_kickoff": ts_kickoff,
-                    "etat": etat,
-                    "tag_ouverture": raison_filtre,
-                    "date_jour": date_str
-                })
-        except Exception:
-            continue
-
-    matchs_trouves.sort(key=lambda x: (x.get("heure", "99:99"), x.get("competition", ""), x.get("affiche", "")))
-    return matchs_trouves, matchs_filtres_fermes
-
-def verifier_compos_h60(matchs_jour, analyses, cfg):
-    """Vérifie gratuitement sur ESPN les 11 titulaires officiels à H-60."""
-    now_ts = datetime.now(TZ_PARIS).timestamp()
-    maj_effectuee = False
-
-    for m in matchs_jour:
-        affiche = m["affiche"]
-        if affiche not in analyses:
-            continue
-        ana = analyses[affiche]
-        if ana.get("h60_verrouille"):
-            continue
-
-        ts_ko = m.get("ts_kickoff", 0)
-        # Fenêtre H-70 à H+15
-        if ts_ko > 0 and not (ts_ko - 4200 <= now_ts <= ts_ko + 900):
-            continue
-
-        id_espn = m.get("id_espn")
-        slug = m.get("slug_espn")
-        if not id_espn or not slug:
-            continue
-
-        url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/summary?event={id_espn}"
-        try:
-            r = requests.get(url, timeout=8)
-            if r.status_code != 200:
-                continue
-            data = r.json()
-            rosters = data.get("rosters", [])
-            titulaires = set()
-            for r_team in rosters:
-                for p in r_team.get("roster", []):
-                    if p.get("starter"):
-                        nom_p = p.get("athlete", {}).get("displayName", "").lower().strip()
-                        if nom_p:
-                            titulaires.add(nom_p)
-
-            if len(titulaires) >= 18:
-                joueurs_ana = ana.get("joueurs", [])
-                for j in joueurs_ana:
-                    nom_j = j.get("nom", "").lower().strip()
-                    nom_famille = nom_j.split()[-1] if nom_j else ""
-                    est_titu = any(nom_j in t or (len(nom_famille) >= 4 and nom_famille in t) for t in titulaires)
-                    j["titulaire_h60"] = est_titu
-                    if est_titu:
-                        j["proba"] = min(98.0, round(float(j.get("proba", 75)) + 3.5, 1))
-                    else:
-                        j["proba"] = max(40.0, round(float(j.get("proba", 75)) - 15.0, 1))
-
-                ana["h60_verrouille"] = True
-                ana["h60_heure"] = datetime.now(TZ_PARIS).strftime("%H:%M")
-                analyses[affiche] = ana
-                maj_effectuee = True
-        except Exception:
-            continue
-
-    if maj_effectuee:
-        pousser_fichier_github(FICHIER_ANALYSES, analyses, cfg, "Sync compos H-60")
-    return analyses, maj_effectuee
-
-# =====================================================================
-# AUDIT IA GEMINI (MATCHS OUVERTS UNIQUEMENT)
-# =====================================================================
-def auditer_match_gemini(match_info, cfg):
-    api_key = cfg.get("api_key", "").strip()
-    if not api_key:
-        raise ValueError("Clé API Gemini manquante dans la configuration.")
-
-    client = genai.Client(api_key=api_key)
-    modele = cfg.get("modele_ia", "gemini-3.5-flash-lite")
-
-    prompt = f"""Tu es un analyste quantitatif football spécialisé sur les marchés Buteurs et Passeurs décisifs.
-Analyse ce match de football :
-- Affiche : {match_info['affiche']}
-- Compétition : {match_info['competition']}
-- Heure (Paris) : {match_info['heure']}
-- Signal marché : {match_info.get('tag_ouverture', 'Match ouvert')}
-
-Identifie les 4 joueurs les plus susceptibles de marquer ou d'être décisifs (buteurs attitrés, tireurs de penalties, forme récente, compos probables, cotes buteur réelles).
-Réponds EXCLUSIVEMENT en JSON valide suivant strictement cette structure, sans texte autour :
+Réponds UNIQUEMENT en JSON strict :
 {{
-  "profil_match": "match_ouvert_over",
-  "xg_estime": 3.1,
-  "resume_tactique": "Analyse courte en 2 phrases des forces offensives et failles défensives.",
+  "compos_officielles_trouvees": {str(forcer_h60).lower()},
+  "source_compo": "Source",
+  "contexte_match": {{
+    "match_ouvert_over": true,
+    "match_ferme_under": false,
+    "domicile_favori": true,
+    "arbitre_strict_penalties": false,
+    "meteo_difficile": false
+  }},
   "joueurs": [
     {{
-      "nom": "Nom Prénom",
-      "equipe": "Nom équipe",
-      "role": "Buteur / Penalty",
-      "proba": 88.5,
-      "cote": 2.35,
-      "argument": "Justification concise (stats, penalties, forme)."
+      "nom": "Nom",
+      "equipe": "Équipe",
+      "poste": "BU / AG / AD / MOC",
+      "statut_compo": "TITULAIRE PROBABLE",
+      "cote_winamax": 2.45,
+      "cote_decisif": 1.72,
+      "cote_passeur": 4.20,
+      "notes": {{
+        "tirs_surface": 8.4,
+        "xg_90": 8.2,
+        "duel_defensif": 7.8,
+        "minutes_attendues": 9.0,
+        "forme_recente": 8.5,
+        "tirs_cadres_90": 8.1,
+        "creativite_xa": 7.6,
+        "passes_cles": 7.5,
+        "qualite_service": 8.0,
+        "importance_match": 8.5,
+        "historique_adversaire": 7.5,
+        "momentum_equipe": 8.4
+      }},
+      "flags": {{
+        "penalty_taker": true,
+        "cpa_taker": false,
+        "super_sub": false,
+        "domicile_favori": true,
+        "jeu_aerien_fort": false,
+        "gardien_adverse_fragile": false,
+        "fatigue_europe": false,
+        "retour_blessure": false
+      }},
+      "justification_courte": "Synthèse chiffrée en 1 ligne"
     }}
   ]
-}}"""
-
-    response = client.models.generate_content(
+}}
+"""
+    resp = client.models.generate_content(
         model=modele,
         contents=prompt,
         config=types.GenerateContentConfig(
             tools=[types.Tool(google_search=types.GoogleSearch())],
-            temperature=0.2,
+            temperature=0.0,
+            seed=42,
         ),
     )
+    data = extraire_json_propre(resp.text)
+    compos_ok = bool(data.get("compos_officielles_trouvees", forcer_h60))
+    ctx = data.get("contexte_match") or {}
+    joueurs_bruts = data.get("joueurs") or []
 
-    texte = (response.text or "").strip()
-    match_json = re.search(r"\{.*\}", texte, re.DOTALL)
-    if not match_json:
-        raise ValueError(f"Réponse IA non JSON : {texte[:160]}")
+    res_calc = mb.analyser_match_buteurs(
+        match_nom=match_nom, competition=competition, date_match=date_str,
+        joueurs_bruts=joueurs_bruts, contexte_match=ctx, mode_h60=compos_ok,
+    )
+    res_calc["source_compo"] = data.get("source_compo", "")
+    res_calc["heure"] = heure_str
 
-    resultat = json.loads(match_json.group(0))
-    resultat["affiche"] = match_info["affiche"]
-    resultat["competition"] = match_info["competition"]
-    resultat["heure"] = match_info["heure"]
-    resultat["id_espn"] = match_info.get("id_espn", "")
-    resultat["slug_espn"] = match_info.get("slug_espn", "")
-    resultat["date_audit"] = datetime.now(TZ_PARIS).strftime("%Y-%m-%d %H:%M")
-    resultat["h60_verrouille"] = False
-    return resultat
+    cotes_auto = {}
+    for jb in joueurs_bruts:
+        nom_j = str(jb.get("nom", "")).strip()
+        cb = float(jb.get("cote_winamax") or 0.0)
+        cd = float(jb.get("cote_decisif") or 0.0)
+        cp = float(jb.get("cote_passeur") or 0.0)
+        if nom_j and (cb >= 1.15 or cd >= 1.13 or cp >= 1.50):
+            cotes_auto[f"{date_str}|{match_nom}|{nom_j}"] = {"buteur": cb, "decisif": cd, "passeur": cp}
+    if cotes_auto:
+        sauvegarder_cotes_combis(cotes_auto)
+
+    return {
+        "match": match_nom, "competition": competition, "date": date_str, "heure": heure_str,
+        "joueurs_bruts": joueurs_bruts, "contexte_match": ctx, "resultat": res_calc,
+        "maj": maintenant_fr().strftime("%H:%M"),
+    }
+
+
+def verifier_compos_web_gemini(client, modele: str, match_nom: str, competition: str, date_str: str, heure_str: str) -> dict:
+    prompt = f"""
+Recherche sur le web la COMPOSITION OFFICIELLE (Starting XI) publiée pour le match :
+{match_nom} ({competition}) le {date_str} à {heure_str}.
+Si les 11 titulaires officiels ne sont pas encore annoncés, réponds "compos_publiees": false.
+Réponds UNIQUEMENT en JSON strict :
+{{
+  "compos_publiees": true,
+  "source": "ESPN / UEFA / Club",
+  "titulaires": ["Nom 1", "Nom 2"],
+  "remplacants": ["Nom R1"],
+  "absents": ["Nom A1"]
+}}
+"""
+    resp = client.models.generate_content(
+        model=modele,
+        contents=prompt,
+        config=types.GenerateContentConfig(tools=[types.Tool(google_search=types.GoogleSearch())], temperature=0.0, seed=42),
+    )
+    return extraire_json_propre(resp.text)
+
+
+def _recuperer_cotes_live_odds_api(match_nom: str, odds_api_key: str) -> dict:
+    if not odds_api_key or not odds_api_key.strip():
+        return {}
+    try:
+        ts_ev = float(st.session_state.get("_odds_evs_ts", 0.0))
+        evs = st.session_state.get("_odds_evs_cache")
+        if evs is None or (time.time() - ts_ev) > 180:
+            url = f"https://api.the-odds-api.com/v4/sports/soccer/events?apiKey={odds_api_key.strip()}"
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=4) as r:
+                evs = json.loads(r.read().decode("utf-8"))
+            st.session_state["_odds_evs_cache"] = evs
+            st.session_state["_odds_evs_ts"] = time.time()
+        parties = [p.strip() for p in re.split(r"\s+-\s+|\s+vs\s+", match_nom, flags=re.I) if p.strip()]
+        if len(parties) < 2:
+            return {}
+        h_n, a_n = mb.norm_txt(parties[0]), mb.norm_txt(parties[1])
+        ev_id = None
+        for ev in evs:
+            eh, ea = mb.norm_txt(ev.get("home_team", "")), mb.norm_txt(ev.get("away_team", ""))
+            if (h_n in eh or eh in h_n) and (a_n in ea or ea in a_n):
+                ev_id = ev.get("id")
+                break
+        if not ev_id:
+            return {}
+        url_o = f"https://api.the-odds-api.com/v4/sports/soccer/events/{ev_id}/odds?apiKey={odds_api_key.strip()}&regions=fr&markets=player_goal_scorer_anytime"
+        req_o = urllib.request.Request(url_o, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req_o, timeout=4) as ro:
+            od_data = json.loads(ro.read().decode("utf-8"))
+        res_c = {}
+        for bk in od_data.get("bookmakers", []):
+            for mk in bk.get("markets", []):
+                if mk.get("key") == "player_goal_scorer_anytime":
+                    for out in mk.get("outcomes", []):
+                        j_nm = mb.norm_txt(out.get("description") or out.get("name") or "")
+                        pr = float(out.get("price") or 0.0)
+                        if j_nm and pr > 1.1:
+                            res_c[j_nm] = max(res_c.get(j_nm, 0.0), pr)
+        return res_c
+    except Exception:
+        return {}
+
+
+def recalculer_live_complet(val_analyse: dict, live_existant: dict | None, odds_api_key: str = "") -> dict:
+    """Version corrigée (Mission 8) : calcul complet même avant les premières stats individuelles ESPN."""
+    res_pm = val_analyse.get("resultat", {})
+    joueurs_pm = res_pm.get("classement_complet", [])
+    ctx_m = val_analyse.get("contexte_match") or {}
+    est_over = bool(ctx_m.get("match_ouvert_over", False))
+    bruts_map = {str(x.get("nom", "")).lower().strip(): x for x in val_analyse.get("joueurs_bruts", [])}
+    cotes_mem = charger_cotes_combis()
+
+    m_cur = int((live_existant or {}).get("minute", 0))
+    sd = int((live_existant or {}).get("score_dom", 0))
+    se = int((live_existant or {}).get("score_ext", 0))
+    faits = str((live_existant or {}).get("faits_match", ""))
+    est_termine = bool((live_existant or {}).get("termine", False))
+    ts_termine = float((live_existant or {}).get("ts_termine") or 0.0)
+    buteurs_liste = list((live_existant or {}).get("buteurs_live_liste") or [])
+
+    try:
+        dt_m = datetime.strptime(str(val_analyse["date"]).strip(), "%d/%m/%Y").date()
+        espn_data = mb.recuperer_compos_espn_auto(
+            val_analyse["match"], dt_m, competition_hint=val_analyse.get("competition", "")
+        )
+    except Exception:
+        espn_data = None
+
+    if espn_data and espn_data.get("live_events"):
+        if espn_data.get("minute_live"):
+            m_cur = int(espn_data["minute_live"])
+        if espn_data.get("score_dom") is not None:
+            sd = int(espn_data["score_dom"])
+        if espn_data.get("score_ext") is not None:
+            se = int(espn_data["score_ext"])
+        if espn_data.get("faits_match"):
+            faits = str(espn_data["faits_match"])
+        if espn_data.get("termine"):
+            est_termine = True
+            if ts_termine == 0.0:
+                ts_termine = time.time()
+        if espn_data.get("buteurs_live_liste"):
+            buteurs_liste = espn_data["buteurs_live_liste"]
+
+    cotes_odds_live = _recuperer_cotes_live_odds_api(val_analyse["match"], odds_api_key)
+    prev_map = {j["Joueur"]: j for j in (live_existant or {}).get("classement_live", [])}
+    stats_espn = (espn_data or {}).get("stats_joueurs_live") or {}
+    now_ts = time.time()
+    live_rows = []
+
+    for j in joueurs_pm:
+        nom = j["Joueur"]
+        jb = bruts_map.get(nom.lower().strip(), {})
+        crea_xa = float((jb.get("notes") or {}).get("creativite_xa") or 6.5)
+        pen_taker = bool((jb.get("flags") or {}).get("penalty_taker", False))
+        sc_base = float(j.get("Score Buteur", 0.0))
+        prev = prev_map.get(nom, {})
+
+        tirs_cad = int(prev.get("Tirs Cadrés", 0))
+        tirs_tot = int(prev.get("Tirs Totaux", 0))
+        buts_l = int(prev.get("Buts Live", 0))
+        passes_l = int(prev.get("Passes D Live", 0))
+        cj_l = int(prev.get("Cartons Jaunes", 0))
+        remplace_l = bool(prev.get("Remplacé", False))
+        ts_dernier_tir = float(prev.get("Ts Dernier Tir") or 0.0)
+        delta_10m = 0
+
+        for k_e, st_e in stats_espn.items():
+            if mb.meme_joueur(nom, k_e):
+                old_t = tirs_tot
+                tirs_cad = max(tirs_cad, int(st_e.get("tirs_cadres", 0)))
+                tirs_tot = max(tirs_tot, int(st_e.get("tirs_totaux", 0)))
+                buts_l = max(buts_l, int(st_e.get("buts", 0)))
+                passes_l = max(passes_l, int(st_e.get("passes_d", 0)))
+                cj_l = max(cj_l, int(st_e.get("cartons_jaunes", 0)))
+                remplace_l = bool(st_e.get("remplace", False))
+                if tirs_tot > old_t:
+                    delta_10m = tirs_tot - old_t
+                    ts_dernier_tir = now_ts
+
+        if ts_dernier_tir > 0 and (now_ts - ts_dernier_tir) <= mb.DUREE_MEMOIRE_TIR_SEC:
+            delta_10m = max(delta_10m, 1)
+
+        bonus = 0.0
+        if tirs_cad >= 2:
+            bonus += 5.5
+        elif tirs_cad == 1:
+            bonus += 2.5
+        if tirs_tot >= 4:
+            bonus += 2.0
+        if "siège" in faits.lower():
+            bonus += 3.5
+        if "rouge" in faits.lower():
+            bonus += 7.0
+        if abs(sd - se) == 1 and m_cur >= 50:
+            bonus += 5.5
+        if "super-sub" in str(j.get("Contexte", "")).lower() and m_cur >= 46:
+            bonus += 4.5
+        if est_over:
+            bonus += 2.0
+        if pen_taker:
+            bonus += 2.0
+
+        malus = 0.0
+        if m_cur > 70:
+            malus += (m_cur - 70) * 0.85
+        elif m_cur > 55:
+            malus += (m_cur - 55) * 0.35
+        elif m_cur > 35:
+            malus += (m_cur - 35) * 0.15
+        if cj_l >= 1 and 38 <= m_cur <= 74:
+            malus += 6.5
+
+        sc_live = round(max(1.0, min(99.5, sc_base + bonus - malus)), 1)
+        cle_j = f"{val_analyse['date']}|{val_analyse['match']}|{nom}"
+        cb_pm, _, _ = _lire_cotes_joueur(cotes_mem.get(cle_j) or {})
+        cb_pm = cb_pm or float(j.get("Cote Buteur") or 2.40)
+
+        cote_reelle_api = 0.0
+        for k_o, v_o in cotes_odds_live.items():
+            if mb.meme_joueur(nom, k_o):
+                cote_reelle_api = v_o
+                break
+        cote_live = round(cote_reelle_api, 2) if cote_reelle_api > 1.1 else round(max(1.35, cb_pm * (1.0 + max(0, m_cur - 15) * 0.011)), 2)
+
+        row_j = {
+            "Joueur": nom, "Équipe": j["Équipe"], "Score Pré-Match": sc_base, "Score Live": sc_live,
+            "Évolution": round(sc_live - sc_base, 1), "Créativité xA": crea_xa,
+            "Cote Buteur": cb_pm, "Cote Buteur Live": cote_live,
+            "Tirs Cadrés": tirs_cad, "Tirs Totaux": tirs_tot, "Delta Tirs 10m": delta_10m,
+            "Ts Dernier Tir": ts_dernier_tir,
+            "Buts Live": buts_l, "Passes D Live": passes_l, "Cartons Jaunes": cj_l,
+            "Remplacé": remplace_l,
+            "Match Ouvert": est_over, "Penalty Taker": pen_taker,
+            "Contexte": j.get("Contexte", ""),
+        }
+        tier_r, _, m_cons = mb.evaluer_2_radars_live(row_j, m_cur, sd, se, faits, val_analyse["match"])
+        row_j["Conseil Live"] = "🔄 Remplacé" if remplace_l else (f"[{tier_r}] {m_cons}" if tier_r else "⏸ Observation")
+        live_rows.append(row_j)
+
+    live_rows.sort(key=lambda x: x["Score Live"], reverse=True)
+    return {
+        "match": val_analyse["match"], "competition": val_analyse["competition"],
+        "date": val_analyse["date"], "heure": val_analyse.get("heure", ""),
+        "minute": m_cur, "score_dom": sd, "score_ext": se, "faits_match": faits,
+        "buteurs_live_liste": buteurs_liste,
+        "termine": est_termine,
+        "ts_termine": ts_termine,
+        "classement_live": live_rows, "maj_live": maintenant_fr().strftime("%H:%M:%S"),
+    }
+
 
 # =====================================================================
-# SCANNER EN DIRECT ESPN & DÉTECTION RADAR +++ / ++ (0 €)
+# 4. PILOTE 100 % AUTOMATIQUE (MISSION 1, 2, 3, 4, 5, 6)
 # =====================================================================
-def scanner_direct_espn(matchs_jour, analyses, live_data, cfg):
-    now_fr = datetime.now(TZ_PARIS)
-    alertes_nouvelles = []
-    matchs_live_maj = {}
+def executer_pilote_automatique_global(
+    date_cible_str: str,
+    ligues_choisies: list,
+    api_key: str = "",
+    modele_ia: str = "gemini-3.5-flash-lite",
+    audit_auto_actif: bool = True,
+    odds_api_key: str = "",
+    max_audits_cycle: int = 1,
+) -> tuple[bool, list]:
+    cle_verrou = f"_pilote_lock_{date_cible_str}"
+    maintenant_ts = time.time()
+    dernier_run = float(st.session_state.get(cle_verrou, 0.0))
+    cache_key_aff = f"aff_auto_{date_cible_str}_{'_'.join(sorted(ligues_choisies))}"
+    if (maintenant_ts - dernier_run) < 20.0 and cache_key_aff in st.session_state:
+        return False, st.session_state.get(cache_key_aff, [])
+    st.session_state[cle_verrou] = maintenant_ts
 
-    # Inclut les matchs du programme en cours + ceux envoyés manuellement en live
-    affiches_a_surveiller = {}
-    for m in matchs_jour:
-        if m.get("etat") == "in" or m["affiche"] in live_data:
-            affiches_a_surveiller[m["affiche"]] = m
+    try:
+        dt_cible = datetime.strptime(str(date_cible_str).strip(), "%d/%m/%Y").date()
+    except Exception:
+        dt_cible = date.today()
 
-    for aff, l_info in live_data.items():
-        if aff not in affiches_a_surveiller:
-            affiches_a_surveiller[aff] = l_info
+    a_bouge = False
 
-    for affiche, m in affiches_a_surveiller.items():
-        ana = analyses.get(affiche)
-        if not ana:
+    ts_last_scan = float(st.session_state.get(f"{cache_key_aff}_ts", 0.0))
+    affiches = st.session_state.get(cache_key_aff)
+    if affiches is None or (time.time() - ts_last_scan) > 600:
+        affiches = recuperer_affiches_jour_espn(dt_cible, ligues_choisies)
+        st.session_state[cache_key_aff] = affiches
+        st.session_state[f"{cache_key_aff}_ts"] = time.time()
+    st.session_state["affiches_auto_jour"] = affiches
+
+    tous_a_cur = charger_analyses()
+    filtre_l = set(ligues_choisies) if ligues_choisies else set(TOUS_NOMS_LIGUES)
+
+    if audit_auto_actif and api_key and api_key.strip() and affiches:
+        cli = get_gemini_client(api_key)
+        if cli:
+            nb_audites_cycle = 0
+            erreurs_session = st.session_state.setdefault("erreurs_audit_auto", {})
+            for af in affiches:
+                if nb_audites_cycle >= max_audits_cycle:
+                    break
+                cle_m = f"{date_cible_str}|{af['match']}"
+                if cle_m in tous_a_cur:
+                    continue
+                if cle_m in erreurs_session and (time.time() - float(erreurs_session[cle_m])) < 900:
+                    continue
+                try:
+                    res_a = executer_audit_ia_match(
+                        cli, modele_ia, af["match"], af["competition"], date_cible_str, af.get("heure", "")
+                    )
+                    sauvegarder_analyse(cle_m, res_a)
+                    tous_a_cur[cle_m] = res_a
+                    erreurs_session.pop(cle_m, None)
+                    nb_audites_cycle += 1
+                    a_bouge = True
+                except Exception:
+                    erreurs_session[cle_m] = time.time()
+
+    tous_l_cur = charger_live()
+    taches_h60 = []
+    taches_live = []
+
+    for k_a, v_a in tous_a_cur.items():
+        if v_a.get("date") != date_cible_str:
+            continue
+        if v_a.get("competition") not in filtre_l:
+            continue
+        st_code, _ = determiner_statut_match_auto(v_a["date"], v_a.get("heure", ""), tous_l_cur.get(k_a))
+        if not (v_a.get("resultat") or {}).get("mode_h60") and st_code in ("H60", "EN_COURS"):
+            taches_h60.append((k_a, v_a))
+        lv_ancien = tous_l_cur.get(k_a)
+        ts_fin = float((lv_ancien or {}).get("ts_termine") or 0.0)
+        en_verif_post = bool(lv_ancien and lv_ancien.get("termine") and ts_fin > 0 and (time.time() - ts_fin) < 900)
+        if st_code in ("EN_COURS", "TERMINE") or k_a in tous_l_cur:
+            if not (lv_ancien and lv_ancien.get("termine")) or en_verif_post:
+                taches_live.append((k_a, v_a, lv_ancien))
+
+    if taches_h60:
+        def _job_h60(item):
+            k_a, v_a = item
+            comp_r = mb.recuperer_compos_espn_auto(
+                v_a["match"], dt_cible, competition_hint=v_a.get("competition", "")
+            )
+            if comp_r and comp_r.get("compos_publiees"):
+                return k_a, mb.appliquer_verdict_compos_sur_analyse(v_a, comp_r)
+            return k_a, None
+
+        lot_live_h60 = {}
+        with ThreadPoolExecutor(max_workers=min(6, len(taches_h60))) as ex:
+            for k_a, v_maj in ex.map(_job_h60, taches_h60):
+                if v_maj is not None:
+                    tous_a_cur[k_a] = v_maj
+                    sauvegarder_analyse(k_a, v_maj)
+                    lot_live_h60[k_a] = recalculer_live_complet(
+                        v_maj, tous_l_cur.get(k_a), odds_api_key=odds_api_key
+                    )
+                    tous_l_cur[k_a] = lot_live_h60[k_a]
+                    a_bouge = True
+        if lot_live_h60:
+            sauvegarder_live_lot(lot_live_h60)
+
+    if taches_live:
+        def _job_live(item):
+            k_a, v_a, lv_ancien = item
+            v_travail = tous_a_cur.get(k_a, v_a)
+            lv_nouveau = recalculer_live_complet(v_travail, lv_ancien, odds_api_key=odds_api_key)
+            return k_a, lv_ancien, lv_nouveau
+
+        lot_live_sauvegarde = {}
+        with ThreadPoolExecutor(max_workers=min(6, len(taches_live))) as ex:
+            for k_a, lv_ancien, lv_nouveau in ex.map(_job_live, taches_live):
+                lot_live_sauvegarde[k_a] = lv_nouveau
+                if (
+                    not lv_ancien
+                    or lv_nouveau.get("minute") != lv_ancien.get("minute")
+                    or lv_nouveau.get("score_dom") != lv_ancien.get("score_dom")
+                    or lv_nouveau.get("score_ext") != lv_ancien.get("score_ext")
+                    or lv_nouveau.get("termine") != lv_ancien.get("termine")
+                ):
+                    a_bouge = True
+        if lot_live_sauvegarde:
+            sauvegarder_live_lot(lot_live_sauvegarde)
+
+    return a_bouge, affiches
+
+
+# =====================================================================
+# 5. MOTEUR TICKETS COMBINÉS
+# =====================================================================
+def collecter_pool_mixte_combis(analyses_jour_dict: dict, seuil_min: float = 75.0, vague_filtre: str = None, compos_h60_uniquement: bool = True) -> tuple[list, list]:
+    cotes_mem = charger_cotes_combis()
+    joueurs_u, opts_legs = [], []
+    maintenant = maintenant_fr()
+    for v_a in analyses_jour_dict.values():
+        res = v_a.get("resultat", {})
+        est_h60 = bool(res.get("mode_h60", False))
+        if compos_h60_uniquement and not est_h60:
+            continue
+        _, vague_lbl = determiner_vague_horaire(v_a.get("heure", ""))
+        if vague_filtre and vague_filtre != "Toutes les vagues" and vague_lbl != vague_filtre:
+            continue
+        dt_ko = parse_dt_match(v_a.get("date", ""), v_a.get("heure", ""))
+        deja_dem = bool(dt_ko and dt_ko <= maintenant)
+
+        ctx_m = v_a.get("contexte_match") or {}
+        est_match_over = bool(ctx_m.get("match_ouvert_over", False))
+        est_match_under = bool(ctx_m.get("match_ferme_under", False))
+        if est_match_under:
             continue
 
-        id_espn = m.get("id_espn") or ana.get("id_espn")
-        slug = m.get("slug_espn") or ana.get("slug_espn")
-        score_str = m.get("score", "0 - 0")
-        minute_int = int(m.get("minute", 0))
-        buteurs_match = m.get("buteurs", [])
-        tirs_cadres_map = {}
+        bruts_map = {str(x.get("nom", "")).lower().strip(): x for x in v_a.get("joueurs_bruts", [])}
+        for j in res.get("classement_complet", []):
+            st_c = str(j.get("Statut Compo", "")).upper()
+            if est_h60 and any(k in st_c for k in ("BANC", "ABSENT", "FORFAIT", "SUSPENDU", "BLESS")):
+                continue
+            if float(j.get("Couverture %", 100.0)) < 60.0:
+                continue
 
-        if id_espn and slug:
-            url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/summary?event={id_espn}"
-            try:
-                r = requests.get(url, timeout=7)
-                if r.status_code == 200:
-                    data = r.json()
-                    header = (data.get("header", {}).get("competitions") or [{}])[0]
-                    status_obj = header.get("status", {})
-                    etat_espn = status_obj.get("type", {}).get("state", "in")
-                    if etat_espn == "post":
-                        continue
+            jb = bruts_map.get(str(j["Joueur"]).lower().strip(), {})
+            notes_j = jb.get("notes") or {}
+            flags_j = jb.get("flags") or {}
 
-                    horloge = status_obj.get("displayClock", "0'")
-                    m_digits = re.findall(r"\d+", str(horloge))
-                    if m_digits:
-                        minute_int = int(m_digits[0])
+            min_att = float(notes_j.get("minutes_attendues") or 8.0)
+            if min_att < 7.5:
+                continue
 
-                    comps = header.get("competitors", [])
-                    if len(comps) >= 2:
-                        h_c = next((c for c in comps if c.get("homeAway") == "home"), comps[0])
-                        a_c = next((c for c in comps if c.get("homeAway") == "away"), comps[1])
-                        score_str = f"{h_c.get('score', '0')} — {a_c.get('score', '0')}"
+            tirs_surf = float(notes_j.get("tirs_surface") or 7.5)
+            xg_90 = float(notes_j.get("xg_90") or 7.5)
+            crea_xa = float(notes_j.get("creativite_xa") or 6.5)
+            passes_cles = float(notes_j.get("passes_cles") or 7.0)
 
-                    # Extraction buteurs et tirs cadrés
-                    buteurs_match = []
-                    for detail in header.get("details", []):
-                        if detail.get("scoringPlay"):
-                            clk = detail.get("clock", {}).get("displayValue", "")
-                            for ath in detail.get("athletesInvolved", []):
-                                buteurs_match.append(f"{ath.get('displayName', '')} ({clk})")
+            pen_taker = bool(flags_j.get("penalty_taker", False))
+            cpa_taker = bool(flags_j.get("cpa_taker", False))
+            dom_fav = bool(flags_j.get("domicile_favori", ctx_m.get("domicile_favori", False)))
 
-                    for r_team in data.get("rosters", []):
-                        for p in r_team.get("roster", []):
-                            nom_p = p.get("athlete", {}).get("displayName", "").lower()
-                            stats_p = {s.get("name"): s.get("value", 0) for s in p.get("stats", [])}
-                            sot = int(float(stats_p.get("shotsOnTarget", 0) or 0))
-                            if nom_p and sot > 0:
-                                tirs_cadres_map[nom_p] = sot
-            except Exception:
-                pass
+            sc_b = float(j.get("Score Buteur", 0.0))
+            sc_d = float(j.get("Score Décisif", 0.0))
+            sc_p = calculer_score_passeur(sc_d, crea_xa)
 
-        # Calcul des indices live par joueur et déclenchement Radar +++ / ++
-        joueurs_live = []
-        niveau_alerte_match = 0
+            bonus_tri_b = (2.5 if est_match_over else 0.0) + (1.2 if dom_fav else 0.0) + (1.5 if pen_taker else 0.0)
+            bonus_tri_p = (2.5 if est_match_over else 0.0) + (1.2 if dom_fav else 0.0) + (1.4 if cpa_taker else 0.0)
+            bonus_tri_d = (2.5 if est_match_over else 0.0) + (1.2 if dom_fav else 0.0) + (1.2 if (pen_taker or cpa_taker) else 0.0)
 
-        for j in ana.get("joueurs", []):
-            nom_j = j.get("nom", "")
-            nom_low = nom_j.lower()
-            sot_j = 0
-            for k_p, v_sot in tirs_cadres_map.items():
-                if nom_low in k_p or (len(nom_low.split()[-1]) >= 4 and nom_low.split()[-1] in k_p):
-                    sot_j = v_sot
-                    break
+            if max(sc_b, sc_d, sc_p) < seuil_min:
+                continue
 
-            a_marque = any(nom_low.split()[-1] in b.lower() for b in buteurs_match if len(nom_low.split()[-1]) >= 4)
-            proba_base = float(j.get("proba", 80.0))
-            bonus_live = (sot_j * 3.5) + (2.0 if minute_int >= 35 else 0.0)
-            score_live = round(min(99.0, proba_base + bonus_live), 1)
+            cle_j = f"{v_a['date']}|{v_a['match']}|{j['Joueur']}"
+            cb, cd, cp = _lire_cotes_joueur(cotes_mem.get(cle_j) or {})
+            if cp < 1.15 and cb >= 1.15:
+                cp = calculer_cote_passeur_anj(cb, crea_xa)
 
-            # Règles d'activation Radar +++ (fenêtre >= 35e minute) et ++
-            alerte_j = ""
-            if minute_int >= 35 and not a_marque:
-                if (score_live >= 91.0 and sot_j >= 1) or sot_j >= 2:
-                    alerte_j = "+++"
-                    niveau_alerte_match = max(niveau_alerte_match, 3)
-                elif score_live >= 87.0 and minute_int >= 45:
-                    alerte_j = "++"
-                    niveau_alerte_match = max(niveau_alerte_match, 2)
+            vb = evaluer_value_cote(sc_b, cb, False)
+            vd = evaluer_value_cote(sc_d, cd, True)
+            vp = evaluer_value_cote(sc_p, cp, False)
 
-            joueurs_live.append({
-                "nom": nom_j,
-                "equipe": j.get("equipe", ""),
-                "proba_base": proba_base,
-                "score_live": score_live,
-                "delta": round(score_live - proba_base, 1),
-                "cote": j.get("cote", 2.0),
-                "sot": sot_j,
-                "a_marque": a_marque,
-                "alerte": alerte_j
+            joueurs_u.append({
+                "cle": cle_j, "date": v_a["date"], "heure": v_a.get("heure", ""), "vague": vague_lbl,
+                "competition": v_a["competition"], "match": v_a["match"], "joueur": j["Joueur"], "equipe": j["Équipe"],
+                "compo_ok": est_h60, "deja_demarre": deja_dem, "crea_xa": crea_xa,
+                "match_over": est_match_over, "pen_taker": pen_taker, "cpa_taker": cpa_taker, "dom_fav": dom_fav,
+                "score_buteur": round(sc_b, 1), "cote_buteur": round(cb, 2),
+                "score_passeur": round(sc_p, 1), "cote_passeur": round(cp, 2),
+                "score_decisif": round(sc_d, 1), "cote_decisif": round(cd, 2),
             })
 
-            # Envoi Push Android unique par joueur/alerte
-            cle_push = f"{affiche}_{nom_j}_{alerte_j}"
-            if alerte_j and cle_push not in st.session_state.get("push_envoyes", set()):
-                st.session_state.setdefault("push_envoyes", set()).add(cle_push)
-                alertes_nouvelles.append(f"RADAR {alerte_j} • {nom_j} ({affiche} - {minute_int}') @{j.get('cote')}")
-                envoyer_push_ntfy(
-                    f"RADAR {alerte_j} : {nom_j}",
-                    f"{affiche} ({score_str} • {minute_int}') | Live {score_live} | @{j.get('cote')}",
-                    cfg.get("ntfy_topic", "")
-                )
+            ok_vol_buteur = (tirs_surf >= 7.5 and xg_90 >= 7.5) or pen_taker
+            ok_vol_passeur = (crea_xa >= 8.3 and (passes_cles >= 7.5 or cpa_taker))
+            ok_vol_decisif = ((xg_90 + crea_xa) / 2.0 >= 7.5) or pen_taker or cpa_taker
 
-        matchs_live_maj[affiche] = {
-            "affiche": affiche,
-            "competition": m.get("competition", ana.get("competition", "")),
-            "heure": m.get("heure", ana.get("heure", "")),
-            "id_espn": id_espn,
-            "slug_espn": slug,
-            "score": score_str,
-            "minute": minute_int,
-            "buteurs": buteurs_match,
-            "niveau_alerte": niveau_alerte_match,
-            "joueurs": joueurs_live,
-            "maj_heure": now_fr.strftime("%H:%M:%S")
-        }
-
-    ecrire_json_local(FICHIER_LIVE, matchs_live_maj)
-    return matchs_live_maj, alertes_nouvelles
-
-# =====================================================================
-# INITIALISATION SESSION & BARRE LATÉRALE MOBILE
-# =====================================================================
-cfg = charger_config()
-date_aujourdhui = datetime.now(TZ_PARIS).strftime("%Y%m%d")
-date_lisible = datetime.now(TZ_PARIS).strftime("%d/%m/%Y")
-
-if "onglet_actif" not in st.session_state:
-    st.session_state["onglet_actif"] = 1
-if "erreurs_session" not in st.session_state:
-    st.session_state["erreurs_session"] = {}
-
-with st.sidebar:
-    st.markdown("### ⚙️ BUTEUR-QUANT PRO")
-
-    # Sélection rapide des championnats
-    n_actifs = len(cfg.get("ligues_actives", []))
-    st.markdown(f"**🏆 Championnats actifs ({n_actifs}/{len(COMPETITIONS_ESPN)})**")
-    c_b1, c_b2, c_b3 = st.columns(3)
-    if c_b1.button("✅ Tous", use_container_width=True):
-        cfg["ligues_actives"] = list(COMPETITIONS_ESPN.keys())
-        pousser_fichier_github(FICHIER_CONFIG, cfg, cfg, "Config: Tous championnats")
-        st.rerun()
-    if c_b2.button("🇪🇺 Europe", use_container_width=True):
-        cfg["ligues_actives"] = GROUPE_EUROPE
-        pousser_fichier_github(FICHIER_CONFIG, cfg, cfg, "Config: Europe")
-        st.rerun()
-    if c_b3.button("🏆 Top+C1", use_container_width=True):
-        cfg["ligues_actives"] = GROUPE_TOP_C1
-        pousser_fichier_github(FICHIER_CONFIG, cfg, cfg, "Config: Top + C1")
-        st.rerun()
-
-    ligues_sel = st.multiselect(
-        "Ligues surveillées",
-        options=list(COMPETITIONS_ESPN.keys()),
-        default=[l for l in cfg.get("ligues_actives", []) if l in COMPETITIONS_ESPN],
-        label_visibility="collapsed"
-    )
-
-    pilote_auto = st.toggle("🤖 Pilote Auto (Audits + Live)", value=cfg.get("pilote_auto", True))
-
-    with st.expander("🔥 Filtre Matchs Ultra-Ouverts (0 €)", expanded=True):
-        filtre_ouvert = st.toggle("N'auditer que les matchs à buts", value=cfg.get("filtre_ultra_ouvert", True))
-        seuil_over = st.slider("Cote max Over 2.5", 1.50, 2.00, float(cfg.get("seuil_over_25", 1.75)), 0.05)
-        seuil_fav = st.slider("Cote max Gros Favori", 1.30, 1.85, float(cfg.get("seuil_favori", 1.55)), 0.05)
-
-    with st.expander("🔐 Clés API, GitHub & Modèle IA", expanded=False):
-        api_key_in = st.text_input("Clé API Gemini", value=cfg.get("api_key", ""), type="password")
-        modele_in = st.selectbox(
-            "Modèle IA",
-            options=MODELES_DISPO,
-            index=MODELES_DISPO.index(cfg.get("modele_ia", "gemini-3.5-flash-lite"))
-        )
-        ntfy_in = st.text_input("Canal Push Android (ntfy)", value=cfg.get("ntfy_topic", ""))
-        gh_token_in = st.text_input("GitHub Token", value=cfg.get("github_token", ""), type="password")
-        gh_repo_in = st.text_input("Dépôt GitHub", value=cfg.get("github_repo", "didiermusy/buteur-quant"))
-
-    if st.button("💾 Enregistrer ma config", type="primary", use_container_width=True):
-        cfg["ligues_actives"] = ligues_sel
-        cfg["pilote_auto"] = pilote_auto
-        cfg["filtre_ultra_ouvert"] = filtre_ouvert
-        cfg["seuil_over_25"] = seuil_over
-        cfg["seuil_favori"] = seuil_fav
-        if api_key_in.strip():
-            cfg["api_key"] = api_key_in.strip()
-        cfg["modele_ia"] = modele_in
-        cfg["ntfy_topic"] = ntfy_in.strip()
-        if gh_token_in.strip():
-            cfg["github_token"] = gh_token_in.strip()
-        cfg["github_repo"] = gh_repo_in.strip()
-        pousser_fichier_github(FICHIER_CONFIG, cfg, cfg, "Mise à jour config Buteur-Quant")
-        st.success("✅ Configuration enregistrée !")
-        time.sleep(0.5)
-        st.rerun()
-
-# =====================================================================
-# CHARGEMENT DES DONNÉES DU JOUR
-# =====================================================================
-cache_matchs = lire_json(FICHIER_MATCHS, {"date": "", "matchs": [], "filtres_fermes": 0})
-if cache_matchs.get("date") != date_aujourdhui or not cache_matchs.get("matchs"):
-    matchs_du_jour, nb_fermes = recuperer_programme_espn(cfg, date_aujourdhui)
-    cache_matchs = {"date": date_aujourdhui, "matchs": matchs_du_jour, "filtres_fermes": nb_fermes}
-    ecrire_json_local(FICHIER_MATCHS, cache_matchs)
-
-matchs_du_jour = cache_matchs.get("matchs", [])
-nb_filtres_fermes = cache_matchs.get("filtres_fermes", 0)
-analyses = lire_json(FICHIER_ANALYSES, {})
-live_data = lire_json(FICHIER_LIVE, {})
-
-# Filtrage par ligues actives
-ligues_set = set(cfg.get("ligues_actives", []))
-matchs_filtres = [m for m in matchs_du_jour if m.get("competition") in ligues_set]
-matchs_audites = [m for m in matchs_filtres if m["affiche"] in analyses]
-matchs_en_attente = [m for m in matchs_filtres if m["affiche"] not in analyses]
-nb_h60 = sum(1 for m in matchs_audites if analyses.get(m["affiche"], {}).get("h60_verrouille"))
-
-# =====================================================================
-# EN-TÊTE PRINCIPAL & NAVIGATION 4 ONGLETS
-# =====================================================================
-st.markdown(f"""
-<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
-    <div>
-        <span style="font-size:1.35rem; font-weight:800;">⚽ BUTEUR-QUANT PRO</span><br>
-        <span style="font-size:0.8rem; color:#94a3b8;">{cfg.get('modele_ia')} • Filtre Ouvert {'ON' if cfg.get('filtre_ultra_ouvert') else 'OFF'} ({nb_filtres_fermes} fermés écartés)</span>
-    </div>
-    <div style="text-align:right;">
-        <span style="background:#1e293b; padding:5px 10px; border-radius:8px; font-size:0.82rem;">📅 {date_lisible}</span>
-    </div>
-</div>
-""", unsafe_allow_html=True)
-
-# Compteurs live pour la barre d'onglets
-nb_ppp = sum(1 for v in live_data.values() if v.get("niveau_alerte") == 3)
-nb_pp = sum(1 for v in live_data.values() if v.get("niveau_alerte") == 2)
-
-col_n1, col_n2 = st.columns(2)
-with col_n1:
-    if st.button(f"① DIRECT RADAR 🌲 +++ ({nb_ppp}) • 🌿 ++ ({nb_pp})", use_container_width=True,
-                 type="primary" if st.session_state["onglet_actif"] == 1 else "secondary"):
-        st.session_state["onglet_actif"] = 1
-        st.rerun()
-    if st.button(f"③ PROGRAMME & AUDITS 📋 {len(matchs_audites)}/{len(matchs_filtres)} • 🟢 {nb_h60} H-60", use_container_width=True,
-                 type="primary" if st.session_state["onglet_actif"] == 3 else "secondary"):
-        st.session_state["onglet_actif"] = 3
-        st.rerun()
-with col_n2:
-    if st.button("② TICKETS COMBINÉS 🎟️ Paliers >5 • >10 • >20", use_container_width=True,
-                 type="primary" if st.session_state["onglet_actif"] == 2 else "secondary"):
-        st.session_state["onglet_actif"] = 2
-        st.rerun()
-    if st.button("④ BILAN & STATS LIVES 🏆", use_container_width=True,
-                 type="primary" if st.session_state["onglet_actif"] == 4 else "secondary"):
-        st.session_state["onglet_actif"] = 4
-        st.rerun()
-
-st.markdown("---")
-
-# =====================================================================
-# ONGLET ① : DIRECT RADAR EN TEMPS RÉEL
-# =====================================================================
-if st.session_state["onglet_actif"] == 1:
-    c_top1, c_top2 = st.columns(2)
-    with c_top1:
-        if st.button("🔔 Tester alarme + Push Android", use_container_width=True):
-            jouer_son_alerte()
-            ok = envoyer_push_ntfy(
-                "TEST BUTEUR-QUANT PRO",
-                "Ton radar live et tes notifications Android sont opérationnels !",
-                cfg.get("ntfy_topic", "")
-            )
-            if ok:
-                st.success("✅ Alarme jouée et notification Push envoyée !")
-            else:
-                st.warning("⚠️ Alarme locale jouée (vérifie le canal ntfy dans la barre latérale).")
-    with c_top2:
-        if st.button("🔄 Actualiser le Direct Live", use_container_width=True):
-            live_data, new_al = scanner_direct_espn(matchs_filtres, analyses, live_data, cfg)
-            if new_al:
-                jouer_son_alerte()
-            st.rerun()
-
-    # Scan automatique léger au chargement de l'onglet 1
-    live_data, alertes_live = scanner_direct_espn(matchs_filtres, analyses, live_data, cfg)
-    if alertes_live:
-        jouer_son_alerte()
-        for al in alertes_live:
-            st.success(f"🚨 NOUVELLE ALERTE : {al}")
-
-    # Tri : alertes +++ en haut, puis ++, puis matchs en direct
-    matchs_live_tries = sorted(
-        [v for v in live_data.values() if v.get("competition") in ligues_set or not v.get("competition")],
-        key=lambda x: (-x.get("niveau_alerte", 0), -x.get("minute", 0))
-    )
-
-    if not matchs_live_tries:
-        st.info("📡 Aucun match audité en direct à cette minute. Dès le coup d'envoi (ou via le bouton 'Envoyer ce match vers le Direct Live' dans l'onglet ③), les matchs apparaîtront ici automatiquement.")
-    else:
-        st.markdown(f"### 🔴 Matchs en Direct ({len(matchs_live_tries)})")
-        for m_live in matchs_live_tries:
-            niv = m_live.get("niveau_alerte", 0)
-            classe_carte = "bq-card-alert-max" if niv == 3 else ("bq-card-alert-mid" if niv == 2 else "bq-card")
-            badge_al = "🌲 RADAR +++" if niv == 3 else ("🌿 RADAR ++" if niv == 2 else "")
-
-            buteurs_txt = " • ".join(m_live.get("buteurs", []))
-            bloc_buteurs = f'<div style="background:#064e3b; color:#a7f3d0; padding:6px 10px; border-radius:8px; font-size:0.82rem; margin-top:8px;">⚽ Buteurs : {buteurs_txt}</div>' if buteurs_txt else ""
-
-            lignes_joueurs_html = ""
-            for j in m_live.get("joueurs", []):
-                tag_j = ""
-                if j.get("a_marque"):
-                    tag_j = '<span style="background:#10b981; color:#022c22; padding:2px 6px; border-radius:6px; font-weight:700; font-size:0.75rem; margin-right:6px;">⚽ 1 BUT</span>'
-                if j.get("sot", 0) > 0:
-                    tag_j += f'<span style="background:#7f1d1d; color:#fecaca; padding:2px 6px; border-radius:6px; font-weight:700; font-size:0.75rem; margin-right:6px;">🎯 {j["sot"]} cadré(s)</span>'
-                if j.get("alerte"):
-                    tag_j += f'<span style="background:#f59e0b; color:#1e1b4b; padding:2px 6px; border-radius:6px; font-weight:800; font-size:0.75rem;">🚨 {j["alerte"]}</span>'
-
-                lignes_joueurs_html += f"""
-                <div class="bq-player-row">
-                    <div style="display:flex; justify-content:space-between; align-items:center;">
-                        <span><b>{j['nom']}</b> <span style="color:#94a3b8; font-size:0.82rem;">({j['equipe']})</span></span>
-                        <span style="color:#38bdf8; font-weight:700;">Live {j['score_live']} (+{j['delta']}) • @{j['cote']}</span>
-                    </div>
-                    <div style="margin-top:4px;">{tag_j}</div>
-                </div>
-                """
-
-            st.markdown(f"""
-            <div class="{classe_carte}">
-                <div style="display:flex; justify-content:space-between; align-items:center;">
-                    <span><span class="bq-badge-comp">{m_live.get('competition', '').upper()}</span> <b>{m_live['affiche']}</b></span>
-                    <span class="bq-badge-live">{m_live.get('score', '0 — 0')} • {m_live.get('minute', 0)}'</span>
-                </div>
-                <div style="color:#34d399; font-weight:800; font-size:0.85rem; margin-top:4px;">{badge_al}</div>
-                {bloc_buteurs}
-                {lignes_joueurs_html}
-            </div>
-            """, unsafe_allow_html=True)
-
-# =====================================================================
-# ONGLET ② : TICKETS COMBINÉS AUTOMATIQUES (MATCHS OUVERTS)
-# =====================================================================
-elif st.session_state["onglet_actif"] == 2:
-    st.markdown("### 🎟️ Générateur de Tickets Combinés (Matchs Ouverts)")
-    candidats = []
-    for m in matchs_audites:
-        ana = analyses.get(m["affiche"], {})
-        for j in ana.get("joueurs", []):
-            proba = float(j.get("proba", 0))
-            cote = float(j.get("cote", 1.0))
-            if proba >= 78.0 and cote >= 1.65:
-                candidats.append({
-                    "affiche": m["affiche"],
-                    "heure": m["heure"],
-                    "competition": m["competition"],
-                    "nom": j["nom"],
-                    "equipe": j["equipe"],
-                    "proba": proba,
-                    "cote": cote,
-                    "h60": j.get("titulaire_h60", None)
+            if sc_b >= seuil_min and cb >= 1.15 and ok_vol_buteur and vb["edge_pct"] >= -3.0:
+                opts_legs.append({
+                    "cle": f"{cle_j}|BUTEUR", "marche_type": "BUTEUR", "date": v_a["date"], "heure": v_a.get("heure", ""),
+                    "match": v_a["match"], "joueur": j["Joueur"], "equipe": j["Équipe"],
+                    "compo_ok": est_h60, "deja_demarre": deja_dem, "score": round(sc_b, 1),
+                    "score_tri": round(sc_b + bonus_tri_b, 1), "cote": round(cb, 2),
+                    "p_estimee": vb["p_estimee"], "crea_xa": crea_xa, "edge_pct": vb["edge_pct"],
+                    "match_over": est_match_over, "pen_taker": pen_taker, "cpa_taker": cpa_taker,
+                })
+            if sc_p >= seuil_min and cp >= 1.65 and ok_vol_passeur and sc_b < 82.0 and vp["edge_pct"] >= -3.0:
+                opts_legs.append({
+                    "cle": f"{cle_j}|PASSEUR", "marche_type": "PASSEUR", "date": v_a["date"], "heure": v_a.get("heure", ""),
+                    "match": v_a["match"], "joueur": j["Joueur"], "equipe": j["Équipe"],
+                    "compo_ok": est_h60, "deja_demarre": deja_dem, "score": round(sc_p, 1),
+                    "score_tri": round(sc_p + bonus_tri_p, 1), "cote": round(cp, 2),
+                    "p_estimee": vp["p_estimee"], "crea_xa": crea_xa, "edge_pct": vp["edge_pct"],
+                    "match_over": est_match_over, "pen_taker": pen_taker, "cpa_taker": cpa_taker,
+                })
+            if sc_d >= seuil_min and cd >= 1.13 and ok_vol_decisif and vd["edge_pct"] >= -3.0:
+                opts_legs.append({
+                    "cle": f"{cle_j}|DECISIF", "marche_type": "DECISIF", "date": v_a["date"], "heure": v_a.get("heure", ""),
+                    "match": v_a["match"], "joueur": j["Joueur"], "equipe": j["Équipe"],
+                    "compo_ok": est_h60, "deja_demarre": deja_dem, "score": round(sc_d, 1),
+                    "score_tri": round(sc_d + bonus_tri_d, 1), "cote": round(cd, 2),
+                    "p_estimee": vd["p_estimee"], "crea_xa": crea_xa, "edge_pct": vd["edge_pct"],
+                    "match_over": est_match_over, "pen_taker": pen_taker, "cpa_taker": cpa_taker,
                 })
 
-    candidats.sort(key=lambda x: (-x["proba"], -x["cote"]))
+    return sorted(joueurs_u, key=lambda x: (x["match_over"], x["dom_fav"], max(x["score_buteur"], x["score_passeur"], x["score_decisif"])), reverse=True), opts_legs
 
-    if len(candidats) < 2:
-        st.info("⏳ En attente de plus de matchs audités pour composer les paliers >5, >10 et >20.")
-    else:
-        paliers = [
-            ("🟢 Ticket Sécurité (Cote cible > 5)", 5.0),
-            ("🟠 Ticket Valeur (Cote cible > 10)", 10.0),
-            ("🔴 Ticket Fun / Gros Gain (Cote cible > 20)", 20.0),
-        ]
-        for titre_palier, cible in paliers:
-            sel = []
-            cote_tot = 1.0
-            matchs_utilises = set()
-            for c in candidats:
-                if c["affiche"] in matchs_utilises:
-                    continue
-                sel.append(c)
-                matchs_utilises.add(c["affiche"])
-                cote_tot *= c["cote"]
-                if cote_tot >= cible:
-                    break
 
-            st.markdown(f"#### {titre_palier} — **Cote totale : @{round(cote_tot, 2)}**")
-            for s in sel:
-                badge_titu = " 🟢 Titulaire H-60" if s["h60"] is True else ""
-                st.markdown(f"- **{s['nom']}** ({s['equipe']}) • *{s['affiche']}* ({s['heure']}) — Proba **{s['proba']}%** • **@{s['cote']}**{badge_titu}")
+def construire_combis_avant_match(options_legs: list) -> list:
+    matchs_av = {o["match"] for o in options_legs if not o.get("deja_demarre")}
+    opts_act = [o for o in options_legs if not o.get("deja_demarre")] if len(matchs_av) >= 2 else list(options_legs)
+
+    par_m = {}
+    for o in sorted(opts_act, key=lambda x: (x["compo_ok"], x.get("match_over", False), x["score"] >= 80.0, x.get("score_tri", x["score"]), x.get("edge_pct", 0.0)), reverse=True):
+        par_m.setdefault(o["match"], [])
+        if any(x["joueur"] == o["joueur"] for x in par_m[o["match"]]):
+            continue
+        if len(par_m[o["match"]]) < 3:
+            par_m[o["match"]].append(o)
+
+    matchs_ordonnes = sorted(
+        par_m.keys(),
+        key=lambda m: (any(x.get("match_over") for x in par_m[m]), max(x.get("score_tri", x["score"]) for x in par_m[m])),
+        reverse=True,
+    )[:12]
+
+    unites_simples = [[[o] for o in par_m[m]] for m in matchs_ordonnes]
+    unites_mixtes = []
+    for m in matchs_ordonnes:
+        u_m = [[o] for o in par_m[m]]
+        if len(par_m[m]) >= 2 and any(x.get("match_over") for x in par_m[m]):
+            u_m.append([par_m[m][0], par_m[m][1]])
+        unites_mixtes.append(u_m)
+
+    paliers = [
+        {"id": "C5",  "titre": "COMBI SÉCURITÉ • COTE > 5",     "seuil": 5.0,  "plafond": 10.0,  "max_k": 3, "strict_1_par_match": True,  "couleur": "#10b981", "badge_bg": "#34d399"},
+        {"id": "C10", "titre": "COMBI VALEUR • COTE > 10",      "seuil": 10.0, "plafond": 20.0,  "max_k": 4, "strict_1_par_match": True,  "couleur": "#38bdf8", "badge_bg": "#38bdf8"},
+        {"id": "C20", "titre": "COMBI PERFORMANCE • COTE > 20", "seuil": 20.0, "plafond": 50.0,  "max_k": 5, "strict_1_par_match": False, "couleur": "#f59e0b", "badge_bg": "#fbbf24"},
+        {"id": "C50", "titre": "COMBI JACKPOT • COTE > 50",     "seuil": 50.0, "plafond": 160.0, "max_k": 7, "strict_1_par_match": False, "couleur": "#8b5cf6", "badge_bg": "#c084fc"},
+    ]
+
+    def _generer_pool_combos(pool_u):
+        res_c = []
+        for nb_m in range(2, min(6, len(pool_u)) + 1):
+            for grp in itertools.combinations(pool_u[:10] if nb_m >= 5 else pool_u, nb_m):
+                for cmb_unites in itertools.product(*grp):
+                    legs_flat = [lg for u in cmb_unites for lg in u]
+                    k = len(legs_flat)
+                    if k > 7:
+                        continue
+                    prod = 1.0
+                    proba_comb = 1.0
+                    for lg in legs_flat:
+                        prod *= float(lg["cote"])
+                        p_lg = float(lg.get("p_estimee") or max(15.0, min(80.0, lg["score"] - 18.0))) / 100.0
+                        proba_comb *= p_lg
+                    if prod < 5.0:
+                        continue
+                    dts = sorted([(parse_dt_match(lg["date"], lg["heure"]), lg["heure"]) for lg in legs_flat if parse_dt_match(lg["date"], lg["heure"])], key=lambda x: x[0])
+                    nb_c = sum(1 for lg in legs_flat if lg.get("compo_ok"))
+                    nb_over = sum(1 for lg in legs_flat if lg.get("match_over"))
+                    ev_moy = round(sum(float(lg.get("edge_pct") or 0.0) for lg in legs_flat) / k, 1)
+                    res_c.append({
+                        "legs": legs_flat, "k": k, "cote_totale": round(prod, 2),
+                        "proba_reussite_pct": round(proba_comb * 100.0, 1),
+                        "nb_elite_80": sum(1 for lg in legs_flat if lg["score"] >= 80.0),
+                        "nb_compos_ok": nb_c, "toutes_compos_ok": (nb_c == k),
+                        "nb_matchs_over": nb_over, "ev_moy": ev_moy,
+                        "premier_ko_dt": dts[0][0] if dts else None,
+                        "premier_ko_heure": dts[0][1] if dts else (legs_flat[0].get("heure") or "--:--"),
+                        "score_moy": round(sum(lg["score"] for lg in legs_flat) / k, 1),
+                        "score_min_leg": min(lg["score"] for lg in legs_flat),
+                        "sig": frozenset(lg["cle"] for lg in legs_flat),
+                    })
+        return res_c
+
+    combos_strict = _generer_pool_combos(unites_simples)
+    combos_mixtes = _generer_pool_combos(unites_mixtes)
+
+    res_f, pris, joueurs_deja_utilises = [], set(), set()
+    for p in paliers:
+        src = combos_strict if p["strict_1_par_match"] else combos_mixtes
+        cands = [c for c in src if c["cote_totale"] >= p["seuil"] and c["k"] <= p["max_k"] and c["sig"] not in pris] or [c for c in combos_mixtes if c["cote_totale"] >= p["seuil"] and c["sig"] not in pris]
+        if not cands:
+            res_f.append({"palier": p, "trouve": False, "motif": f"Palier {p['seuil']:.0f}+ en attente des compos officielles H-60."})
+            continue
+        best = sorted(
+            cands,
+            key=lambda c: (
+                -(1 if p["seuil"] <= c["cote_totale"] < p["plafond"] else 0),
+                -int(c["toutes_compos_ok"]),
+                sum(1 for lg in c["legs"] if lg["joueur"] in joueurs_deja_utilises),
+                -c["nb_matchs_over"],
+                -c["ev_moy"],
+                -c["score_moy"],
+                c["k"],
+            ),
+        )[0]
+        pris.add(best["sig"])
+        for lg in best["legs"]:
+            joueurs_deja_utilises.add(lg["joueur"])
+        res_f.append({"palier": p, "trouve": True, "ticket": best})
+
+    trouves = [x for x in res_f if x.get("trouve")]
+    if trouves:
+        plus_sur = max(
+            trouves,
+            key=lambda x: (
+                int(x["ticket"]["toutes_compos_ok"]),
+                x["ticket"]["proba_reussite_pct"],
+                x["ticket"]["score_min_leg"],
+                -x["ticket"]["k"],
+            ),
+        )
+        plus_sur["plus_sur"] = True
+
+        meilleur_ev = max(
+            trouves,
+            key=lambda x: (
+                int(x["ticket"]["toutes_compos_ok"]),
+                x["ticket"]["nb_matchs_over"],
+                (x["ticket"]["ev_moy"] * 1.4) + x["ticket"]["score_moy"] - (x["ticket"]["k"] * 1.3),
+            ),
+        )
+        meilleur_ev["recommande"] = True
+
+    return res_f
+
 
 # =====================================================================
-# ONGLET ③ : PROGRAMME & AUDITS IA + AJOUT MANUEL
+# 6. INITIALISATION, PILOTE 25s & NAVIGATION MOBILE-FIRST
 # =====================================================================
-elif st.session_state["onglet_actif"] == 3:
-    st.success(
-        f"🌐 **Chargement & Audit Automatisés ({cfg.get('modele_ia')})** : "
-        f"**{len(matchs_filtres)}** matchs ouverts sélectionnés ({nb_filtres_fermes} matchs fermés écartés à 0 €). "
-        f"(**{len(matchs_audites)}/{len(matchs_filtres)}** audité(s))."
+cfg = charger_config()
+tous_a_init = charger_analyses()
+today_str = date.today().strftime("%d/%m/%Y")
+demain_str = (date.today() + timedelta(days=1)).strftime("%d/%m/%Y")
+
+dates_disp = sorted(list({today_str, demain_str} | {v.get("date") for v in tous_a_init.values() if v.get("date")}), key=_cle_tri_date)
+if st.session_state.get("date_buteur_ui") not in dates_disp:
+    st.session_state["date_buteur_ui"] = today_str
+
+if "ligues_choisies_ui" not in st.session_state:
+    st.session_state["ligues_choisies_ui"] = list(cfg.get("ligues_choisies") or _ligues_par_defaut())
+
+with st.sidebar:
+    st.markdown(
+        '<div class="sidebar-header-box">'
+        '<div class="sidebar-header-title">⚙️ Réglages Rapides</div>'
+        '<div class="sidebar-header-sub">Journée, championnats &amp; synchronisation</div>'
+        '</div>',
+        unsafe_allow_html=True,
     )
 
-    c_a1, c_a2, c_a3 = st.columns(3)
-    with c_a1:
-        if st.button(f"🔄 Forcer recharge matchs ({date_lisible})", use_container_width=True):
-            matchs_du_jour, nb_fermes = recuperer_programme_espn(cfg, date_aujourdhui)
-            cache_matchs = {"date": date_aujourdhui, "matchs": matchs_du_jour, "filtres_fermes": nb_fermes}
-            ecrire_json_local(FICHIER_MATCHS, cache_matchs)
-            st.rerun()
-    with c_a2:
-        lancer_lot = st.button(f"⚡ Auditer le reste ({len(matchs_en_attente)} en attente)", type="primary", use_container_width=True)
-    with c_a3:
-        if st.button("🟢 Forcer sync H-60 maintenant (0 €)", use_container_width=True):
-            analyses, maj = verifier_compos_h60(matchs_filtres, analyses, cfg)
-            if maj:
-                st.success("✅ Compositions H-60 mises à jour !")
-            else:
-                st.info("ℹ️ Aucune nouvelle compo officielle disponible pour le moment.")
+    date_active = st.selectbox("📅 Journée :", options=dates_disp, key="date_buteur_ui")
 
-    # Exécution d'un lot d'audits (manuel ou pilote auto)
-    now_ts = time.time()
-    eligibles = [
-        m for m in matchs_en_attente
-        if now_ts - st.session_state["erreurs_session"].get(m["affiche"], 0) > 300
-    ]
-
-    if lancer_lot and eligibles:
-        lot = eligibles[:6]
-        barre = st.progress(0)
-        statut_box = st.empty()
-        for idx, m_item in enumerate(lot, start=1):
-            statut_box.info(f"Audit IA ({cfg.get('modele_ia')}) en cours ({idx}/{len(lot)}) : **{m_item['affiche']}**...")
-            try:
-                res = auditer_match_gemini(m_item, cfg)
-                analyses[m_item["affiche"]] = res
-                pousser_fichier_github(FICHIER_ANALYSES, analyses, cfg, f"Audit {m_item['affiche']}")
-            except Exception as err:
-                st.session_state["erreurs_session"][m_item["affiche"]] = time.time()
-                st.warning(f"Erreur sur {m_item['affiche']} : {err}")
-                break
-            barre.progress(idx / len(lot))
+    st.markdown(f"**🏆 Championnats ({len(st.session_state['ligues_choisies_ui'])}/{len(TOUS_NOMS_LIGUES)})**")
+    qb1, qb2, qb3 = st.columns(3)
+    if qb1.button("✅ Tous", key="btn_lig_all", use_container_width=True):
+        st.session_state["ligues_choisies_ui"] = list(TOUS_NOMS_LIGUES)
+        st.rerun()
+    if qb2.button("🇪🇺 Europe", key="btn_lig_uefa", use_container_width=True):
+        uefa_l = [n for n in TOUS_NOMS_LIGUES if any(k in n.lower() for k in ("champion", "europa", "conference", "uefa"))]
+        st.session_state["ligues_choisies_ui"] = uefa_l or list(TOUS_NOMS_LIGUES)
+        st.rerun()
+    if qb3.button("🏆 Top + C1", key="btn_lig_top", use_container_width=True):
+        st.session_state["ligues_choisies_ui"] = _ligues_par_defaut()
         st.rerun()
 
-    # Tableau du programme filtré
-    st.markdown(f"### 🟢 Matchs ouverts du {date_lisible} — Championnats choisis")
-    st.caption(f"{len(matchs_en_attente)} en attente • {len(matchs_audites)} audité(s) • {nb_filtres_fermes} fermés écartés gratuitement")
+    ligues_choisies = st.multiselect(
+        "Compétitions actives :",
+        options=TOUS_NOMS_LIGUES,
+        key="ligues_choisies_ui",
+        label_visibility="collapsed",
+    )
+    if not ligues_choisies:
+        ligues_choisies = _ligues_par_defaut()
 
-    if matchs_filtres:
-        lignes_tableau = []
-        for m in matchs_filtres:
-            est_ok = m["affiche"] in analyses
-            h60_ok = analyses.get(m["affiche"], {}).get("h60_verrouille", False)
-            statut_txt = "✅ Audité" + (" (H-60)" if h60_ok else "") if est_ok else "⏳ Attente"
-            lignes_tableau.append({
-                "Heure": m["heure"],
-                "Statut": statut_txt,
-                "Compétition": m["competition"],
-                "Affiche": m["affiche"],
-                "Signal": m.get("tag_ouverture", "")
-            })
-        st.dataframe(lignes_tableau, use_container_width=True, hide_index=True)
+    pilote_auto_actif = st.toggle("🤖 Pilote Auto (Matchs + H-60 + Live 25s)", value=True, key="tgl_pilote_global")
+    audit_auto_actif = st.toggle("⚡ Audit IA automatique", value=cfg.get("audit_auto_actif", True))
 
-    # Consultation d'un match audité + Envoi manuel vers le Direct Live
-    if matchs_audites:
-        st.markdown("### 📊 Résultats des matchs audités")
-        choix_aff = st.selectbox("Consulter l'analyse d'un match :", [m["affiche"] for m in matchs_audites])
-        if choix_aff and choix_aff in analyses:
-            ana_sel = analyses[choix_aff]
-            st.markdown(f"**{ana_sel['affiche']}** ({ana_sel['competition']} • {ana_sel['heure']}) — xG estimé : **{ana_sel.get('xg_estime', 'N/A')}**")
-            st.write(ana_sel.get("resume_tactique", ""))
-            for j in ana_sel.get("joueurs", []):
-                titu_badge = " 🟢 Titulaire H-60" if j.get("titulaire_h60") is True else (" 🔴 Remplaçant H-60" if j.get("titulaire_h60") is False else "")
-                st.markdown(f"- **{j['nom']}** ({j['equipe']}) — Proba **{j['proba']}%** • **@{j['cote']}**{titu_badge} : *{j.get('argument', '')}*")
+    with st.expander("🔐 Clés API, GitHub & Modèle IA", expanded=False):
+        modeles_dispo = ["gemini-3.5-flash-lite", "gemini-2.5-pro"]
+        idx_mod = modeles_dispo.index(cfg.get("modele_ia")) if cfg.get("modele_ia") in modeles_dispo else 0
+        modele_ia = st.selectbox("Modèle IA :", modeles_dispo, index=idx_mod)
+        api_key = st.text_input("Clé API Gemini", value=cfg.get("api_key", ""), type="password")
+        odds_api_key = st.text_input("Clé The Odds API (FR)", value=cfg.get("odds_api_key", ""), type="password")
+        ntfy_topic = st.text_input("Canal Push Android (ntfy)", value=cfg.get("ntfy_topic", ""), placeholder="ex: buteur_quant_9942")
+        github_token = st.text_input("GitHub Token", value=cfg.get("github_token", ""), type="password")
+        github_repo = st.text_input("Dépôt GitHub (pseudo/repo)", value=cfg.get("github_repo", ""), placeholder="ex: didiermusy/buteur-quant")
 
-            if st.button("📡 Envoyer ce match vers le Direct Live", type="primary", use_container_width=True):
-                live_data[choix_aff] = {
-                    "affiche": choix_aff,
-                    "competition": ana_sel.get("competition", ""),
-                    "heure": ana_sel.get("heure", ""),
-                    "id_espn": ana_sel.get("id_espn", ""),
-                    "slug_espn": ana_sel.get("slug_espn", ""),
-                    "score": "0 — 0",
-                    "minute": 1,
-                    "buteurs": [],
-                    "niveau_alerte": 0,
-                    "joueurs": [
-                        {
-                            "nom": j["nom"],
-                            "equipe": j["equipe"],
-                            "proba_base": j["proba"],
-                            "score_live": j["proba"],
-                            "delta": 0.0,
-                            "cote": j["cote"],
-                            "sot": 0,
-                            "a_marque": False,
-                            "alerte": ""
-                        }
-                        for j in ana_sel.get("joueurs", [])
-                    ]
-                }
-                ecrire_json_local(FICHIER_LIVE, live_data)
-                st.session_state["onglet_actif"] = 1
+    if st.button("💾 Enregistrer ma config", type="primary", use_container_width=True):
+        sauvegarder_config(api_key, odds_api_key, ntfy_topic, github_token, github_repo, ligues_choisies, audit_auto_actif, modele_ia)
+        st.success("✅ Configuration enregistrée !")
+        st.rerun()
+
+st.session_state["_gh_token"] = github_token
+st.session_state["_gh_repo"] = github_repo
+
+est_cold_start = not st.session_state.get("_premier_rendu_ok", False)
+if pilote_auto_actif:
+    if est_cold_start:
+        st.session_state["_premier_rendu_ok"] = True
+        affiches_jour_auto = st.session_state.get("affiches_auto_jour") or []
+    else:
+        _, affiches_jour_auto = executer_pilote_automatique_global(
+            date_active,
+            ligues_choisies=ligues_choisies,
+            api_key=api_key,
+            modele_ia=modele_ia,
+            audit_auto_actif=audit_auto_actif,
+            odds_api_key=odds_api_key,
+            max_audits_cycle=2,
+        )
+else:
+    affiches_jour_auto = st.session_state.get("affiches_auto_jour") or []
+
+tous_a = charger_analyses()
+tous_l = charger_live()
+filtre_ligues_set = set(ligues_choisies)
+
+# Synchronisation centralisée des radars vivants et du Bilan (Cold-Start silencieux au 1er rendu)
+alertes_2_top, nb_new_notifs = mb.synchroniser_radars_et_bilan(
+    tous_live=tous_l,
+    date_str=date_active,
+    histo_path=FICHIER_ALERTES_HISTO,
+    bilan_path=FICHIER_BILAN_LIVES,
+    ligues_choisies=ligues_choisies,
+    ntfy_topic=ntfy_topic,
+    cold_start_silencieux=est_cold_start,
+)
+if nb_new_notifs > 0:
+    jouer_sonnerie_alerte_pc()
+    _sync_gh(FICHIER_BILAN_LIVES, "bilan_lives.json", "nouvelle alerte live")
+
+analyses_jour = {k: v for k, v in tous_a.items() if v.get("date") == date_active and v.get("competition") in filtre_ligues_set}
+live_jour = {k: v for k, v in tous_l.items() if v.get("date") == date_active and v.get("competition") in filtre_ligues_set}
+nb_compos_h60 = sum(1 for v in analyses_jour.values() if (v.get("resultat") or {}).get("mode_h60"))
+
+nb_ppp_top = sum(1 for a in alertes_2_top if a.get("radar_tier") == "+++")
+nb_pp_top = sum(1 for a in alertes_2_top if a.get("radar_tier") == "++")
+
+bilan_all = charger_bilan_lives()
+bilan_jour_list = [v for v in bilan_all.values() if v.get("date") == date_active]
+nb_bilan_g = sum(1 for x in bilan_jour_list if x.get("statut") == "GAGNE")
+nb_bilan_p = sum(1 for x in bilan_jour_list if x.get("statut") == "PERDU")
+
+chip_pilote = '<span class="status-chip status-chip-ok">🤖 LIVE 25s</span>' if pilote_auto_actif else ""
+chip_gh = '<span class="status-chip status-chip-ok">☁️ GITHUB SYNC</span>' if (github_token and github_repo) else ""
+chip_ppp = f'<span class="status-chip status-chip-darkg">🌲 +++ {nb_ppp_top}</span>' if nb_ppp_top > 0 else ""
+chip_pp = f'<span class="status-chip status-chip-lightg">🌿 ++ {nb_pp_top}</span>' if nb_pp_top > 0 else ""
+chip_bilan = f'<span class="status-chip">📊 Bilan {nb_bilan_g}✅ / {nb_bilan_p}❌</span>'
+
+st.markdown(
+    f'<div class="top-bar"><div><div class="top-bar-title">⚽ BUTEUR_QUANT PRO</div>'
+    f'<div class="top-bar-sub">{_esc(modele_ia)} • Scan Autonome • Anti-Rafale 4 Verrous • Bilan &amp; ROI Auto</div></div>'
+    f'<div><span class="status-chip">📅 {_esc(date_active)}</span>{chip_pilote}{chip_gh}{chip_ppp}{chip_pp}{chip_bilan}</div></div>',
+    unsafe_allow_html=True,
+)
+
+if st.session_state.get("onglet_actif") not in ("LIVE", "TICKETS", "PREMATCH", "BILAN"):
+    st.session_state["onglet_actif"] = "LIVE"
+ong = st.session_state["onglet_actif"]
+
+st.markdown('<div class="nav-marker"></div>', unsafe_allow_html=True)
+n1, n2, n3, n4 = st.columns(4)
+if n1.button(f"①  DIRECT RADAR\n🌲+++ ({nb_ppp_top}) • 🌿++ ({nb_pp_top}) vivantes", key="nav_lv", type="primary" if ong == "LIVE" else "secondary", use_container_width=True):
+    st.session_state["onglet_actif"] = "LIVE"; st.rerun()
+if n2.button("②  TICKETS COMBINÉS\n🎟️ Paliers >5 • >10 • >20 • >50", key="nav_tk", type="primary" if ong == "TICKETS" else "secondary", use_container_width=True):
+    st.session_state["onglet_actif"] = "TICKETS"; st.rerun()
+if n3.button(f"③  PROGRAMME & AUDITS\n📋 {len(analyses_jour)}/{len(affiches_jour_auto)} • 🟢 {nb_compos_h60} H-60", key="nav_pm", type="primary" if ong == "PREMATCH" else "secondary", use_container_width=True):
+    st.session_state["onglet_actif"] = "PREMATCH"; st.rerun()
+if n4.button(f"④  BILAN & STATS LIVES\n🏆 {nb_bilan_g}✅ • ❌ {nb_bilan_p} ({len(bilan_jour_list)} total)", key="nav_bl", type="primary" if ong == "BILAN" else "secondary", use_container_width=True):
+    st.session_state["onglet_actif"] = "BILAN"; st.rerun()
+
+
+# =====================================================================
+# ONGLET 1 : DIRECT RADAR (ALERTES VIVANTES + RELAIS PAR ÉQUIPE)
+# =====================================================================
+if ong == "LIVE":
+    st.markdown(
+        '<div class="action-guide action-guide-ok"><span>👉 <strong>Direct Radar (Anti-Rafale 4 Verrous) :</strong> '
+        '<strong>1 joueur actif max par équipe</strong> (relais automatique dès qu\'il marque ou sort remplacé). '
+        'Chaque alerte reste affichée tant qu\'elle n\'a pas gagné ou jusqu\'à la fin du match.</span></div>',
+        unsafe_allow_html=True,
+    )
+
+    c_l1, c_l2 = st.columns([1.6, 1.0])
+    with c_l1:
+        if st.button("🔄 Actualiser Direct & Bilan maintenant", type="primary", use_container_width=True):
+            with st.spinner("Synchronisation ESPN & Bilan..."):
+                executer_pilote_automatique_global(
+                    date_active, ligues_choisies, api_key, modele_ia, audit_auto_actif, odds_api_key, max_audits_cycle=5
+                )
+            st.rerun()
+    with c_l2:
+        if st.button("🔔 Tester alarme + Push Android", use_container_width=True):
+            jouer_sonnerie_alerte_pc()
+            if ntfy_topic:
+                mb.envoyer_notification_android_ntfy(ntfy_topic, "Test Buteur_Quant Pro", "Les notifications push Android fonctionnent parfaitement !")
+                st.toast("Notification test envoyée sur ton Android !")
+
+    live_act = {k: v for k, v in charger_live().items() if v.get("date") == date_active and v.get("competition") in filtre_ligues_set}
+    alertes_all = alertes_2_top
+    nb_ppp = sum(1 for a in alertes_all if a.get("radar_tier") == "+++")
+    nb_pp = sum(1 for a in alertes_all if a.get("radar_tier") == "++")
+
+    if st.session_state.get("filtre_radar_tier") not in ("ALL", "+++", "++"):
+        st.session_state["filtre_radar_tier"] = "ALL"
+
+    st.markdown('<div class="radar-filter-marker"></div>', unsafe_allow_html=True)
+    fb1, fb2, fb3 = st.columns(3)
+    if fb1.button(f"📡 TOUTES LES ALERTES ({len(alertes_all)})", key="f_rad_all", use_container_width=True):
+        st.session_state["filtre_radar_tier"] = "ALL"; st.rerun()
+    if fb2.button(f"🌲 +++ VERT FONCÉ — SIÈGE ({nb_ppp})", key="f_rad_ppp", use_container_width=True):
+        st.session_state["filtre_radar_tier"] = "+++"; st.rerun()
+    if fb3.button(f"🌿 ++ VERT CLAIR — FAVORI MENÉ ({nb_pp})", key="f_rad_pp", use_container_width=True):
+        st.session_state["filtre_radar_tier"] = "++"; st.rerun()
+
+    filtre_cur = st.session_state["filtre_radar_tier"]
+    opps_filtrees = alertes_all if filtre_cur == "ALL" else [a for a in alertes_all if a.get("radar_tier") == filtre_cur]
+
+    if not opps_filtrees:
+        st.markdown(
+            '<div class="live-radar-empty">'
+            '<div style="font-size:1.08rem;font-weight:900;color:#ffffff;margin-bottom:0.30rem;">📡 Direct Radar en veille active</div>'
+            '<div>Aucune opportunité en cours à cette seconde. Dès qu\'un signal se déclenche, il reste épinglé ici jusqu\'au but ou à la fin du match.</div>'
+            '</div>',
+            unsafe_allow_html=True,
+        )
+    else:
+        render_section(
+            f"Alertes Vivantes en Cours ({len(opps_filtrees)}) — Maintien jusqu'au gain ou FT",
+            "1 slot actif par équipe • Bascule automatique vers ④ BILAN & STATS LIVES à la résolution",
+            "#10b981",
+        )
+
+        for cu in opps_filtrees:
+            tier = cu.get("radar_tier", "++")
+            sc_val = min(100.0, max(0.0, float(cu.get("Score Live", 90.0))))
+            if tier == "+++":
+                card_cls = "live-alert-ppp"
+                tier_badge = '<span class="badge-tier-ppp">🌲 +++ SIÈGE &amp; BOMBARDEMENT</span>'
+                mkt_cls = "live-market-ppp"
+                gauge_cls = "score-gauge-fill-ppp"
+            else:
+                card_cls = "live-alert-pp"
+                tier_badge = '<span class="badge-tier-pp">🌿 ++ CONTRE-PIED / FAVORI MENÉ</span>'
+                mkt_cls = "live-market-pp"
+                gauge_cls = "score-gauge-fill-pp"
+
+            age_badge = f'<span class="badge-age-alert">{_esc(cu.get("age_label", ""))}</span>'
+
+            st.markdown(
+                f'<div class="{card_cls}">'
+                f'<div class="live-match-strip">'
+                f'<div><span class="live-comp-badge">{_esc(cu["competition"])}</span>'
+                f'<span class="live-match-name">⚽ {_esc(cu["match"])}</span></div>'
+                f'<div style="display:flex;align-items:center;gap:0.50rem;flex-wrap:wrap;">'
+                f'{age_badge}'
+                f'<span class="live-clock-badge">⏱️ {cu["minute"]}\' • SCORE {cu["score_match"]}</span>'
+                f'{tier_badge}'
+                f'</div></div>'
+                f'<div class="live-player-row">'
+                f'<div><span class="live-player-name">{_esc(cu["Joueur"])}</span>'
+                f'<span class="live-team-sub">({_esc(cu["Équipe"])})</span></div>'
+                f'<span class="{mkt_cls}">{_esc(cu["marche_conseille"])} • Score {sc_val:.1f}/100 • Cote ~{cu["Cote Buteur Live"]:.2f}</span>'
+                f'</div>'
+                f'<div class="score-gauge-wrap"><div class="{gauge_cls}" style="width:{sc_val:.0f}%;"></div></div>'
+                f'<div class="live-proofs-box">'
+                f'<strong>Preuves terrain vérifiées ({len(cu["preuves_ultra"])}) :</strong> {_esc("  •  ".join(cu["preuves_ultra"]))}'
+                f'</div></div>',
+                unsafe_allow_html=True,
+            )
+
+    matchs_en_cours = []
+    for _, lv in live_act.items():
+        st_c, _ = determiner_statut_match_auto(lv.get("date", date_active), lv.get("heure", ""), lv)
+        if st_c == "EN_COURS" and not lv.get("termine"):
+            matchs_en_cours.append(lv)
+    matchs_en_cours.sort(key=lambda x: (str(x.get("heure") or "99:99"), str(x.get("match") or "")))
+
+    render_section(
+        f"🔴 Matchs en Direct ({len(matchs_en_cours)} en cours)",
+        "Score, minute & cibles live sur tes championnats sélectionnés",
+        "#ef4444",
+    )
+
+    if not matchs_en_cours:
+        st.info("Aucun match de tes championnats sélectionnés n'est actuellement en cours de jeu.")
+    else:
+        cols_live = st.columns(2)
+        for idx_m, lv_m in enumerate(matchs_en_cours):
+            with cols_live[idx_m % 2]:
+                h_ko = str(lv_m.get("heure") or "--:--")
+                min_m = int(lv_m.get("minute", 0))
+                sd_m = int(lv_m.get("score_dom", 0))
+                se_m = int(lv_m.get("score_ext", 0))
+                min_txt = f"{min_m}'" if min_m > 0 else "En cours"
+
+                buteurs_list = list(lv_m.get("buteurs_live_liste") or [])
+                if not buteurs_list:
+                    for jl in lv_m.get("classement_live", []):
+                        b_cnt = int(jl.get("Buts Live", 0))
+                        p_cnt = int(jl.get("Passes D Live", 0))
+                        if b_cnt >= 1:
+                            buteurs_list.append(f"⚽ {jl['Joueur']} ({b_cnt})")
+                        if p_cnt >= 1:
+                            buteurs_list.append(f"🅰️ {jl['Joueur']} ({p_cnt} passe)")
+
+                scorers_html = f'<div class="ongoing-scorers-bar">Buteurs &amp; Passeurs : {_esc("  •  ".join(buteurs_list))}</div>' if buteurs_list else ""
+
+                joueurs_lines_html = ""
+                joueurs_titulaires_live = [
+                    x for x in lv_m.get("classement_live", [])
+                    if not any(k in str(x.get("Contexte", "")).upper() for k in ("BANC", "ABSENT"))
+                ] or lv_m.get("classement_live", [])
+                for jl in joueurs_titulaires_live[:4]:
+                    b_cnt = int(jl.get("Buts Live", 0))
+                    p_cnt = int(jl.get("Passes D Live", 0))
+                    t_cad = int(jl.get("Tirs Cadrés", 0))
+                    evol = float(jl.get("Évolution", 0.0))
+                    evol_txt = f" ({evol:+.1f})" if evol != 0 else ""
+
+                    hit_cls = "ongoing-player-line ongoing-player-hit" if (b_cnt >= 1 or p_cnt >= 1) else "ongoing-player-line"
+                    badges_j = ""
+                    if b_cnt >= 1:
+                        badges_j += f' <span class="leg-hit-badge">⚽ {b_cnt} BUT</span>'
+                    if p_cnt >= 1:
+                        badges_j += f' <span class="leg-hit-badge">🅰️ {p_cnt} PASSE</span>'
+                    if t_cad >= 1:
+                        badges_j += f' <span class="leg-live-badge">🎯 {t_cad} cadré(s)</span>'
+                    if jl.get("Remplacé"):
+                        badges_j += ' <span class="leg-miss-badge">🔄 Sorti</span>'
+
+                    joueurs_lines_html += (
+                        f'<div class="{hit_cls}">'
+                        f'<div><strong>{_esc(jl["Joueur"])}</strong> <span style="color:#94a3b8;font-size:0.78rem;">({_esc(jl["Équipe"])})</span>{badges_j}</div>'
+                        f'<div style="font-weight:900;color:#38bdf8;">Live {jl["Score Live"]}{evol_txt} • <span style="color:#fbbf24;">@{jl["Cote Buteur Live"]:.2f}</span></div>'
+                        f'</div>'
+                    )
+
+                st.markdown(
+                    f'<div class="ongoing-card">'
+                    f'<div class="ongoing-hdr">'
+                    f'<div><span class="ongoing-ko">🕒 {_esc(h_ko)}</span><span class="live-comp-badge">{_esc(lv_m.get("competition", ""))}</span><br>'
+                    f'<div class="ongoing-teams" style="margin-top:0.35rem;">{_esc(lv_m["match"])}</div></div>'
+                    f'<div class="ongoing-score-box"><span class="ongoing-score">{sd_m} — {se_m}</span><span class="ongoing-min">🔴 {min_txt}</span></div>'
+                    f'</div>'
+                    f'{scorers_html}'
+                    f'{joueurs_lines_html}'
+                    f'</div>',
+                    unsafe_allow_html=True,
+                )
+
+
+# =====================================================================
+# ONGLET 2 : TICKETS COMBINÉS AUTOMATISÉS
+# =====================================================================
+elif ong == "TICKETS":
+    st.markdown(
+        '<div class="action-guide action-guide-gold"><span>👉 <strong>Tickets Combinés Automatisés :</strong> Générés automatiquement à partir de tes championnats sélectionnés.</span></div>',
+        unsafe_allow_html=True,
+    )
+
+    f1, f2 = st.columns([1.8, 1.2])
+    with f1:
+        vagues_dispo = ["Toutes les vagues"] + sorted(list({determiner_vague_horaire(v.get("heure", ""))[1] for v in analyses_jour.values()}))
+        vague_auto_def = detecter_vague_actuelle_auto(vagues_dispo)
+        idx_vague_def = vagues_dispo.index(vague_auto_def) if vague_auto_def in vagues_dispo else 0
+        vague_sel = st.selectbox("Vague horaire (détection auto selon l'heure) :", options=vagues_dispo, index=idx_vague_def)
+    with f2:
+        st.write("")
+        h60_only = st.toggle("🟢 Compos officielles H-60 uniquement (Recommandé)", value=True)
+
+    joueurs_pool, opts_legs = collecter_pool_mixte_combis(analyses_jour, seuil_min=75.0, vague_filtre=vague_sel, compos_h60_uniquement=h60_only)
+
+    if not opts_legs:
+        if h60_only:
+            st.info(
+                f"⏳ **En attente des compositions officielles H-60** pour **{vague_sel}** ({nb_compos_h60}/{len(analyses_jour)} match(s) H-60 verrouillé(s)). "
+                "Dès que les 11 titulaires officiels tombent sur ESPN (~60 min avant le match), les tickets apparaissent ici automatiquement."
+            )
+        else:
+            st.warning("Aucun joueur éligible (Score ≥ 75, temps de jeu ≥ 75 min, match non fermé, EV ≥ -3%) pour cette vague.")
+    else:
+        with st.expander("✏️ Ajuster rapidement une cote bookmaker (Buteur / Passeur / Décisif)", expanded=False):
+            cotes_cur = charger_cotes_combis()
+            for jp in joueurs_pool[:12]:
+                cc1, cc2, cc3, cc4 = st.columns([2.2, 1.0, 1.0, 1.0])
+                tag_o = " 🔥" if jp.get("match_over") else ""
+                tag_p = " 🎯PEN" if jp.get("pen_taker") else ""
+                cc1.markdown(f"**{jp['joueur']}** ({jp['match']}){tag_o}{tag_p}")
+                nb = cc2.number_input("Buteur", value=float(jp["cote_buteur"] or 2.20), step=0.05, key=f"cb_{jp['cle']}")
+                np_c = cc3.number_input("Passeur", value=float(jp["cote_passeur"] or 3.50), step=0.05, key=f"cp_{jp['cle']}")
+                nd = cc4.number_input("Décisif", value=float(jp["cote_decisif"] or 1.65), step=0.05, key=f"cd_{jp['cle']}")
+                cotes_cur[jp["cle"]] = {"buteur": nb, "passeur": np_c, "decisif": nd}
+            if st.button("💾 Appliquer les cotes modifiées", type="primary"):
+                sauvegarder_cotes_combis(cotes_cur)
                 st.rerun()
 
-    # Tiroir d'ajout manuel d'un match hors liste
-    with st.expander("➕ Analyser manuellement un match hors liste", expanded=False):
-        with st.form("form_ajout_manuel"):
-            aff_man = st.text_input("Affiche exacte (ex: Real Madrid - Barcelone)")
-            comp_man = st.selectbox("Compétition", options=list(COMPETITIONS_ESPN.keys()))
-            heure_man = st.text_input("Heure du match", value="21:00")
-            sub_man = st.form_submit_button("Auditer ce match", use_container_width=True)
-            if sub_man and aff_man.strip():
-                parties = [p.strip() for p in aff_man.split("-")]
-                m_man = {
-                    "id_espn": "",
-                    "slug_espn": COMPETITIONS_ESPN.get(comp_man, ""),
-                    "competition": comp_man,
-                    "affiche": aff_man.strip(),
-                    "domicile": parties[0] if len(parties) > 0 else aff_man.strip(),
-                    "exterieur": parties[1] if len(parties) > 1 else "",
-                    "heure": heure_man.strip(),
-                    "ts_kickoff": 0,
-                    "etat": "pre",
-                    "tag_ouverture": "Ajout manuel",
-                    "date_jour": date_aujourdhui
-                }
-                try:
-                    res_m = auditer_match_gemini(m_man, cfg)
-                    analyses[m_man["affiche"]] = res_m
-                    pousser_fichier_github(FICHIER_ANALYSES, analyses, cfg, f"Audit manuel {m_man['affiche']}")
-                    st.success(f"✅ {m_man['affiche']} audité avec succès !")
-                    st.rerun()
-                except Exception as e_man:
-                    st.error(f"Erreur audit manuel : {e_man}")
+        res_combis = construire_combis_avant_match(opts_legs)
+        trouves = [x for x in res_combis if x.get("trouve")]
+
+        if trouves:
+            safest = next((x for x in trouves if x.get("plus_sur")), trouves[0])
+            tk_s = safest["ticket"]
+            badge_ko_s = _badge_horaire_ticket(tk_s)
+            legs_s_html, nb_g_s, _ = _render_legs_html_ticket(tk_s["legs"], "#34d399", live_jour)
+            suivi_s_badge = f'<span class="leg-hit-badge">🏆 {nb_g_s}/{len(tk_s["legs"])} VALIDÉ(S)</span>' if nb_g_s > 0 else ""
+
+            render_section(
+                "🛡️ Ticket le Plus Sûr (Plus Haute Probabilité Réelle de Passer)",
+                f"Score moyen {tk_s['score_moy']}/100 • Minimum {tk_s['score_min_leg']}/100 • {tk_s['nb_matchs_over']}/{tk_s['k']} match(s) ouvert(s)",
+                "#10b981",
+            )
+            st.markdown(
+                f'<div class="combi-card combi-card-safest"><div class="combi-hdr">'
+                f'<div class="combi-title">🛡️ {_esc(safest["palier"]["titre"])}'
+                f'<span class="safest-crown">PROBA MAX DE PASSER ({tk_s["proba_reussite_pct"]:.1f}%)</span>'
+                f'{badge_ko_s}{suivi_s_badge}</div>'
+                f'<div class="combi-odds" style="background:#34d399;color:#04130d;">Cote {tk_s["cote_totale"]:.2f}</div>'
+                f'</div>{legs_s_html}</div>',
+                unsafe_allow_html=True,
+            )
+
+        render_section("Les 4 Paliers de Tickets Combinés", "Sélection multi-matchs calibrée selon l'Expected Value", "#38bdf8")
+        cols_p = st.columns(2)
+        for idx, item in enumerate(res_combis):
+            pal = item["palier"]
+            with cols_p[idx % 2]:
+                if not item.get("trouve"):
+                    st.info(f"**{pal['titre']}** : {item.get('motif', 'Indisponible')}")
+                    continue
+                tk = item["ticket"]
+                badge_ko = _badge_horaire_ticket(tk)
+                legs_html, nb_gagnes_tk, a_un_perdu_tk = _render_legs_html_ticket(tk["legs"], pal["badge_bg"], live_jour)
+
+                couronne_html = ""
+                if item.get("plus_sur"):
+                    couronne_html += f'<span class="safest-crown">🛡️ LE PLUS SÛR ({tk["proba_reussite_pct"]:.1f}%)</span>'
+                if item.get("recommande"):
+                    couronne_html += '<span class="ev-crown">⭐ TOP EV</span>'
+
+                card_tk_cls = "combi-card combi-card-won" if (nb_gagnes_tk == len(tk["legs"]) and len(tk["legs"]) > 0) else ("combi-card combi-card-safest" if item.get("plus_sur") else "combi-card")
+                suivi_tk_badge = f'<span class="leg-hit-badge">🏆 {nb_gagnes_tk}/{len(tk["legs"])} VALIDÉ(S)</span>' if (nb_gagnes_tk > 0 and not a_un_perdu_tk) else ""
+
+                st.markdown(
+                    f'<div class="{card_tk_cls}"><div class="combi-hdr"><div class="combi-title">{_esc(pal["titre"])}{couronne_html}{badge_ko}{suivi_tk_badge}</div>'
+                    f'<div class="combi-odds" style="background:{pal["badge_bg"]};color:#050810;">Cote {tk["cote_totale"]:.2f}</div></div>'
+                    f'{legs_html}</div>',
+                    unsafe_allow_html=True,
+                )
+
 
 # =====================================================================
-# ONGLET ④ : BILAN & STATS LIVES
+# ONGLET 3 : PROGRAMME & AUDITS PRÉ-MATCH (GEMINI 3.5 FLASH-LITE)
 # =====================================================================
-elif st.session_state["onglet_actif"] == 4:
-    st.markdown("### 🏆 Bilan & Historique des Matchs Audités")
-    st.metric("Matchs audités en mémoire", len(analyses))
-    if analyses:
-        for aff_b, data_b in list(analyses.items())[-15:]:
-            top_j = data_b.get("joueurs", [{}])[0]
-            st.markdown(f"- **{aff_b}** ({data_b.get('competition', '')}) — Cible #1 : **{top_j.get('nom', 'N/A')}** ({top_j.get('proba', 0)}% • @{top_j.get('cote', 0)})")
+elif ong == "PREMATCH":
+    affiches_dispo = affiches_jour_auto or []
+    a_auditer = [a for a in affiches_dispo if f"{date_active}|{a['match']}" not in analyses_jour]
 
-# =====================================================================
-# PILOTE AUTOMATIQUE EN ARRIÈRE-PLAN (25 SECONDES)
-# =====================================================================
-@st.fragment(run_every="25s")
-def pilote_automatique_background():
-    if not cfg.get("pilote_auto", True):
-        return
-    ana_bg = lire_json(FICHIER_ANALYSES, {})
-    m_bg = lire_json(FICHIER_MATCHS, {}).get("matchs", [])
-    ligues_bg = set(cfg.get("ligues_actives", []))
-    en_attente_bg = [
-        m for m in m_bg
-        if m.get("competition") in ligues_bg
-        and m["affiche"] not in ana_bg
-        and time.time() - st.session_state["erreurs_session"].get(m["affiche"], 0) > 300
-    ]
-    if en_attente_bg and cfg.get("api_key"):
-        for m_auto in en_attente_bg[:2]:
+    st.markdown(
+        f'<div class="action-guide action-guide-ok"><span>🤖 <strong>Chargement &amp; Audit Automatisés ({_esc(modele_ia)}) :</strong> '
+        f'Les matchs de tes <strong>{len(ligues_choisies)} championnat(s) sélectionné(s)</strong> se chargent, s\'auditent et se sauvegardent sur GitHub automatiquement. '
+        f'({len(analyses_jour)}/{len(affiches_dispo)} audité(s)).</span></div>',
+        unsafe_allow_html=True,
+    )
+
+    c_scan, c_aud, c_h60 = st.columns([1.2, 1.4, 1.3])
+    with c_scan:
+        if st.button(f"🔄 Forcer recharge matchs ({date_active})", key="btn_scan_espn", use_container_width=True):
             try:
-                res_auto = auditer_match_gemini(m_auto, cfg)
-                ana_bg[m_auto["affiche"]] = res_auto
-                pousser_fichier_github(FICHIER_ANALYSES, ana_bg, cfg, f"Auto-audit {m_auto['affiche']}")
+                dt_c = datetime.strptime(date_active, "%d/%m/%Y").date()
             except Exception:
-                st.session_state["erreurs_session"][m_auto["affiche"]] = time.time()
-                break
+                dt_c = date.today()
+            with st.spinner("Chargement des championnats choisis..."):
+                affiches = recuperer_affiches_jour_espn(dt_c, ligues_choisies)
+            cache_key_aff = f"aff_auto_{date_active}_{'_'.join(sorted(ligues_choisies))}"
+            st.session_state[cache_key_aff] = affiches
+            st.session_state[f"{cache_key_aff}_ts"] = time.time()
+            st.session_state["affiches_auto_jour"] = affiches
+            st.rerun()
 
-    # Vérification gratuite des compos H-60
-    verifier_compos_h60([m for m in m_bg if m.get("competition") in ligues_bg], ana_bg, cfg)
+    with c_aud:
+        if st.button(f"⚡ Auditer le reste ({len(a_auditer)} en attente)", key="btn_auditer_lot", type="primary" if a_auditer else "secondary", disabled=(not a_auditer), use_container_width=True):
+            cli = get_gemini_client(api_key)
+            if not cli:
+                st.error("Renseigne ta clé API Gemini dans la barre latérale (ou Secrets Streamlit Cloud).")
+            else:
+                bar = st.progress(0.0)
+                txt_aud = st.empty()
+                lot = a_auditer[:8]
+                for idx, af in enumerate(lot, 1):
+                    txt_aud.info(f"Audit IA ({modele_ia}) en cours ({idx}/{len(lot)}) : **{af['match']}**...")
+                    try:
+                        res_a = executer_audit_ia_match(cli, modele_ia, af["match"], af["competition"], date_active, af.get("heure", ""))
+                        sauvegarder_analyse(f"{date_active}|{af['match']}", res_a)
+                    except Exception as e:
+                        st.warning(f"Erreur sur {af['match']} : {e}")
+                    bar.progress(idx / len(lot))
+                st.rerun()
 
-pilote_automatique_background()
+    with c_h60:
+        if st.button("🟢 Forcer sync H-60 maintenant (0 €)", key="btn_verif_h60_lot", disabled=(not analyses_jour), use_container_width=True):
+            with st.spinner("Synchronisation H-60 & Live..."):
+                bouge, _ = executer_pilote_automatique_global(
+                    date_active, ligues_choisies, api_key, modele_ia, False, odds_api_key
+                )
+            if bouge:
+                st.success("Compositions officielles et direct synchronisés !")
+                st.rerun()
+            else:
+                st.info("Déjà à jour.")
+
+    if affiches_dispo:
+        render_section(f"Matchs du {date_active} — Championnats choisis", f"{len(a_auditer)} en attente • {len(affiches_dispo) - len(a_auditer)} audité(s)", "#34d399")
+        df_aff = pd.DataFrame([
+            {
+                "Heure": a.get("heure") or "--:--",
+                "Compétition": a.get("competition", ""),
+                "Affiche": a.get("match", ""),
+                "Statut": "✅ Audité" if f"{date_active}|{a['match']}" in analyses_jour else "⏳ Audit auto en file",
+            }
+            for a in affiches_dispo
+        ])
+        st.dataframe(df_aff, use_container_width=True, hide_index=True)
+
+    with st.expander("➕ Analyser manuellement un match hors liste"):
+        cm1, cm2, cm3, cm4 = st.columns([2.0, 1.3, 0.9, 1.0])
+        m_man = cm1.text_input("Affiche :", placeholder="PSG - Marseille")
+        c_man = cm2.text_input("Compétition :", value="Ligue 1")
+        h_man = cm3.text_input("Heure :", value="21:00")
+        with cm4:
+            st.write("")
+            if st.button("Auditer", key="btn_man_audit", type="primary", use_container_width=True) and m_man.strip():
+                cli = get_gemini_client(api_key)
+                if cli:
+                    with st.spinner("Analyse IA en cours..."):
+                        res_m = executer_audit_ia_match(cli, modele_ia, m_man.strip(), c_man.strip(), date_active, h_man.strip())
+                        sauvegarder_analyse(f"{date_active}|{m_man.strip()}", res_m)
+                    st.rerun()
+
+    if analyses_jour:
+        render_section("Résultats des matchs audités", f"{len(analyses_jour)} affiche(s) analysée(s)", "#38bdf8")
+        cle_sel = st.selectbox(
+            "Consulter l'analyse d'un match :",
+            options=list(analyses_jour.keys()),
+            format_func=lambda k: f"{analyses_jour[k].get('heure', '')} • {analyses_jour[k]['match']} ({'🟢 Compo H-60 OK' if analyses_jour[k]['resultat'].get('mode_h60') else '⏳ Attente H-60 auto'})",
+        )
+        v_cur = analyses_jour[cle_sel]
+        res_cur = v_cur["resultat"]
+        ctx_cur = v_cur.get("contexte_match") or {}
+        _, st_m_lbl = determiner_statut_match_auto(v_cur["date"], v_cur.get("heure", ""), live_jour.get(cle_sel))
+        tag_over = " • 🔥 MATCH OUVERT (Over)" if ctx_cur.get("match_ouvert_over") else (" • 🛡️ Match Fermé (Under)" if ctx_cur.get("match_ferme_under") else "")
+
+        st.markdown(
+            f'<div class="match-banner"><div class="match-banner-title">{_esc(v_cur["match"])} — {_esc(st_m_lbl)}</div>'
+            f'<div class="match-banner-sub">{_esc(v_cur["competition"])} • {v_cur.get("heure", "")} • '
+            f'{"🟢 Compositions officielles confirmées" if res_cur.get("mode_h60") else "⏳ Compositions probables (mise à jour auto H-60)"}{tag_over}</div></div>',
+            unsafe_allow_html=True,
+        )
+
+        df_j = pd.DataFrame(res_cur.get("classement_complet", []))
+        if not df_j.empty:
+            cols_aff = [c for c in ["Rang", "Joueur", "Équipe", "Statut Compo", "Score Buteur", "Score Décisif", "Cote Buteur", "Contexte"] if c in df_j.columns]
+            st.dataframe(df_j[cols_aff], use_container_width=True, hide_index=True)
+
+        cb1, cb2 = st.columns(2)
+        with cb1:
+            if st.button("🔄 Actualiser la compo officielle H-60 (IA Web)", key="btn_h60_one", use_container_width=True):
+                cli = get_gemini_client(api_key)
+                if cli:
+                    with st.spinner("Vérification compo officielle..."):
+                        verd = verifier_compos_web_gemini(cli, modele_ia, v_cur["match"], v_cur["competition"], v_cur["date"], v_cur.get("heure", ""))
+                        if verd.get("compos_publiees"):
+                            v_maj = mb.appliquer_verdict_compos_sur_analyse(v_cur, verd)
+                            sauvegarder_analyse(cle_sel, v_maj)
+                            st.success("Compo officielle appliquée !")
+                            st.rerun()
+                        else:
+                            st.info("Compo officielle pas encore publiée.")
+        with cb2:
+            if st.button("📡 Envoyer ce match vers le Direct Live", key="btn_send_live", type="primary", use_container_width=True):
+                lv_new = recalculer_live_complet(v_cur, live_jour.get(cle_sel), odds_api_key=odds_api_key)
+                sauvegarder_live(cle_sel, lv_new)
+                st.session_state["onglet_actif"] = "LIVE"
+                st.rerun()
+
+
+# =====================================================================
+# ONGLET 4 : BILAN & STATS LIVES 100 % AUTOMATIQUE (MISSION 6)
+# =====================================================================
+elif ong == "BILAN":
+    st.markdown(
+        '<div class="action-guide action-guide-ok"><span>📊 <strong>Bilan &amp; Stats Lives Automatique :</strong> '
+        '100 % des alertes déclenchées (gagnantes comme perdantes) sont enregistrées automatiquement ici et résolues via ESPN (avec double contrôle +10 min pour les passes décisives).</span></div>',
+        unsafe_allow_html=True,
+    )
+
+    vue_bilan = st.radio(
+        "Périmètre d'analyse :",
+        options=[f"Journée du {date_active}", "Historique complet (30 derniers jours)"],
+        horizontal=True,
+    )
+
+    bilan_data = charger_bilan_lives()
+    if vue_bilan.startswith("Journée"):
+        items_bilan = [v for v in bilan_data.values() if v.get("date") == date_active]
+    else:
+        items_bilan = list(bilan_data.values())
+
+    items_bilan.sort(key=lambda x: float(x.get("ts_debut", 0.0)), reverse=True)
+
+    gagnes = [x for x in items_bilan if x.get("statut") == "GAGNE"]
+    perdus = [x for x in items_bilan if x.get("statut") == "PERDU"]
+    en_cours = [x for x in items_bilan if x.get("statut") not in ("GAGNE", "PERDU")]
+    termines = gagnes + perdus
+
+    taux_reussite = round((len(gagnes) / len(termines)) * 100.0, 1) if termines else 0.0
+    profit_unites = round(sum(float(x.get("cote_alerte", 2.0)) - 1.0 for x in gagnes) - float(len(perdus)), 2)
+    roi_pct = round((profit_unites / len(termines)) * 100.0, 1) if termines else 0.0
+
+    k1, k2, k3, k4 = st.columns(4)
+    k1.markdown(f'<div class="kpi-mini"><div class="kpi-mini-lbl">Alertes Émises</div><div class="kpi-mini-val">{len(items_bilan)} <span style="font-size:0.85rem;color:#94a3b8;">({len(en_cours)} en cours)</span></div></div>', unsafe_allow_html=True)
+    k2.markdown(f'<div class="kpi-mini"><div class="kpi-mini-lbl">✅ Gagnées / ❌ Perdues</div><div class="kpi-mini-val"><span style="color:#34d399;">{len(gagnes)}</span> / <span style="color:#f87171;">{len(perdus)}</span></div></div>', unsafe_allow_html=True)
+    k3.markdown(f'<div class="kpi-mini"><div class="kpi-mini-lbl">Taux de Réussite</div><div class="kpi-mini-val" style="color:#38bdf8;">{taux_reussite:.1f}%</div></div>', unsafe_allow_html=True)
+    couleur_roi = "#34d399" if profit_unites >= 0 else "#f87171"
+    k4.markdown(f'<div class="kpi-mini"><div class="kpi-mini-lbl">Bilan Net (1u / alerte)</div><div class="kpi-mini-val" style="color:{couleur_roi};">{profit_unites:+.2f}u ({roi_pct:+.1f}%)</div></div>', unsafe_allow_html=True)
+
+    # Ventilation comparative +++ Siège vs ++ Contre-Pied
+    c_v1, c_v2 = st.columns(2)
+    for col_v, tier_code, titre_t in [(c_v1, "+++", "🌲 Radar +++ (Siège & Bombardement)"), (c_v2, "++", "🌿 Radar ++ (Favori Mené / Contre-Pied)")]:
+        sub_t = [x for x in termines if x.get("radar_tier") == tier_code]
+        g_t = [x for x in sub_t if x.get("statut") == "GAGNE"]
+        p_t = [x for x in sub_t if x.get("statut") == "PERDU"]
+        tr_t = round((len(g_t) / len(sub_t)) * 100.0, 1) if sub_t else 0.0
+        prof_t = round(sum(float(x.get("cote_alerte", 2.0)) - 1.0 for x in g_t) - float(len(p_t)), 2)
+        with col_v:
+            st.markdown(
+                f'<div class="combi-card"><div class="combi-title">{titre_t}</div>'
+                f'<div style="color:#cbd5e1;font-size:0.88rem;margin-top:0.35rem;">'
+                f'Résolus : <strong>{len(sub_t)}</strong> ({len(g_t)}✅ / {len(p_t)}❌) • '
+                f'Réussite : <strong>{tr_t:.1f}%</strong> • Net : <strong style="color:{"#34d399" if prof_t >= 0 else "#f87171"};">{prof_t:+.2f}u</strong>'
+                f'</div></div>',
+                unsafe_allow_html=True,
+            )
+
+    if not items_bilan:
+        st.info("Aucune alerte enregistrée sur cette période. Dès qu'une alerte sonne, elle apparaît automatiquement ici.")
+    else:
+        render_section("Journal Complet des Alertes (100 % des signaux)", "Copie ou exporte ce tableau le soir pour calibrer les seuils", "#38bdf8")
+        lignes_df = []
+        for x in items_bilan:
+            st_raw = x.get("statut", "EN_COURS")
+            st_lbl = "✅ GAGNÉ" if st_raw == "GAGNE" else ("❌ PERDU" if st_raw == "PERDU" else "⏳ EN COURS")
+            lignes_df.append({
+                "Date": x.get("date", ""),
+                "Heure": x.get("heure_debut", ""),
+                "Radar": x.get("radar_tier", ""),
+                "Match": x.get("match", ""),
+                "Joueur": x.get("joueur", ""),
+                "Marché": x.get("marche_initial", ""),
+                "Min": f"{x.get('minute_alerte', 0)}'",
+                "Score Live": x.get("score_live_initial", 0.0),
+                "Cote": float(x.get("cote_alerte", 0.0)),
+                "Stats Finales": f"{x.get('buts_finaux', 0)}⚽ / {x.get('passes_finales', 0)}🅰️",
+                "Statut": st_lbl,
+            })
+        st.dataframe(pd.DataFrame(lignes_df), use_container_width=True, hide_index=True)
+
+        with st.expander("📋 Export texte rapide pour analyse algorithmique du soir"):
+            resume_lignes = [
+                f"BILAN {vue_bilan.upper()} | Total: {len(items_bilan)} | Gagnés: {len(gagnes)} | Perdus: {len(perdus)} | Taux: {taux_reussite}% | Net: {profit_unites:+.2f}u (ROI {roi_pct:+.1f}%)"
+            ]
+            for r in lignes_df:
+                resume_lignes.append(
+                    f"- [{r['Radar']}] {r['Date']} {r['Heure']} ({r['Min']}) | {r['Match']} | {r['Joueur']} | {r['Marché']} @{r['Cote']:.2f} | Score {r['Score Live']} -> {r['Statut']} ({r['Stats Finales']})"
+                )
+            st.text_area("Copie ce bloc et colle-le dans notre conversation le soir :", value="\n".join(resume_lignes), height=220)
+
+
+# =====================================================================
+# 7. PILOTE AUTOMATIQUE 25s (MISSION 3 — SANS DOUBLE APPEL)
+# =====================================================================
+if pilote_auto_actif and hasattr(st, "fragment"):
+    @st.fragment(run_every="25s")
+    def _frag_pilote_auto_global():
+        bouge, _ = executer_pilote_automatique_global(
+            date_active, ligues_choisies, api_key, modele_ia, audit_auto_actif, odds_api_key, max_audits_cycle=2
+        )
+        _, nb_new = mb.synchroniser_radars_et_bilan(
+            tous_live=charger_live(),
+            date_str=date_active,
+            histo_path=FICHIER_ALERTES_HISTO,
+            bilan_path=FICHIER_BILAN_LIVES,
+            ligues_choisies=ligues_choisies,
+            ntfy_topic=ntfy_topic,
+            cold_start_silencieux=False,
+        )
+        if nb_new > 0:
+            jouer_sonnerie_alerte_pc()
+            _sync_gh(FICHIER_BILAN_LIVES, "bilan_lives.json", "nouvelle alerte live")
+        if bouge or nb_new > 0:
+            st.rerun()
+    _frag_pilote_auto_global()
