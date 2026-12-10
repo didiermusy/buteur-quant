@@ -15976,5 +15976,51 @@
     "slug_espn": "uefa.europa",
     "date_audit": "2026-12-10 17:22",
     "h60_verrouille": false
+  },
+  "Real Sociedad - Torreense": {
+    "profil_match": "match_ouvert_over",
+    "xg_estime": 3.1,
+    "resume_tactique": "Real Sociedad déploie un jeu offensif intense mais souffre d'importantes largesses défensives à domicile. Torreense, opportuniste en transition, profite des espaces laissés par les Basques pour dynamiter les rencontres européennes.",
+    "joueurs": [
+      {
+        "nom": "Mikel Oyarzabal",
+        "equipe": "Real Sociedad",
+        "role": "Buteur / Penalty",
+        "proba": 42.5,
+        "cote": 2.1,
+        "argument": "Capitaine, tireur principal des penalties et point d'ancrage offensif majeur des Txuri-Urdin."
+      },
+      {
+        "nom": "Orri Óskarsson",
+        "equipe": "Real Sociedad",
+        "role": "Buteur",
+        "proba": 38.0,
+        "cote": 2.4,
+        "argument": "Attaquant de pointe le plus tranchant dans la surface pour exploiter les failles de la défense portugaise."
+      },
+      {
+        "nom": "Gonçalo Guedes",
+        "equipe": "Real Sociedad",
+        "role": "Buteur / Passeur",
+        "proba": 32.0,
+        "cote": 2.75,
+        "argument": "Profil percutant sur les ailes, capable de faire des différences nettes par sa vitesse et sa frappe de loin."
+      },
+      {
+        "nom": "João Marques",
+        "equipe": "Torreense",
+        "role": "Buteur / Passeur",
+        "proba": 24.5,
+        "cote": 3.8,
+        "argument": "Principal danger offensif de Torreense dans les phases de transition rapide face à une arrière-garde basque fébrile."
+      }
+    ],
+    "affiche": "Real Sociedad - Torreense",
+    "competition": "Ligue Europa",
+    "heure": "21:00",
+    "id_espn": "401915490",
+    "slug_espn": "uefa.europa",
+    "date_audit": "2026-12-10 17:22",
+    "h60_verrouille": false
   }
 }
