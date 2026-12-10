@@ -15838,5 +15838,51 @@
     "slug_espn": "uefa.europa",
     "date_audit": "2026-12-10 17:22",
     "h60_verrouille": false
+  },
+  "Bayer Leverkusen - Besiktas": {
+    "profil_match": "match_ouvert_over",
+    "xg_estime": 3.4,
+    "resume_tactique": "Le Bayer Leverkusen développe un jeu de transition ultra-offensif à haute intensité qui laisse souvent des espaces exploitables dans son dos. Le Besiktas, percutant sur les phases de transition et doté d'individualités fortes devant, promet une opposition ouverte propice aux occasions multiples.",
+    "joueurs": [
+      {
+        "nom": "Victor Boniface",
+        "equipe": "Bayer Leverkusen",
+        "role": "Buteur / Penalty",
+        "proba": 48.0,
+        "cote": 2.1,
+        "argument": "Point d'ancrage indiscutable de l'attaque allemande, principal tireur de penalties et affichant un volume de tirs très élevé dans la surface."
+      },
+      {
+        "nom": "Florian Wirtz",
+        "equipe": "Bayer Leverkusen",
+        "role": "Passeur / Buteur",
+        "proba": 42.0,
+        "cote": 2.6,
+        "argument": "Maestro technique et créateur numéro un, impliqué sur la majorité des situations dangereuses et bénéficiant de libertés entre les lignes adverses."
+      },
+      {
+        "nom": "Ciro Immobile",
+        "equipe": "Besiktas",
+        "role": "Buteur / Penalty",
+        "proba": 35.0,
+        "cote": 3.1,
+        "argument": "Finisseur d'expérience et référent offensif des Turcs, redoutable dans la zone de vérité et chargé des penalties."
+      },
+      {
+        "nom": "Rafa Silva",
+        "equipe": "Besiktas",
+        "role": "Passeur / Buteur",
+        "proba": 30.0,
+        "cote": 3.6,
+        "argument": "Dynamiteur d'attaque doté d'une excellente vision de jeu, idéal pour exploiter les largesses de la défense haute du Bayer."
+      }
+    ],
+    "affiche": "Bayer Leverkusen - Besiktas",
+    "competition": "Ligue Europa",
+    "heure": "21:00",
+    "id_espn": "401915492",
+    "slug_espn": "uefa.europa",
+    "date_audit": "2026-12-10 17:22",
+    "h60_verrouille": false
   }
 }
