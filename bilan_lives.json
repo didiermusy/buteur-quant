@@ -53,7 +53,7 @@
     "statut": "GAGNE",
     "buts_finaux": 1,
     "passes_finales": 0,
-    "remplace": false,
+    "remplace": true,
     "heure_resolution": "19:21"
   },
   "10/12/2026|Lincoln Red Imps - FC Midtjylland|Mileta Rajovic": {
@@ -80,10 +80,11 @@
     "score_match_alerte": "0 - 1",
     "ts_debut": 1796926837.402515,
     "heure_debut": "19:20",
-    "statut": "EN_COURS",
-    "buts_finaux": 0,
-    "passes_finales": 0,
-    "remplace": false
+    "statut": "GAGNE",
+    "buts_finaux": 1,
+    "passes_finales": 1,
+    "remplace": false,
+    "heure_resolution": "20:17"
   },
   "10/12/2026|Stade Rennais - Dinamo Zagreb|Esteban Lepaul": {
     "sig": "10/12/2026|Stade Rennais - Dinamo Zagreb|Esteban Lepaul",
@@ -137,10 +138,11 @@
     "score_match_alerte": "2 - 1",
     "ts_debut": 1796926900.2818236,
     "heure_debut": "19:21",
-    "statut": "EN_COURS",
-    "buts_finaux": 0,
+    "statut": "GAGNE",
+    "buts_finaux": 1,
     "passes_finales": 0,
-    "remplace": false
+    "remplace": false,
+    "heure_resolution": "20:37"
   },
   "10/12/2026|Stade Rennais - Dinamo Zagreb|Boulaye Dia": {
     "sig": "10/12/2026|Stade Rennais - Dinamo Zagreb|Boulaye Dia",
@@ -164,6 +166,35 @@
     "score_match_alerte": "0 - 1",
     "ts_debut": 1796927774.9815705,
     "heure_debut": "19:36",
+    "statut": "PERDU",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": true,
+    "heure_resolution": "21:14"
+  },
+  "10/12/2026|Hajduk Split - FC Nordsjælland|Abdoulie Sanyang": {
+    "sig": "10/12/2026|Hajduk Split - FC Nordsjælland|Abdoulie Sanyang",
+    "date": "10/12/2026",
+    "competition": "Conference League",
+    "match": "Hajduk Split - FC Nordsjælland",
+    "joueur": "Abdoulie Sanyang",
+    "equipe": "Hajduk Split",
+    "radar_tier": "++",
+    "tier_initial": "++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 1 tir cadré / 1 tirs",
+      "🔥 Favori mené au score (0-1) — Cote remontée",
+      "🔥 Match Ouvert (Over)"
+    ],
+    "score_live_initial": 87.1,
+    "score_pm": 83.2,
+    "cote_alerte": 3.92,
+    "minute_alerte": 39,
+    "score_match_alerte": "0 - 1",
+    "ts_debut": 1796935163.2915137,
+    "heure_debut": "21:39",
     "statut": "EN_COURS",
     "buts_finaux": 0,
     "passes_finales": 0,
