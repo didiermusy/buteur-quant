@@ -4371,7 +4371,7 @@
         "nom": "Mario Stroeykens",
         "equipe": "Anderlecht",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.4,
         "cote_decisif": 2.1,
         "cote_passeur": 3.2,
@@ -4575,7 +4575,7 @@
         "nom": "Adam Hlozek",
         "equipe": "TSG Hoffenheim",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.5,
         "cote_decisif": 2.3,
         "cote_passeur": 3.9,
@@ -4651,7 +4651,7 @@
       "match": "Anderlecht - TSG Hoffenheim",
       "competition": "Ligue Europa",
       "date": "10/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Kasper Dolberg",
@@ -4709,10 +4709,10 @@
           "Joueur": "Adam Hlozek",
           "Équipe": "TSG Hoffenheim",
           "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 83.1,
-          "Score Décisif": 84.6,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 84.6,
+          "Score Décisif": 86.1,
           "Cote Buteur": 3.5,
           "Cote Décisif": 2.3,
           "Contexte": "🔥 OVER — Apporte percussion et danger constant de loin comme en phase deに入込 dans les 30 derniers mètres.",
@@ -4722,10 +4722,10 @@
           "Joueur": "Mario Stroeykens",
           "Équipe": "Anderlecht",
           "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 82.1,
-          "Score Décisif": 90.8,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 83.6,
+          "Score Décisif": 92.3,
           "Cote Buteur": 3.4,
           "Cote Décisif": 2.1,
           "Contexte": "📐 CPA • 🔥 OVER — Principal créateur et pourvoyeur de passes clés dans le cœur dujeu anderlechtois.",
@@ -4771,10 +4771,10 @@
           "Rang": 9
         }
       ],
-      "source_compo": "Betclic / Winamax / Pré-match UEFA Europa League",
+      "source_compo": "ESPN Live",
       "heure": "18:45"
     },
-    "maj": "16:58"
+    "maj": "17:47"
   },
   "10/12/2026|Ararat-Armenia - NEC Nijmegen": {
     "match": "Ararat-Armenia - NEC Nijmegen",
