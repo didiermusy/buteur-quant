@@ -2,6 +2,7 @@ import os
 import re
 import json
 import time
+import urllib.request
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
@@ -79,7 +80,7 @@ def _recuperer_affiches_jour_espn(dt_cible: date, ligues_choisies: list) -> list
         if nom_ligue not in filtre_actif:
             continue
         try:
-            data = mb.espn_scoreboard_json(slug, date_iso, timeout=4.0)
+            data = mb.espn_scoreboard_json(slug, date_iso, timeout=3.0)
             for ev in data.get("events", []):
                 comp0 = (ev.get("competitions") or [{}])[0]
                 if not _est_match_ultra_ouvert(comp0):
@@ -291,7 +292,6 @@ def _recalculer_match_live(val_analyse: dict, live_existant: dict | None) -> dic
                     delta_10m = tirs_tot - old_t
                     ts_dernier_tir = now_ts
 
-        # Garde-fou : si le joueur n'apparaît pas dans la liste des buteurs validés et que le score total est 0, éviter un faux but
         if sd == 0 and se == 0 and buts_l > 0:
             buts_l = 0
 
@@ -378,7 +378,50 @@ def _recalculer_match_live(val_analyse: dict, live_existant: dict | None) -> dic
     }
 
 
-def executer_cycle_autonome(auditer_nouveaux: bool = True):
+def _envoyer_ntfy_rapide(topic: str, titre: str, message: str, priorite: str = "high"):
+    if not topic:
+        return
+    try:
+        url = f"https://ntfy.sh/{topic.strip()}"
+        req = urllib.request.Request(
+            url,
+            data=message.encode("utf-8"),
+            headers={
+                "Title": titre.encode("utf-8", errors="ignore").decode("latin-1", errors="ignore"),
+                "Priority": priorite,
+            },
+            method="POST",
+        )
+        urllib.request.urlopen(req, timeout=3.0)
+    except Exception:
+        pass
+
+
+def _notifier_nouvelles_alertes(tous_live: dict, alertes_deja_vues: set, ntfy_topic: str):
+    if not ntfy_topic:
+        return
+    for _, lv in (tous_live or {}).items():
+        if lv.get("termine"):
+            continue
+        match_nom = lv.get("match", "")
+        min_l = lv.get("minute", 0)
+        score_str = f"{lv.get('score_dom', 0)}-{lv.get('score_ext', 0)}"
+        for j in lv.get("classement_live", []):
+            if j.get("Remplacé"):
+                continue
+            cons = str(j.get("Conseil Live") or "")
+            if cons.startswith("[+++]") or cons.startswith("[++]"):
+                cle_alerte = f"{match_nom}|{j.get('Joueur')}|{cons}"
+                if cle_alerte not in alertes_deja_vues:
+                    alertes_deja_vues.add(cle_alerte)
+                    _envoyer_ntfy_rapide(
+                        topic=ntfy_topic,
+                        titre=f"LIVE BUTEUR ({min_l}') • {match_nom}",
+                        message=f"{j.get('Joueur')} ({score_str}) -> {cons} | Score {j.get('Score Live')}",
+                    )
+
+
+def executer_cycle_autonome(auditer_nouveaux: bool = True, persister_disque: bool = True, alertes_vues: set | None = None):
     cfg = mb.charger_json_local(FICHIER_CONFIG)
     ntfy_topic = os.environ.get("NTFY_TOPIC") or cfg.get("ntfy_topic", "")
     gemini_key = os.environ.get("GEMINI_API_KEY") or cfg.get("api_key", "")
@@ -392,6 +435,7 @@ def executer_cycle_autonome(auditer_nouveaux: bool = True):
     tous_a = mb.charger_json_local(FICHIER_ANALYSES)
     tous_l = mb.charger_json_local(FICHIER_LIVE)
     a_bouge = False
+    match_actif = False
 
     if auditer_nouveaux and gemini_key:
         affiches = _recuperer_affiches_jour_espn(dt_cible, ligues)
@@ -420,7 +464,7 @@ def executer_cycle_autonome(auditer_nouveaux: bool = True):
         dt_ko = _parse_dt(v_a["date"], v_a.get("heure", ""))
         diff_min = ((now_fr - dt_ko).total_seconds() / 60.0) if dt_ko else 0.0
 
-        if not (v_a.get("resultat") or {}).get("mode_h60") and -75 <= diff_min <= 120:
+        if auditer_nouveaux and not (v_a.get("resultat") or {}).get("mode_h60") and -75 <= diff_min <= 120:
             comp_r = mb.recuperer_compos_espn_auto(v_a["match"], dt_cible, v_a.get("competition", ""))
             if comp_r and comp_r.get("compos_publiees"):
                 v_a = mb.appliquer_verdict_compos_sur_analyse(v_a, comp_r)
@@ -429,31 +473,48 @@ def executer_cycle_autonome(auditer_nouveaux: bool = True):
 
         lv_prev = tous_l.get(k_a)
         ts_fin = float((lv_prev or {}).get("ts_termine") or 0.0)
-        en_fenetre_live = (-10 <= diff_min <= 165) or (lv_prev and not lv_prev.get("termine"))
+        en_fenetre_live = (-5 <= diff_min <= 165) or (lv_prev and not lv_prev.get("termine"))
         en_verif_post = bool(lv_prev and lv_prev.get("termine") and ts_fin > 0 and (time.time() - ts_fin) < 900)
 
         if en_fenetre_live or en_verif_post:
+            if en_fenetre_live:
+                match_actif = True
             lv_new = _recalculer_match_live(v_a, lv_prev)
             tous_l[k_a] = lv_new
             a_bouge = True
 
-    if a_bouge:
+    if alertes_vues is not None:
+        _notifier_nouvelles_alertes(tous_l, alertes_vues, ntfy_topic)
+
+    if persister_disque and a_bouge:
         mb.sauver_json_local(FICHIER_ANALYSES, mb.purger_anciens_matchs(tous_a))
         mb.sauver_json_local(FICHIER_LIVE, mb.purger_anciens_matchs(tous_l))
+        mb.synchroniser_radars_et_bilan(
+            tous_live=tous_l,
+            date_str=date_str,
+            histo_path=FICHIER_HISTO,
+            bilan_path=FICHIER_BILAN,
+            ligues_choisies=ligues,
+            ntfy_topic="",
+            cold_start_silencieux=True,
+        )
 
-    mb.synchroniser_radars_et_bilan(
-        tous_live=tous_l,
-        date_str=date_str,
-        histo_path=FICHIER_HISTO,
-        bilan_path=FICHIER_BILAN,
-        ligues_choisies=ligues,
-        ntfy_topic=ntfy_topic,
-        cold_start_silencieux=False,
-    )
+    return match_actif
 
 
 if __name__ == "__main__":
-    for i in range(2):
-        executer_cycle_autonome(auditer_nouveaux=(i == 0))
-        if i == 0:
-            time.sleep(28)
+    vues = set()
+    debut_run = time.time()
+    # Boucle rapide (~8s d'intervalle) pendant max 210s tant qu'il y a des matchs actifs
+    for i in range(25):
+        actif = executer_cycle_autonome(
+            auditer_nouveaux=(i == 0),
+            persister_disque=(i == 0 or i % 5 == 0 or i == 24),
+            alertes_vues=vues,
+        )
+        if not actif and i > 0:
+            break
+        if (time.time() - debut_run) > 205:
+            executer_cycle_autonome(auditer_nouveaux=False, persister_disque=True, alertes_vues=vues)
+            break
+        time.sleep(8)
