@@ -16424,5 +16424,266 @@
       "heure": "21:00"
     },
     "maj": "17:31"
+  },
+  "10/12/2026|FC Thun - KAA Gent": {
+    "match": "FC Thun - KAA Gent",
+    "competition": "Conference League",
+    "date": "10/12/2026",
+    "heure": "21:00",
+    "joueurs_bruts": [
+      {
+        "nom": "Brighton Labeau",
+        "equipe": "FC Thun",
+        "poste": "BU",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 2.85,
+        "cote_decisif": 1.95,
+        "cote_passeur": 4.5,
+        "notes": {
+          "tirs_surface": 8.5,
+          "xg_90": 8.3,
+          "duel_defensif": 6.5,
+          "minutes_attendues": 8.9,
+          "forme_recente": 9.0,
+          "tirs_cadres_90": 8.4,
+          "creativite_xa": 7.2,
+          "passes_cles": 7.0,
+          "qualite_service": 8.1,
+          "importance_match": 8.8,
+          "historique_adversaire": 7.5,
+          "momentum_equipe": 8.2
+        },
+        "flags": {
+          "penalty_taker": true,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": true,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Leader offensif de Thun, auteur d'un doublé récent en championnat et principal point d'ancrage."
+      },
+      {
+        "nom": "Furkan Dursun",
+        "equipe": "FC Thun",
+        "poste": "BU",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 3.1,
+        "cote_decisif": 2.1,
+        "cote_passeur": 5.0,
+        "notes": {
+          "tirs_surface": 8.0,
+          "xg_90": 7.8,
+          "duel_defensif": 6.8,
+          "minutes_attendues": 8.5,
+          "forme_recente": 8.5,
+          "tirs_cadres_90": 7.9,
+          "creativite_xa": 6.8,
+          "passes_cles": 6.5,
+          "qualite_service": 7.5,
+          "importance_match": 8.5,
+          "historique_adversaire": 7.0,
+          "momentum_equipe": 8.0
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": true,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Buteur régulier en excelles dispositions dynamiques et efficace dans la zone de vérité."
+      },
+      {
+        "nom": "Nils Reichmuth",
+        "equipe": "FC Thun",
+        "poste": "MOC",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 3.9,
+        "cote_decisif": 2.4,
+        "cote_passeur": 3.4,
+        "notes": {
+          "tirs_surface": 7.2,
+          "xg_90": 7.0,
+          "duel_defensif": 7.5,
+          "minutes_attendues": 9.0,
+          "forme_recente": 8.2,
+          "tirs_cadres_90": 7.1,
+          "creativite_xa": 8.5,
+          "passes_cles": 8.6,
+          "qualite_service": 8.8,
+          "importance_match": 8.5,
+          "historique_adversaire": 7.2,
+          "momentum_equipe": 8.0
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": true,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Principal ramier créatif et pourvoyeur de passes clés sur phases de transition."
+      },
+      {
+        "nom": "Noah Christoffersson",
+        "equipe": "FC Thun",
+        "poste": "AG",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 3.6,
+        "cote_decisif": 2.3,
+        "cote_passeur": 4.0,
+        "notes": {
+          "tirs_surface": 7.5,
+          "xg_90": 7.4,
+          "duel_defensif": 7.0,
+          "minutes_attendues": 8.4,
+          "forme_recente": 8.0,
+          "tirs_cadres_90": 7.3,
+          "creativite_xa": 7.8,
+          "passes_cles": 7.5,
+          "qualite_service": 7.9,
+          "importance_match": 8.2,
+          "historique_adversaire": 7.0,
+          "momentum_equipe": 8.0
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Ailier percutant capable de provoquer des décalages et de peser sur le flanc gauche."
+      },
+      {
+        "nom": "Josue Vergara",
+        "equipe": "KAA Gent",
+        "poste": "BU",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 2.6,
+        "cote_decisif": 1.8,
+        "cote_passeur": 4.2,
+        "notes": {
+          "tirs_surface": 8.8,
+          "xg_90": 8.6,
+          "duel_defensif": 6.8,
+          "minutes_attendues": 8.8,
+          "forme_recente": 8.6,
+          "tirs_cadres_90": 8.5,
+          "creativite_xa": 7.0,
+          "passes_cles": 6.8,
+          "qualite_service": 8.0,
+          "importance_match": 8.8,
+          "historique_adversaire": 7.8,
+          "momentum_equipe": 7.8
+        },
+        "flags": {
+          "penalty_taker": true,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": true,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Buteur décisif lors de la dernière sortie des Buffalos, fer de lance de l'attaque gantoise."
+      }
+    ],
+    "contexte_match": {
+      "match_ouvert_over": true,
+      "match_ferme_under": false,
+      "domicile_favori": false,
+      "arbitre_strict_penalties": false,
+      "meteo_difficile": false
+    },
+    "resultat": {
+      "match": "FC Thun - KAA Gent",
+      "competition": "Conference League",
+      "date": "10/12/2026",
+      "mode_h60": false,
+      "classement_complet": [
+        {
+          "Joueur": "Josue Vergara",
+          "Équipe": "KAA Gent",
+          "Poste": "BU",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 91.9,
+          "Score Décisif": 85.8,
+          "Cote Buteur": 2.6,
+          "Cote Décisif": 1.8,
+          "Contexte": "🎯 PEN • 🔥 OVER — Buteur décisif lors de la dernière sortie des Buffalos, fer de lance de l'attaque gantoise.",
+          "Rang": 1
+        },
+        {
+          "Joueur": "Brighton Labeau",
+          "Équipe": "FC Thun",
+          "Poste": "BU",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 91.0,
+          "Score Décisif": 87.0,
+          "Cote Buteur": 2.85,
+          "Cote Décisif": 1.95,
+          "Contexte": "🎯 PEN • 🔥 OVER — Leader offensif de Thun, auteur d'un doublé récent en championnat et principal point d'ancrage.",
+          "Rang": 2
+        },
+        {
+          "Joueur": "Furkan Dursun",
+          "Équipe": "FC Thun",
+          "Poste": "BU",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 83.1,
+          "Score Décisif": 79.0,
+          "Cote Buteur": 3.1,
+          "Cote Décisif": 2.1,
+          "Contexte": "🔥 OVER — Buteur régulier en excelles dispositions dynamiques et efficace dans la zone de vérité.",
+          "Rang": 3
+        },
+        {
+          "Joueur": "Noah Christoffersson",
+          "Équipe": "FC Thun",
+          "Poste": "AG",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 78.7,
+          "Score Décisif": 81.2,
+          "Cote Buteur": 3.6,
+          "Cote Décisif": 2.3,
+          "Contexte": "🔥 OVER — Ailier percutant capable de provoquer des décalages et de peser sur le flanc gauche.",
+          "Rang": 4
+        },
+        {
+          "Joueur": "Nils Reichmuth",
+          "Équipe": "FC Thun",
+          "Poste": "MOC",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 78.4,
+          "Score Décisif": 88.5,
+          "Cote Buteur": 3.9,
+          "Cote Décisif": 2.4,
+          "Contexte": "📐 CPA • 🔥 OVER — Principal ramier créatif et pourvoyeur de passes clés sur phases de transition.",
+          "Rang": 5
+        }
+      ],
+      "source_compo": "Projections probabilistes basées sur les tendances des derniers matchs (Conférence League & Championnats domestiques)",
+      "heure": "21:00"
+    },
+    "maj": "17:31"
   }
 }
