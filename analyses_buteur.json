@@ -15746,5 +15746,51 @@
     "slug_espn": "uefa.europa",
     "date_audit": "2026-12-10 17:19",
     "h60_verrouille": false
+  },
+  "Stade Rennais - Dinamo Zagreb": {
+    "profil_match": "match_ouvert_over",
+    "xg_estime": 3.1,
+    "resume_tactique": "Le Stade Rennais cherche à stabiliser sa défense friable après des rencontres riches en buts, tandis que le Dinamo Zagreb aborde ce déplacement européen avec des velléités offensives marquées. La configuration tactique ouverte expose les arrière-gardes et favorise un scénario prolifique en occasions franches.",
+    "joueurs": [
+      {
+        "nom": "Dion Beljo",
+        "equipe": "Dinamo Zagreb",
+        "role": "Buteur / Penalty",
+        "proba": 42.0,
+        "cote": 2.6,
+        "argument": "Principal point d'ancrage offensif et tireur numéro un, il a marqué lors de 3 de ses 4 dernières apparitions en Ligue Europa."
+      },
+      {
+        "nom": "Estéban Lepaul",
+        "equipe": "Stade Rennais",
+        "role": "Buteur",
+        "proba": 39.5,
+        "cote": 2.75,
+        "argument": "Tranchant dans la surface et soutenu par une animation offensive créative, il constitue la menace principale des Bretons."
+      },
+      {
+        "nom": "Boulaye Dia",
+        "equipe": "Stade Rennais",
+        "role": "Buteur / Passeur",
+        "proba": 36.0,
+        "cote": 3.1,
+        "argument": "Positionné en soutien ou sur un côté, son impact dans les transitions rapides et sa forme affichée en font un détonateur décisif."
+      },
+      {
+        "nom": "Luka Stojković",
+        "equipe": "Dinamo Zagreb",
+        "role": "Passeur / Buteur",
+        "proba": 31.5,
+        "cote": 3.5,
+        "argument": "Très actif à la création et grand animateur des phases de frappes lointaines, il tente régulièrement sa chance dans la compétition européenne."
+      }
+    ],
+    "affiche": "Stade Rennais - Dinamo Zagreb",
+    "competition": "Ligue Europa",
+    "heure": "18:45",
+    "id_espn": "401915497",
+    "slug_espn": "uefa.europa",
+    "date_audit": "2026-12-10 17:22",
+    "h60_verrouille": false
   }
 }
