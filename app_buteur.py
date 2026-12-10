@@ -39,6 +39,24 @@ LIGUES_ESPN_BUTEUR = mb.LIGUES_ESPN_BUTEUR
 TOUS_NOMS_LIGUES = mb.TOUS_NOMS_LIGUES
 
 
+def _ligues_par_defaut() -> list:
+    cibles = [
+        "Ligue 1",
+        "Premier League",
+        "La Liga",
+        "Serie A",
+        "Bundesliga",
+        "Ligue des Champions",
+        "Europa League",
+        "Conference League",
+    ]
+    trouvees = [
+        nom for nom in TOUS_NOMS_LIGUES
+        if any(c.lower() in nom.lower() or nom.lower() in c.lower() for c in cibles)
+    ]
+    return trouvees or list(TOUS_NOMS_LIGUES)
+
+
 def recuperer_affiches_jour_espn(dt_cible: date, ligues_choisies: list = None) -> list:
     date_iso = dt_cible.strftime("%Y%m%d")
     affiches = []
@@ -93,6 +111,15 @@ st.markdown("""
     header[data-testid="stHeader"] { background: rgba(5, 8, 17, 0.7) !important; backdrop-filter: blur(8px); }
     .block-container { padding-top: 1.0rem !important; padding-bottom: 2.5rem !important; max-width: 1420px; }
     section[data-testid="stSidebar"] { background: #0a1120 !important; border-right: 1px solid rgba(148, 163, 184, 0.14) !important; }
+    section[data-testid="stSidebar"] .block-container { padding-top: 1.1rem !important; padding-bottom: 1.5rem !important; }
+
+    .sidebar-header-box {
+        background: linear-gradient(135deg, #111c33 0%, #0b1222 100%);
+        border: 1px solid rgba(56, 189, 248, 0.30); border-left: 4px solid #38bdf8;
+        border-radius: 12px; padding: 0.70rem 0.85rem; margin-bottom: 0.75rem;
+    }
+    .sidebar-header-title { font-size: 1.02rem; font-weight: 900; color: #ffffff; }
+    .sidebar-header-sub { font-size: 0.75rem; color: #94a3b8; margin-top: 0.15rem; }
 
     .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.8rem; background: #0f172a; border: 1px solid rgba(148, 163, 184, 0.16); border-left: 5px solid #38bdf8; border-radius: 14px; padding: 0.85rem 1.2rem; margin-bottom: 0.85rem; }
     .top-bar-title { font-size: 1.32rem; font-weight: 900; letter-spacing: -0.02em; color: #ffffff; }
@@ -111,6 +138,9 @@ st.markdown("""
     }
     div.stButton > button[kind="secondary"], button[data-testid="stBaseButton-secondary"], button[data-testid="baseButton-secondary"] {
         background: #131c31 !important; color: #cbd5e1 !important; border: 1px solid rgba(148, 163, 184, 0.22) !important;
+    }
+    section[data-testid="stSidebar"] div.stButton > button {
+        min-height: 38px !important; padding: 0.36rem 0.60rem !important; font-size: 0.80rem !important;
     }
 
     /* LES 4 GRANDS ONGLETS PLEINE LARGEUR */
@@ -348,10 +378,12 @@ def _lire_secret_streamlit(nom: str, defaut: str = "") -> str:
 
 def charger_config() -> dict:
     cfg = mb.charger_json_local(FICHIER_CONFIG)
-    ligues_def = ["Ligue 1", "Premier League", "La Liga", "Serie A", "Bundesliga", "Ligue des Champions"]
+    ligues_def = _ligues_par_defaut()
     ligues_sauv = cfg.get("ligues_choisies")
     if not isinstance(ligues_sauv, list) or not ligues_sauv:
         ligues_sauv = ligues_def
+    else:
+        ligues_sauv = [x for x in ligues_sauv if x in TOUS_NOMS_LIGUES] or ligues_def
     return {
         "api_key": cfg.get("api_key") or _lire_secret_streamlit("GEMINI_API_KEY", ""),
         "odds_api_key": cfg.get("odds_api_key") or _lire_secret_streamlit("ODDS_API_KEY", ""),
@@ -360,10 +392,11 @@ def charger_config() -> dict:
         "github_repo": cfg.get("github_repo") or _lire_secret_streamlit("GITHUB_REPO", ""),
         "ligues_choisies": ligues_sauv,
         "audit_auto_actif": bool(cfg.get("audit_auto_actif", True)),
+        "modele_ia": cfg.get("modele_ia") or "gemini-3.5-flash-lite",
     }
 
 
-def sauvegarder_config(api_k: str, odds_k: str, ntfy_top: str, gh_tok: str, gh_repo: str, ligues_list: list, audit_auto: bool):
+def sauvegarder_config(api_k: str, odds_k: str, ntfy_top: str, gh_tok: str, gh_repo: str, ligues_list: list, audit_auto: bool, modele_ia: str = "gemini-3.5-flash-lite"):
     mb.sauver_json_local(FICHIER_CONFIG, {
         "api_key": api_k.strip(),
         "odds_api_key": odds_k.strip(),
@@ -372,7 +405,10 @@ def sauvegarder_config(api_k: str, odds_k: str, ntfy_top: str, gh_tok: str, gh_r
         "github_repo": gh_repo.strip(),
         "ligues_choisies": ligues_list,
         "audit_auto_actif": bool(audit_auto),
+        "modele_ia": modele_ia,
     })
+    if gh_tok.strip() and gh_repo.strip():
+        mb.sync_fichier_vers_github(FICHIER_CONFIG, "config_buteur.json", gh_tok.strip(), gh_repo.strip(), message_commit="update config_buteur.json")
 
 
 def _sync_gh(local_path: str, repo_name: str, msg: str = ""):
@@ -431,6 +467,7 @@ def basculer_jeu_joue(jeu_id: str, actif: bool, payload: dict = None):
 
 def get_gemini_client(key: str):
     return genai.Client(api_key=key.strip()) if (key and key.strip()) else None
+
 
 def extraire_json_propre(texte: str) -> dict:
     m = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", texte, re.DOTALL)
@@ -1369,30 +1406,58 @@ dates_disp = sorted(list({today_str, demain_str} | {v.get("date") for v in tous_
 if st.session_state.get("date_buteur_ui") not in dates_disp:
     st.session_state["date_buteur_ui"] = today_str
 
+if "ligues_choisies_ui" not in st.session_state:
+    st.session_state["ligues_choisies_ui"] = list(cfg.get("ligues_choisies") or _ligues_par_defaut())
+
 with st.sidebar:
-    st.subheader("🏆 Championnats Automatisés")
+    st.markdown(
+        '<div class="sidebar-header-box">'
+        '<div class="sidebar-header-title">⚙️ Réglages Rapides</div>'
+        '<div class="sidebar-header-sub">Journée, championnats &amp; synchronisation</div>'
+        '</div>',
+        unsafe_allow_html=True,
+    )
+
+    date_active = st.selectbox("📅 Journée :", options=dates_disp, key="date_buteur_ui")
+
+    st.markdown(f"**🏆 Championnats ({len(st.session_state['ligues_choisies_ui'])}/{len(TOUS_NOMS_LIGUES)})**")
+    qb1, qb2, qb3 = st.columns(3)
+    if qb1.button("✅ Tous", key="btn_lig_all", use_container_width=True):
+        st.session_state["ligues_choisies_ui"] = list(TOUS_NOMS_LIGUES)
+        st.rerun()
+    if qb2.button("🇪🇺 Europe", key="btn_lig_uefa", use_container_width=True):
+        uefa_l = [n for n in TOUS_NOMS_LIGUES if any(k in n.lower() for k in ("champion", "europa", "conference", "uefa"))]
+        st.session_state["ligues_choisies_ui"] = uefa_l or list(TOUS_NOMS_LIGUES)
+        st.rerun()
+    if qb3.button("🏆 Top + C1", key="btn_lig_top", use_container_width=True):
+        st.session_state["ligues_choisies_ui"] = _ligues_par_defaut()
+        st.rerun()
+
     ligues_choisies = st.multiselect(
-        "Championnats à charger & auditer :",
+        "Compétitions actives :",
         options=TOUS_NOMS_LIGUES,
-        default=cfg.get("ligues_choisies", ["Ligue 1", "Premier League", "La Liga", "Serie A", "Bundesliga", "Ligue des Champions"]),
+        key="ligues_choisies_ui",
+        label_visibility="collapsed",
     )
     if not ligues_choisies:
-        ligues_choisies = ["Ligue 1", "Premier League", "La Liga", "Serie A", "Bundesliga", "Ligue des Champions"]
+        ligues_choisies = _ligues_par_defaut()
 
-    st.subheader("⚙️ Pilote Auto, GitHub & Alertes")
-    date_active = st.selectbox("Journée :", options=dates_disp, key="date_buteur_ui")
     pilote_auto_actif = st.toggle("🤖 Pilote Auto (Matchs + H-60 + Live 25s)", value=True, key="tgl_pilote_global")
-    audit_auto_actif = st.toggle("⚡ Audit IA automatique des matchs", value=cfg.get("audit_auto_actif", True))
-    ntfy_topic = st.text_input("Canal Push Android (ntfy.sh)", value=cfg.get("ntfy_topic", ""), placeholder="ex: buteur_quant_9942")
-    api_key = st.text_input("Clé API Gemini", value=cfg.get("api_key", ""), type="password")
-    odds_api_key = st.text_input("Clé The Odds API (cotes FR ANJ)", value=cfg.get("odds_api_key", ""), type="password")
-    github_token = st.text_input("GitHub Token (persistance cloud)", value=cfg.get("github_token", ""), type="password")
-    github_repo = st.text_input("Dépôt GitHub (pseudo/repo)", value=cfg.get("github_repo", ""), placeholder="ex: monpseudo/buteur-quant")
-    modele_ia = st.selectbox("Modèle IA (économique par défaut)", ["gemini-3.5-flash-lite", "gemini-2.5-pro"], index=0)
+    audit_auto_actif = st.toggle("⚡ Audit IA automatique", value=cfg.get("audit_auto_actif", True))
 
-    if st.button("💾 Enregistrer ma config", use_container_width=True):
-        sauvegarder_config(api_key, odds_api_key, ntfy_topic, github_token, github_repo, ligues_choisies, audit_auto_actif)
-        st.success("Configuration enregistrée !")
+    with st.expander("🔐 Clés API, GitHub & Modèle IA", expanded=False):
+        modeles_dispo = ["gemini-3.5-flash-lite", "gemini-2.5-pro"]
+        idx_mod = modeles_dispo.index(cfg.get("modele_ia")) if cfg.get("modele_ia") in modeles_dispo else 0
+        modele_ia = st.selectbox("Modèle IA :", modeles_dispo, index=idx_mod)
+        api_key = st.text_input("Clé API Gemini", value=cfg.get("api_key", ""), type="password")
+        odds_api_key = st.text_input("Clé The Odds API (FR)", value=cfg.get("odds_api_key", ""), type="password")
+        ntfy_topic = st.text_input("Canal Push Android (ntfy)", value=cfg.get("ntfy_topic", ""), placeholder="ex: buteur_quant_9942")
+        github_token = st.text_input("GitHub Token", value=cfg.get("github_token", ""), type="password")
+        github_repo = st.text_input("Dépôt GitHub (pseudo/repo)", value=cfg.get("github_repo", ""), placeholder="ex: didiermusy/buteur-quant")
+
+    if st.button("💾 Enregistrer ma config", type="primary", use_container_width=True):
+        sauvegarder_config(api_key, odds_api_key, ntfy_topic, github_token, github_repo, ligues_choisies, audit_auto_actif, modele_ia)
+        st.success("✅ Configuration enregistrée !")
         st.rerun()
 
 st.session_state["_gh_token"] = github_token
@@ -1454,7 +1519,7 @@ chip_bilan = f'<span class="status-chip">📊 Bilan {nb_bilan_g}✅ / {nb_bilan_
 
 st.markdown(
     f'<div class="top-bar"><div><div class="top-bar-title">⚽ BUTEUR_QUANT PRO</div>'
-    f'<div class="top-bar-sub">Gemini 3.5 Flash-Lite • Scan Autonome • Anti-Rafale 4 Verrous • Bilan &amp; ROI Auto</div></div>'
+    f'<div class="top-bar-sub">{_esc(modele_ia)} • Scan Autonome • Anti-Rafale 4 Verrous • Bilan &amp; ROI Auto</div></div>'
     f'<div><span class="status-chip">📅 {_esc(date_active)}</span>{chip_pilote}{chip_gh}{chip_ppp}{chip_pp}{chip_bilan}</div></div>',
     unsafe_allow_html=True,
 )
