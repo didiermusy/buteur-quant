@@ -13338,5 +13338,313 @@
       "heure": "21:00"
     },
     "maj": "17:06"
+  },
+  "10/12/2026|Lyon - Union St.-Gilloise": {
+    "match": "Lyon - Union St.-Gilloise",
+    "competition": "Ligue Europa",
+    "date": "10/12/2026",
+    "heure": "21:00",
+    "joueurs_bruts": [
+      {
+        "nom": "Alexandre Lacazette",
+        "equipe": "Lyon",
+        "poste": "BU",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 2.15,
+        "cote_decisif": 1.55,
+        "cote_passeur": 3.8,
+        "notes": {
+          "tirs_surface": 8.8,
+          "xg_90": 8.5,
+          "duel_defensif": 6.5,
+          "minutes_attendues": 9.0,
+          "forme_recente": 8.2,
+          "tirs_cadres_90": 8.6,
+          "creativite_xa": 7.2,
+          "passes_cles": 7.0,
+          "qualite_service": 8.1,
+          "importance_match": 9.0,
+          "historique_adversaire": 7.8,
+          "momentum_equipe": 8.0
+        },
+        "flags": {
+          "penalty_taker": true,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": true,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Leader d'attaque et tirailleur principal, tireur de penalties indiscutable à domicile."
+      },
+      {
+        "nom": "Malick Fofana",
+        "equipe": "Lyon",
+        "poste": "AG",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 3.1,
+        "cote_decisif": 2.1,
+        "cote_passeur": 3.4,
+        "notes": {
+          "tirs_surface": 7.8,
+          "xg_90": 7.5,
+          "duel_defensif": 7.2,
+          "minutes_attendues": 8.5,
+          "forme_recente": 8.5,
+          "tirs_cadres_90": 7.9,
+          "creativite_xa": 8.0,
+          "passes_cles": 7.8,
+          "qualite_service": 8.2,
+          "importance_match": 8.4,
+          "historique_adversaire": 7.0,
+          "momentum_equipe": 8.2
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": true,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Perforateur explosif sur l'aile gauche, gros volume de passes clés et percussions."
+      },
+      {
+        "nom": "Rayan Cherki",
+        "equipe": "Lyon",
+        "poste": "MOC",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 3.4,
+        "cote_decisif": 1.9,
+        "cote_passeur": 2.6,
+        "notes": {
+          "tirs_surface": 7.0,
+          "xg_90": 7.1,
+          "duel_defensif": 6.0,
+          "minutes_attendues": 8.8,
+          "forme_recente": 8.8,
+          "tirs_cadres_90": 7.2,
+          "creativite_xa": 9.2,
+          "passes_cles": 9.0,
+          "qualite_service": 9.0,
+          "importance_match": 8.6,
+          "historique_adversaire": 7.2,
+          "momentum_equipe": 8.3
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": true,
+          "super_sub": false,
+          "domicile_favori": true,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Maestro technique et créateur numéro un, favori logique pour les offrandes et passes décisives."
+      },
+      {
+        "nom": "Ernest Nuamah",
+        "equipe": "Lyon",
+        "poste": "AD",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 3.3,
+        "cote_decisif": 2.2,
+        "cote_passeur": 3.9,
+        "notes": {
+          "tirs_surface": 7.5,
+          "xg_90": 7.3,
+          "duel_defensif": 7.0,
+          "minutes_attendues": 8.0,
+          "forme_recente": 7.8,
+          "tirs_cadres_90": 7.5,
+          "creativite_xa": 7.4,
+          "passes_cles": 7.2,
+          "qualite_service": 7.5,
+          "importance_match": 8.0,
+          "historique_adversaire": 7.0,
+          "momentum_equipe": 8.0
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": true,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Profondeur et vitesse sur l'aile droite pour étirer le bloc belge."
+      },
+      {
+        "nom": "Raul Florucz",
+        "equipe": "Union St.-Gilloise",
+        "poste": "BU",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 3.75,
+        "cote_decisif": 2.5,
+        "cote_passeur": 4.5,
+        "notes": {
+          "tirs_surface": 7.9,
+          "xg_90": 7.8,
+          "duel_defensif": 6.8,
+          "minutes_attendues": 8.5,
+          "forme_recente": 8.4,
+          "tirs_cadres_90": 7.8,
+          "creativite_xa": 7.0,
+          "passes_cles": 6.9,
+          "qualite_service": 7.4,
+          "importance_match": 8.5,
+          "historique_adversaire": 7.1,
+          "momentum_equipe": 8.2
+        },
+        "flags": {
+          "penalty_taker": true,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": true,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Meilleur canonnier de l'Union cette saison, principal point d'ancrage offensif."
+      },
+      {
+        "nom": "Franck Ivan Burgess",
+        "equipe": "Union St.-Gilloise",
+        "poste": "MOC",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 4.2,
+        "cote_decisif": 2.8,
+        "cote_passeur": 3.6,
+        "notes": {
+          "tirs_surface": 7.2,
+          "xg_90": 7.0,
+          "duel_defensif": 7.5,
+          "minutes_attendues": 8.5,
+          "forme_recente": 8.0,
+          "tirs_cadres_90": 7.1,
+          "creativite_xa": 8.2,
+          "passes_cles": 8.1,
+          "qualite_service": 8.0,
+          "importance_match": 8.3,
+          "historique_adversaire": 7.0,
+          "momentum_equipe": 8.0
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": true,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Plaque tournante offensive et responsable des coups de pied arrêtés excentrés."
+      }
+    ],
+    "contexte_match": {
+      "match_ouvert_over": true,
+      "match_ferme_under": false,
+      "domicile_favori": true,
+      "arbitre_strict_penalties": false,
+      "meteo_difficile": false
+    },
+    "resultat": {
+      "match": "Lyon - Union St.-Gilloise",
+      "competition": "Ligue Europa",
+      "date": "10/12/2026",
+      "mode_h60": false,
+      "classement_complet": [
+        {
+          "Joueur": "Alexandre Lacazette",
+          "Équipe": "Lyon",
+          "Poste": "BU",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 91.7,
+          "Score Décisif": 87.9,
+          "Cote Buteur": 2.15,
+          "Cote Décisif": 1.55,
+          "Contexte": "🎯 PEN • 🔥 OVER — Leader d'attaque et tirailleur principal, tireur de penalties indiscutable à domicile.",
+          "Rang": 1
+        },
+        {
+          "Joueur": "Raul Florucz",
+          "Équipe": "Union St.-Gilloise",
+          "Poste": "BU",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 88.5,
+          "Score Décisif": 84.9,
+          "Cote Buteur": 3.75,
+          "Cote Décisif": 2.5,
+          "Contexte": "🎯 PEN • 🔥 OVER — Meilleur canonnier de l'Union cette saison, principal point d'ancrage offensif.",
+          "Rang": 2
+        },
+        {
+          "Joueur": "Malick Fofana",
+          "Équipe": "Lyon",
+          "Poste": "AG",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 82.8,
+          "Score Décisif": 85.0,
+          "Cote Buteur": 3.1,
+          "Cote Décisif": 2.1,
+          "Contexte": "🔥 OVER — Perforateur explosif sur l'aile gauche, gros volume de passes clés et percussions.",
+          "Rang": 3
+        },
+        {
+          "Joueur": "Ernest Nuamah",
+          "Équipe": "Lyon",
+          "Poste": "AD",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 79.4,
+          "Score Décisif": 80.0,
+          "Cote Buteur": 3.3,
+          "Cote Décisif": 2.2,
+          "Contexte": "🔥 OVER — Profondeur et vitesse sur l'aile droite pour étirer le bloc belge.",
+          "Rang": 4
+        },
+        {
+          "Joueur": "Franck Ivan Burgess",
+          "Équipe": "Union St.-Gilloise",
+          "Poste": "MOC",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 79.0,
+          "Score Décisif": 86.8,
+          "Cote Buteur": 4.2,
+          "Cote Décisif": 2.8,
+          "Contexte": "📐 CPA • 🔥 OVER — Plaque tournante offensive et responsable des coups de pied arrêtés excentrés.",
+          "Rang": 5
+        },
+        {
+          "Joueur": "Rayan Cherki",
+          "Équipe": "Lyon",
+          "Poste": "MOC",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 78.9,
+          "Score Décisif": 93.0,
+          "Cote Buteur": 3.4,
+          "Cote Décisif": 1.9,
+          "Contexte": "📐 CPA • 🔥 OVER — Maestro technique et créateur numéro un, favori logique pour les offrandes et passes décisives.",
+          "Rang": 6
+        }
+      ],
+      "source_compo": "UEFA / Whoscored Problables",
+      "heure": "21:00"
+    },
+    "maj": "17:07"
   }
 }
