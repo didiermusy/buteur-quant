@@ -40,7 +40,6 @@ def _extraire_json_propre(texte: str) -> dict:
 
 
 def _us_vers_dec(ml):
-    """Convertit une cote américaine ESPN (+150 / -200) en cote décimale."""
     try:
         v = float(ml)
         if v == 0:
@@ -51,14 +50,9 @@ def _us_vers_dec(ml):
 
 
 def _est_match_ultra_ouvert(comp_espn: dict, seuil_over: float = 1.75, seuil_fav: float = 1.55) -> bool:
-    """
-    Pré-filtre gratuit sur les cotes ESPN avant tout appel IA :
-    Conserve uniquement les matchs ultra-ouverts (Over/Under >= 2.75, Over 2.5 <= 1.75,
-    ou gros favori <= 1.55) pour éliminer les matchs fermés à 0 €.
-    """
     odds_list = comp_espn.get("odds") or []
     if not odds_list:
-        return True  # Cotes non encore publiées : on conserve par sécurité
+        return True
 
     o = odds_list[0]
     ou_line = o.get("overUnder")
@@ -215,6 +209,20 @@ Réponds UNIQUEMENT en JSON strict :
     }
 
 
+def _nettoyer_buteurs_valides(buteurs_liste: list) -> list:
+    propres = []
+    mots_rates = ("missed", "rate", "raté", "saved", "arrêt", "arret", "post", "poteau", "bar", "barred", "no goal", "refus", "annul")
+    for item in (buteurs_liste or []):
+        txt = str(item or "")
+        low = txt.lower()
+        if "pen" in low and any(m in low for m in mots_rates):
+            continue
+        if any(m in low for m in ("missed penalty", "penalty missed", "penalty saved", "penalty raté", "penalty arrêté")):
+            continue
+        propres.append(txt)
+    return propres
+
+
 def _recalculer_match_live(val_analyse: dict, live_existant: dict | None) -> dict:
     res_pm = val_analyse.get("resultat", {})
     joueurs_pm = res_pm.get("classement_complet", [])
@@ -228,7 +236,7 @@ def _recalculer_match_live(val_analyse: dict, live_existant: dict | None) -> dic
     faits = str((live_existant or {}).get("faits_match", ""))
     est_termine = bool((live_existant or {}).get("termine", False))
     ts_termine = float((live_existant or {}).get("ts_termine") or 0.0)
-    buteurs_liste = list((live_existant or {}).get("buteurs_live_liste") or [])
+    buteurs_liste = _nettoyer_buteurs_valides(list((live_existant or {}).get("buteurs_live_liste") or []))
 
     dt_m = datetime.strptime(val_analyse["date"].strip(), "%d/%m/%Y").date()
     espn_data = mb.recuperer_compos_espn_auto(
@@ -246,7 +254,7 @@ def _recalculer_match_live(val_analyse: dict, live_existant: dict | None) -> dic
             if ts_termine == 0.0:
                 ts_termine = time.time()
         if espn_data.get("buteurs_live_liste"):
-            buteurs_liste = espn_data["buteurs_live_liste"]
+            buteurs_liste = _nettoyer_buteurs_valides(espn_data["buteurs_live_liste"])
 
     prev_map = {j["Joueur"]: j for j in (live_existant or {}).get("classement_live", [])}
     now_ts = time.time()
@@ -282,6 +290,10 @@ def _recalculer_match_live(val_analyse: dict, live_existant: dict | None) -> dic
                 if tirs_tot > old_t:
                     delta_10m = tirs_tot - old_t
                     ts_dernier_tir = now_ts
+
+        # Garde-fou : si le joueur n'apparaît pas dans la liste des buteurs validés et que le score total est 0, éviter un faux but
+        if sd == 0 and se == 0 and buts_l > 0:
+            buts_l = 0
 
         if ts_dernier_tir > 0 and (now_ts - ts_dernier_tir) <= mb.DUREE_MEMOIRE_TIR_SEC:
             delta_10m = max(delta_10m, 1)
@@ -341,8 +353,11 @@ def _recalculer_match_live(val_analyse: dict, live_existant: dict | None) -> dic
             "Penalty Taker": pen_taker,
             "Contexte": j.get("Contexte", ""),
         }
-        tier_r, _, m_cons = mb.evaluer_2_radars_live(row_j, m_cur, sd, se, faits, val_analyse["match"])
-        row_j["Conseil Live"] = "🔄 Remplacé" if remplace_l else (f"[{tier_r}] {m_cons}" if tier_r else "⏸ Observation")
+        if remplace_l:
+            row_j["Conseil Live"] = "🔄 Remplacé"
+        else:
+            tier_r, _, m_cons = mb.evaluer_2_radars_live(row_j, m_cur, sd, se, faits, val_analyse["match"])
+            row_j["Conseil Live"] = f"[{tier_r}] {m_cons}" if tier_r else "⏸ Observation"
         live_rows.append(row_j)
 
     live_rows.sort(key=lambda x: x["Score Live"], reverse=True)
@@ -367,7 +382,7 @@ def executer_cycle_autonome(auditer_nouveaux: bool = True):
     cfg = mb.charger_json_local(FICHIER_CONFIG)
     ntfy_topic = os.environ.get("NTFY_TOPIC") or cfg.get("ntfy_topic", "")
     gemini_key = os.environ.get("GEMINI_API_KEY") or cfg.get("api_key", "")
-    ligues_def = ["Ligue 1", "Premier League", "La Liga", "Serie A", "Bundesliga", "Ligue des Champions"]
+    ligues_def = ["Ligue 1", "Premier League", "La Liga", "Serie A", "Bundesliga", "Ligue des Champions", "Europa League", "Conference League"]
     ligues = cfg.get("ligues_choisies") or ligues_def
 
     now_fr = mb.maintenant_fr()
@@ -378,7 +393,6 @@ def executer_cycle_autonome(auditer_nouveaux: bool = True):
     tous_l = mb.charger_json_local(FICHIER_LIVE)
     a_bouge = False
 
-    # 1. Audit pré-match 100 % autonome des matchs ouverts du jour manquants (max 3 par cycle cron)
     if auditer_nouveaux and gemini_key:
         affiches = _recuperer_affiches_jour_espn(dt_cible, ligues)
         cli = genai.Client(api_key=gemini_key.strip())
@@ -400,7 +414,6 @@ def executer_cycle_autonome(auditer_nouveaux: bool = True):
             except Exception as e:
                 print(f"[AUTO-AUDIT ERREUR] {af['match']}: {e}")
 
-    # 2. Mise à jour H-60 & Scan Direct Live
     for k_a, v_a in list(tous_a.items()):
         if v_a.get("date") != date_str:
             continue
@@ -416,7 +429,7 @@ def executer_cycle_autonome(auditer_nouveaux: bool = True):
 
         lv_prev = tous_l.get(k_a)
         ts_fin = float((lv_prev or {}).get("ts_termine") or 0.0)
-        en_fenetre_live = (-5 <= diff_min <= 165) or (lv_prev and not lv_prev.get("termine"))
+        en_fenetre_live = (-10 <= diff_min <= 165) or (lv_prev and not lv_prev.get("termine"))
         en_verif_post = bool(lv_prev and lv_prev.get("termine") and ts_fin > 0 and (time.time() - ts_fin) < 900)
 
         if en_fenetre_live or en_verif_post:
