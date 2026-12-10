@@ -112,5 +112,33 @@
     "buts_finaux": 0,
     "passes_finales": 0,
     "remplace": false
+  },
+  "10/12/2026|Ararat-Armenia - NEC Nijmegen|Bryan Linssen": {
+    "sig": "10/12/2026|Ararat-Armenia - NEC Nijmegen|Bryan Linssen",
+    "date": "10/12/2026",
+    "competition": "Ligue Europa",
+    "match": "Ararat-Armenia - NEC Nijmegen",
+    "joueur": "Bryan Linssen",
+    "equipe": "NEC Nijmegen",
+    "radar_tier": "++",
+    "tier_initial": "++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "preuves_initiales": [
+      "🎯 1 tir cadré / 2 tirs",
+      "🔥 Favori mené au score (2-1) — Cote remontée",
+      "🔥 Match Ouvert (Over)",
+      "🎯 Tireur Penalty N°1"
+    ],
+    "score_live_initial": 99.5,
+    "score_pm": 94.4,
+    "cote_alerte": 2.83,
+    "minute_alerte": 36,
+    "score_match_alerte": "2 - 1",
+    "ts_debut": 1796926900.2818236,
+    "heure_debut": "19:21",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": false
   }
 }
