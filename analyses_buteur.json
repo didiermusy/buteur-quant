@@ -15562,5 +15562,51 @@
       "heure": "21:00"
     },
     "maj": "17:08"
+  },
+  "AZ Alkmaar - SK Sturm Graz": {
+    "profil_match": "match_ouvert_over",
+    "xg_estime": 3.1,
+    "resume_tactique": "AZ Alkmaar développe un jeu offensif intense à domicile qui laisse souvent des espaces exploitables en transition. Sturm Graz, en difficulté défensive cette saison en Europe, cherchera à contrer mais devrait concéder de nombreuses occasions franches.",
+    "joueurs": [
+      {
+        "nom": "Mexx Meerdink",
+        "equipe": "AZ Alkmaar",
+        "role": "Buteur / Titulaire",
+        "proba": 42.5,
+        "cote": 2.1,
+        "argument": "Principal point d'ancrage offensif d'AZ et meilleur buteur de l'équipe dans cette campagne européenne avec une grande efficacité dans la surface."
+      },
+      {
+        "nom": "Oumar Diakité",
+        "equipe": "SK Sturm Graz",
+        "role": "Buteur / Contre-attaque",
+        "proba": 31.0,
+        "cote": 3.2,
+        "argument": "Atout numéro un de Sturm Graz sur le plan offensif en Europe avec plusieurs réalisations, redoutable sur les transitions rapides."
+      },
+      {
+        "nom": "Sven Mijnans",
+        "equipe": "AZ Alkmaar",
+        "role": "Passeur décisif / Milieu créateur",
+        "proba": 28.5,
+        "cote": 3.4,
+        "argument": "Plaque tournante offensive d'Alkmaar, très actif dans la dernière passe et la distribution aux abords de la surface."
+      },
+      {
+        "nom": "Ernest Poku",
+        "equipe": "AZ Alkmaar",
+        "role": "Buteur / Ailier",
+        "proba": 26.0,
+        "cote": 3.6,
+        "argument": "Ailier percutant doté d'une excellente pointe de vitesse, capable de faire des différences majeures face à une défense autrichienne souvent mise sous pression."
+      }
+    ],
+    "affiche": "AZ Alkmaar - SK Sturm Graz",
+    "competition": "Ligue Europa",
+    "heure": "18:45",
+    "id_espn": "401915494",
+    "slug_espn": "uefa.europa",
+    "date_audit": "2026-12-10 17:19",
+    "h60_verrouille": false
   }
 }
