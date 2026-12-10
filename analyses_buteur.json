@@ -17393,7 +17393,7 @@
         "nom": "Alexander Bergström",
         "equipe": "Mjällby AIF",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 3.1,
         "cote_decisif": 2.2,
         "cote_passeur": 5.0,
@@ -17495,7 +17495,7 @@
         "nom": "Jairo da Silva",
         "equipe": "Pafos",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.4,
         "cote_decisif": 2.3,
         "cote_passeur": 4.2,
@@ -17529,7 +17529,7 @@
         "nom": "Anderson Silva",
         "equipe": "Pafos",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.2,
         "cote_decisif": 2.25,
         "cote_passeur": 4.8,
@@ -17639,46 +17639,33 @@
       "match": "Mjällby AIF - Pafos",
       "competition": "Conference League",
       "date": "10/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
-        {
-          "Joueur": "Alexander Bergström",
-          "Équipe": "Mjällby AIF",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 72.2,
-          "Score Décisif": 66.7,
-          "Cote Buteur": 3.1,
-          "Cote Décisif": 2.2,
-          "Contexte": "🎯 PEN — Point d'ancrage offensif et principal tireur de penalties potentiel pour Mjällby.",
-          "Rang": 1
-        },
         {
           "Joueur": "Jairo da Silva",
           "Équipe": "Pafos",
           "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 71.7,
-          "Score Décisif": 73.0,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 73.2,
+          "Score Décisif": 74.5,
           "Cote Buteur": 3.4,
           "Cote Décisif": 2.3,
           "Contexte": "🎯 PEN — Atout offensif majeur de Pafos, capacité à faire la différence en un contre un.",
-          "Rang": 2
+          "Rang": 1
         },
         {
           "Joueur": "Anderson Silva",
           "Équipe": "Pafos",
           "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 69.9,
-          "Score Décisif": 64.6,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 71.4,
+          "Score Décisif": 66.1,
           "Cote Buteur": 3.2,
           "Cote Décisif": 2.25,
           "Contexte": "Avant-centre puissant, point focal des incursions aériennes et au sol de Pafos.",
-          "Rang": 3
+          "Rang": 2
         },
         {
           "Joueur": "Elliot Stroud",
@@ -17691,7 +17678,7 @@
           "Cote Buteur": 3.6,
           "Cote Décisif": 2.5,
           "Contexte": "📐 CPA — Principal animateur du couloir gauche et danger numéro un sur phases de transition.",
-          "Rang": 4
+          "Rang": 3
         },
         {
           "Joueur": "Muamer Tanković",
@@ -17704,7 +17691,7 @@
           "Cote Buteur": 3.8,
           "Cote Décisif": 2.6,
           "Contexte": "📐 CPA — Technique affûtée et gros impact sur les phases arrêtées, très en vue en Scandinavie.",
-          "Rang": 5
+          "Rang": 4
         },
         {
           "Joueur": "Herman Johansson",
@@ -17717,7 +17704,7 @@
           "Cote Buteur": 4.0,
           "Cote Décisif": 2.8,
           "Contexte": "📐 CPA — Gros volume de course sur l'aile droite, pourvoyeur de centres précis.",
-          "Rang": 6
+          "Rang": 5
         },
         {
           "Joueur": "Vlad Dragomir",
@@ -17730,6 +17717,19 @@
           "Cote Buteur": 4.2,
           "Cote Décisif": 2.9,
           "Contexte": "📐 CPA — Créateur numéro un au milieu, essentiel dans la transition et la dernière passe.",
+          "Rang": 6
+        },
+        {
+          "Joueur": "Alexander Bergström",
+          "Équipe": "Mjällby AIF",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 58.2,
+          "Score Décisif": 54.7,
+          "Cote Buteur": 3.1,
+          "Cote Décisif": 2.2,
+          "Contexte": "🎯 PEN — Point d'ancrage offensif et principal tireur de penalties potentiel pour Mjällby.",
           "Rang": 7
         },
         {
@@ -17746,10 +17746,10 @@
           "Rang": 8
         }
       ],
-      "source_compo": "Prédictions basées sur les tendances tactiques récentes et les listes UEFA Conference League",
+      "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "17:32"
+    "maj": "20:17"
   },
   "10/12/2026|Sint-Truidense - Ajax Amsterdam": {
     "match": "Sint-Truidense - Ajax Amsterdam",
