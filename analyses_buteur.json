@@ -15654,5 +15654,51 @@
     "slug_espn": "uefa.europa",
     "date_audit": "2026-12-10 17:19",
     "h60_verrouille": false
+  },
+  "Ararat-Armenia - NEC Nijmegen": {
+    "profil_match": "match_ouvert_over",
+    "xg_estime": 3.1,
+    "resume_tactique": "Ararat-Armenia affiche de grosses lacunes défensives avec une moyenne supérieure à 3 buts encaissés par match en phase de ligue, laissant de vastes espaces dans son dos. NEC Nijmegen, porté par une dynamique offensive séduisante en Coupe d'Europe, dispose des armes nécessaires pour exploiter cette fébrilité et transformer cette affiche en duel prolifique.",
+    "joueurs": [
+      {
+        "nom": "Bryan Linssen",
+        "equipe": "NEC Nijmegen",
+        "role": "Buteur",
+        "proba": 45.0,
+        "cote": 2.1,
+        "argument": "Meilleur buteur de NEC Nijmegen dans la compétition avec 5 réalisations, affichant une redoutable efficacité dans la zone de vérité."
+      },
+      {
+        "nom": "Koki Ogawa",
+        "equipe": "NEC Nijmegen",
+        "role": "Buteur / Penalty",
+        "proba": 40.0,
+        "cote": 2.3,
+        "argument": "Atout offensif majeur et tireur désigné des penalties, bénéficiant des opportunités face à une arrière-garde arménienne en perdition."
+      },
+      {
+        "nom": "Sontje Hansen",
+        "equipe": "NEC Nijmegen",
+        "role": "Passeur décisif",
+        "proba": 35.0,
+        "cote": 2.75,
+        "argument": "Créateur excentré très actif doté d'une excellente vision du jeu, idéal pour alimenter ses attaquants dans les contres rapides."
+      },
+      {
+        "nom": "Tenton Yenne",
+        "equipe": "Ararat-Armenia",
+        "role": "Buteur",
+        "proba": 28.0,
+        "cote": 3.4,
+        "argument": "Principal point d'ancrage offensif des hôtes, capable de capitaliser sur les largesses défensives occasionnelles des visiteurs en transition."
+      }
+    ],
+    "affiche": "Ararat-Armenia - NEC Nijmegen",
+    "competition": "Ligue Europa",
+    "heure": "18:45",
+    "id_espn": "401915500",
+    "slug_espn": "uefa.europa",
+    "date_audit": "2026-12-10 17:19",
+    "h60_verrouille": false
   }
 }
