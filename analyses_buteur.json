@@ -15884,5 +15884,51 @@
     "slug_espn": "uefa.europa",
     "date_audit": "2026-12-10 17:22",
     "h60_verrouille": false
+  },
+  "Benfica - OFI Crete": {
+    "profil_match": "match_ouvert_over",
+    "xg_estime": 3.1,
+    "resume_tactique": "Benfica affiche une puissance offensive redoutable à domicile et génère un volume de tirs très élevé, tandis qu'OFI Crète éprouve de grandes difficultés à endiguer les assauts adverses en déplacement. Les failles défensives grecques exposent l'arrière-garde à une domination territoriale continue des locaux.",
+    "joueurs": [
+      {
+        "nom": "Vangelis Pavlidis",
+        "equipe": "Benfica",
+        "role": "Buteur / Penalty",
+        "proba": 68.5,
+        "cote": 1.55,
+        "argument": "Meilleur buteur et tireur de penalties attitré de Benfica, ultra prolifique en Ligue Europa et sur une excellente dynamique récente."
+      },
+      {
+        "nom": "Kerem Aktürkoğlu",
+        "equipe": "Benfica",
+        "role": "Buteur",
+        "proba": 45.0,
+        "cote": 2.2,
+        "argument": "Ailier très influent dans la surface adverse, doté d'un gros volume de frappes et d'une efficacité redoutable dans les transitions rapides."
+      },
+      {
+        "nom": "Angel Di Maria",
+        "equipe": "Benfica",
+        "role": "Passeur décisif",
+        "proba": 42.0,
+        "cote": 2.1,
+        "argument": "Maître à jouer sur phases arrêtées et dans la dernière passe, principal pourvoyeur d'occasions pour l'attaque lisboète."
+      },
+      {
+        "nom": "Taxiarchis Fountas",
+        "equipe": "OFI Crete",
+        "role": "Buteur",
+        "proba": 22.0,
+        "cote": 4.5,
+        "argument": "Principal point d'ancrage offensif des visiteurs et auteur de la majorité des buts de son équipe en coupe d'Europe cette saison."
+      }
+    ],
+    "affiche": "Benfica - OFI Crete",
+    "competition": "Ligue Europa",
+    "heure": "21:00",
+    "id_espn": "401915491",
+    "slug_espn": "uefa.europa",
+    "date_audit": "2026-12-10 17:22",
+    "h60_verrouille": false
   }
 }
