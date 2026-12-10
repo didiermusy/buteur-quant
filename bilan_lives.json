@@ -108,10 +108,11 @@
     "score_match_alerte": "0 - 1",
     "ts_debut": 1796926871.8172903,
     "heure_debut": "19:21",
-    "statut": "EN_COURS",
-    "buts_finaux": 0,
+    "statut": "GAGNE",
+    "buts_finaux": 1,
     "passes_finales": 0,
-    "remplace": false
+    "remplace": false,
+    "heure_resolution": "19:36"
   },
   "10/12/2026|Ararat-Armenia - NEC Nijmegen|Bryan Linssen": {
     "sig": "10/12/2026|Ararat-Armenia - NEC Nijmegen|Bryan Linssen",
@@ -136,6 +137,33 @@
     "score_match_alerte": "2 - 1",
     "ts_debut": 1796926900.2818236,
     "heure_debut": "19:21",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": false
+  },
+  "10/12/2026|Stade Rennais - Dinamo Zagreb|Boulaye Dia": {
+    "sig": "10/12/2026|Stade Rennais - Dinamo Zagreb|Boulaye Dia",
+    "date": "10/12/2026",
+    "competition": "Ligue Europa",
+    "match": "Stade Rennais - Dinamo Zagreb",
+    "joueur": "Boulaye Dia",
+    "equipe": "Stade Rennais",
+    "radar_tier": "++",
+    "tier_initial": "++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "preuves_initiales": [
+      "🎯 1 tir cadré / 1 tirs",
+      "🔥 Favori mené au score (0-1) — Cote remontée",
+      "🔥 Match Ouvert (Over)"
+    ],
+    "score_live_initial": 87.7,
+    "score_pm": 84.7,
+    "cote_alerte": 3.66,
+    "minute_alerte": 45,
+    "score_match_alerte": "0 - 1",
+    "ts_debut": 1796927774.9815705,
+    "heure_debut": "19:36",
     "statut": "EN_COURS",
     "buts_finaux": 0,
     "passes_finales": 0,
