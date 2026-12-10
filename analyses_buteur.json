@@ -17114,7 +17114,7 @@
         "nom": "David Vukovic",
         "equipe": "Borac Banja Luka",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 5.0,
         "cote_decisif": 3.4,
         "cote_passeur": 4.8,
@@ -17224,7 +17224,7 @@
       "match": "Heart of Midlothian - Borac Banja Luka",
       "competition": "Conference League",
       "date": "10/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Lawrence Shankland",
@@ -17308,10 +17308,10 @@
           "Joueur": "David Vukovic",
           "Équipe": "Borac Banja Luka",
           "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 71.4,
-          "Score Décisif": 74.8,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 72.9,
+          "Score Décisif": 76.3,
           "Cote Buteur": 5.0,
           "Cote Décisif": 3.4,
           "Contexte": "🔥 OVER — Ailier remuant chargé de porter le contre pour l'équipe bosnienne.",
@@ -17344,10 +17344,10 @@
           "Rang": 9
         }
       ],
-      "source_compo": "UEFA / Sofascore Prédits",
+      "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "17:32"
+    "maj": "20:17"
   },
   "10/12/2026|Mjällby AIF - Pafos": {
     "match": "Mjällby AIF - Pafos",
