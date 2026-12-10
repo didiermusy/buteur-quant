@@ -57,6 +57,44 @@ def _ligues_par_defaut() -> list:
     return trouvees or list(TOUS_NOMS_LIGUES)
 
 
+def _us_vers_dec(ml):
+    """Convertit une cote américaine ESPN (+150 / -200) en cote décimale."""
+    try:
+        v = float(ml)
+        if v == 0:
+            return None
+        return round(1.0 + (v / 100.0), 2) if v > 0 else round(1.0 + (100.0 / abs(v)), 2)
+    except Exception:
+        return None
+
+
+def _est_match_ultra_ouvert(comp_espn: dict, seuil_over: float = 1.75, seuil_fav: float = 1.55) -> bool:
+    """
+    Pré-filtre gratuit sur les cotes ESPN avant tout appel IA :
+    Conserve uniquement les matchs ultra-ouverts (Over/Under >= 2.75, Over 2.5 <= 1.75,
+    ou gros favori <= 1.55) pour éliminer les matchs fermés à 0 €.
+    """
+    odds_list = comp_espn.get("odds") or []
+    if not odds_list:
+        return True  # Cotes non encore publiées : on conserve par sécurité
+
+    o = odds_list[0]
+    ou_line = o.get("overUnder")
+    over_dec = _us_vers_dec(o.get("overOdds"))
+    home_dec = _us_vers_dec((o.get("homeTeamOdds") or {}).get("moneyLine"))
+    away_dec = _us_vers_dec((o.get("awayTeamOdds") or {}).get("moneyLine"))
+
+    if ou_line is not None and float(ou_line) >= 2.75:
+        return True
+    if ou_line is not None and float(ou_line) == 2.5 and over_dec is not None and over_dec <= seuil_over:
+        return True
+    if (home_dec is not None and home_dec <= seuil_fav) or (away_dec is not None and away_dec <= seuil_fav):
+        return True
+    if ou_line is None and home_dec is None and away_dec is None:
+        return True
+    return False
+
+
 def recuperer_affiches_jour_espn(dt_cible: date, ligues_choisies: list = None) -> list:
     date_iso = dt_cible.strftime("%Y%m%d")
     affiches = []
@@ -69,7 +107,10 @@ def recuperer_affiches_jour_espn(dt_cible: date, ligues_choisies: list = None) -
         try:
             data = mb.espn_scoreboard_json(slug, date_iso, timeout=4.0)
             for ev in data.get("events", []):
-                compx = ev.get("competitions", [{}])[0].get("competitors", [])
+                comp0 = (ev.get("competitions") or [{}])[0]
+                if not _est_match_ultra_ouvert(comp0):
+                    continue
+                compx = comp0.get("competitors", [])
                 home = next((c["team"]["displayName"] for c in compx if c.get("homeAway") == "home"), "")
                 away = next((c["team"]["displayName"] for c in compx if c.get("homeAway") == "away"), "")
                 dt_raw = ev.get("date", "")
@@ -1596,7 +1637,7 @@ if ong == "LIVE":
         )
     else:
         render_section(
-            f"Alertes Vivantes en Cours ({len(opps_filtrees)}) — Maintien jusqu'au gain ou FT",
+            f"Alertes Vivantes en Cours ({len(opps_filtrees)}) — Maintien jusqu\'au gain ou FT",
             "1 slot actif par équipe • Bascule automatique vers ④ BILAN & STATS LIVES à la résolution",
             "#10b981",
         )
@@ -1828,7 +1869,7 @@ elif ong == "PREMATCH":
 
     st.markdown(
         f'<div class="action-guide action-guide-ok"><span>🤖 <strong>Chargement &amp; Audit Automatisés ({_esc(modele_ia)}) :</strong> '
-        f'Les matchs de tes <strong>{len(ligues_choisies)} championnat(s) sélectionné(s)</strong> se chargent, s\'auditent et se sauvegardent sur GitHub automatiquement. '
+        f'Les matchs ouverts de tes <strong>{len(ligues_choisies)} championnat(s) sélectionné(s)</strong> se chargent, s\'auditent et se sauvegardent sur GitHub automatiquement. '
         f'({len(analyses_jour)}/{len(affiches_dispo)} audité(s)).</span></div>',
         unsafe_allow_html=True,
     )
@@ -1840,7 +1881,7 @@ elif ong == "PREMATCH":
                 dt_c = datetime.strptime(date_active, "%d/%m/%Y").date()
             except Exception:
                 dt_c = date.today()
-            with st.spinner("Chargement des championnats choisis..."):
+            with st.spinner("Chargement des matchs ouverts..."):
                 affiches = recuperer_affiches_jour_espn(dt_c, ligues_choisies)
             cache_key_aff = f"aff_auto_{date_active}_{'_'.join(sorted(ligues_choisies))}"
             st.session_state[cache_key_aff] = affiches
@@ -1880,7 +1921,7 @@ elif ong == "PREMATCH":
                 st.info("Déjà à jour.")
 
     if affiches_dispo:
-        render_section(f"Matchs du {date_active} — Championnats choisis", f"{len(a_auditer)} en attente • {len(affiches_dispo) - len(a_auditer)} audité(s)", "#34d399")
+        render_section(f"Matchs ouverts du {date_active} — Championnats choisis", f"{len(a_auditer)} en attente • {len(affiches_dispo) - len(a_auditer)} audité(s)", "#34d399")
         df_aff = pd.DataFrame([
             {
                 "Heure": a.get("heure") or "--:--",
