@@ -15888,45 +15888,91 @@
   "Benfica - OFI Crete": {
     "profil_match": "match_ouvert_over",
     "xg_estime": 3.1,
-    "resume_tactique": "Benfica affiche une puissance offensive redoutable à domicile et génère un volume de tirs très élevé, tandis qu'OFI Crète éprouve de grandes difficultés à endiguer les assauts adverses en déplacement. Les failles défensives grecques exposent l'arrière-garde à une domination territoriale continue des locaux.",
+    "resume_tactique": "Benfica développe une force offensive redoutable à domicile avec un volume de tirs très élevé en Ligue Europa, profitant des carences d'une défense d'OFI Crete en grande difficulté à l'extérieur. Les espaces laissés par les visiteurs exposent leur arrière-garde à un festival offensif portugais.",
     "joueurs": [
       {
         "nom": "Vangelis Pavlidis",
         "equipe": "Benfica",
         "role": "Buteur / Penalty",
-        "proba": 68.5,
+        "proba": 72.0,
         "cote": 1.55,
-        "argument": "Meilleur buteur et tireur de penalties attitré de Benfica, ultra prolifique en Ligue Europa et sur une excellente dynamique récente."
+        "argument": "Meilleur artificier de Benfica, ultra prolifique en Europe et tireur numéro un des penalties."
       },
       {
-        "nom": "Kerem Aktürkoğlu",
+        "nom": "Andreas Schjelderup",
         "equipe": "Benfica",
-        "role": "Buteur",
-        "proba": 45.0,
+        "role": "Buteur / Passeur",
+        "proba": 48.0,
         "cote": 2.2,
-        "argument": "Ailier très influent dans la surface adverse, doté d'un gros volume de frappes et d'une efficacité redoutable dans les transitions rapides."
+        "argument": "Très gros volume de tirs récents et percussion constante sur l'ailier gauche pour dynamiter le bloc adverse."
       },
       {
-        "nom": "Angel Di Maria",
+        "nom": "Orkun Kökçü",
         "equipe": "Benfica",
-        "role": "Passeur décisif",
+        "role": "Passeur / Milieu créateur",
         "proba": 42.0,
-        "cote": 2.1,
-        "argument": "Maître à jouer sur phases arrêtées et dans la dernière passe, principal pourvoyeur d'occasions pour l'attaque lisboète."
+        "cote": 2.5,
+        "argument": "Maestro au milieu de terrain, principal pourvoyeur de passes clés et phase de transition rapide."
       },
       {
         "nom": "Taxiarchis Fountas",
         "equipe": "OFI Crete",
         "role": "Buteur",
-        "proba": 22.0,
+        "proba": 24.0,
         "cote": 4.5,
-        "argument": "Principal point d'ancrage offensif des visiteurs et auteur de la majorité des buts de son équipe en coupe d'Europe cette saison."
+        "argument": "Principal point d'ancrage offensif des visiteurs et auteur de la majorité des buts de son équipe en coupe d'Europe."
       }
     ],
     "affiche": "Benfica - OFI Crete",
     "competition": "Ligue Europa",
     "heure": "21:00",
     "id_espn": "401915491",
+    "slug_espn": "uefa.europa",
+    "date_audit": "2026-12-10 17:22",
+    "h60_verrouille": false
+  },
+  "RB Salzburg - Sparta Prague": {
+    "profil_match": "match_ouvert_over",
+    "xg_estime": 3.1,
+    "resume_tactique": "Le RB Salzbourg mise sur une animation offensive verticale et rapide, illustrée par sa récente large victoire en championnat. Le Sparta Prague, en difficulté défensive sur la scène européenne mais régulier pour trouver le chemin des filets, laisse des espaces béants propices à un match à fort total de buts.",
+    "joueurs": [
+      {
+        "nom": "Karim Konaté",
+        "equipe": "RB Salzburg",
+        "role": "Buteur",
+        "proba": 45.0,
+        "cote": 2.1,
+        "argument": "Principal point d'ancrage offensif des Autrichiens, il affiche une redoutable efficacité avec plusieurs buts inscrits sur la scène nationale et européenne cette saison."
+      },
+      {
+        "nom": "Yorbe Vertessen",
+        "equipe": "RB Salzburg",
+        "role": "Buteur / Passeur",
+        "proba": 38.0,
+        "cote": 2.6,
+        "argument": "Très actif dans les transitions rapides et le jeu de profondeur, il combine des statistiques solides en buts et passes décisives."
+      },
+      {
+        "nom": "Jonatan Brunes",
+        "equipe": "Sparta Prague",
+        "role": "Buteur",
+        "proba": 32.0,
+        "cote": 3.1,
+        "argument": "Atout numéro un de l'attaque tchèque pour exploiter les moindres largesses de la défense adverse dans les matches européens ouverts."
+      },
+      {
+        "nom": "Bartosz Mazurek",
+        "equipe": "RB Salzburg",
+        "role": "Buteur / Passeur",
+        "proba": 29.0,
+        "cote": 3.2,
+        "argument": "Milieu offensif très en vue, capable de faire des différences nettes par sa percussion et sa capacité à provoquer des fautes ou conclure les actions."
+      }
+    ],
+    "affiche": "RB Salzburg - Sparta Prague",
+    "competition": "Ligue Europa",
+    "heure": "21:00",
+    "id_espn": "401915489",
     "slug_espn": "uefa.europa",
     "date_audit": "2026-12-10 17:22",
     "h60_verrouille": false
