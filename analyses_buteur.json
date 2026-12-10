@@ -15792,5 +15792,51 @@
     "slug_espn": "uefa.europa",
     "date_audit": "2026-12-10 17:22",
     "h60_verrouille": false
+  },
+  "AFC Bournemouth - Viktoria Plzen": {
+    "profil_match": "match_ouvert_over",
+    "xg_estime": 3.1,
+    "resume_tactique": "Bournemouth affiche une intensité offensive redoutable à domicile et cherche à enchaîner un sixième succès en phase de ligue. Viktoria Plzen, malgré des lacunes défensives notables en déplacement face aux écuries anglaises, garde une belle capacité de réaction en transition.",
+    "joueurs": [
+      {
+        "nom": "Rayan",
+        "equipe": "AFC Bournemouth",
+        "role": "Buteur / Attaquant",
+        "proba": 42.5,
+        "cote": 2.1,
+        "argument": "Meilleur buteur de Bournemouth dans cette campagne européenne avec 4 réalisations, très influent dans la surface."
+      },
+      {
+        "nom": "Marcus Tavernier",
+        "equipe": "AFC Bournemouth",
+        "role": "Passeur / Milieu",
+        "proba": 35.0,
+        "cote": 2.75,
+        "argument": "Principal créateur et maître à jouer des phases arrêtées, leader des passes décisives de l'équipe."
+      },
+      {
+        "nom": "Christophe Kabongo",
+        "equipe": "Viktoria Plzen",
+        "role": "Buteur / Attaquant",
+        "proba": 28.0,
+        "cote": 3.4,
+        "argument": "Atout offensif numéro un des Tchèques en Europe avec 3 buts au compteur, redoutable en contre-attaque."
+      },
+      {
+        "nom": "Alex Scott",
+        "equipe": "AFC Bournemouth",
+        "role": "Milieu Relayeur",
+        "proba": 22.0,
+        "cote": 4.0,
+        "argument": "Très actif dans les projections axiales et provocateur de fautes dans lesほどの derniers mètres adverses."
+      }
+    ],
+    "affiche": "AFC Bournemouth - Viktoria Plzen",
+    "competition": "Ligue Europa",
+    "heure": "21:00",
+    "id_espn": "401915488",
+    "slug_espn": "uefa.europa",
+    "date_audit": "2026-12-10 17:22",
+    "h60_verrouille": false
   }
 }
