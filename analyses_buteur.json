@@ -7138,7 +7138,7 @@
         "nom": "Gelson Martins",
         "equipe": "Olympiacos",
         "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.1,
         "cote_decisif": 2.1,
         "cote_passeur": 3.2,
@@ -7308,7 +7308,7 @@
         "nom": "Armandas Kučys",
         "equipe": "NK Celje",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.8,
         "cote_decisif": 2.7,
         "cote_passeur": 5.0,
@@ -7376,7 +7376,7 @@
         "nom": "Mario Kvesić",
         "equipe": "NK Celje",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 4.5,
         "cote_decisif": 3.1,
         "cote_passeur": 3.2,
@@ -7418,7 +7418,7 @@
       "match": "NK Celje - Olympiacos",
       "competition": "Ligue Europa",
       "date": "10/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Ayoub El Kaabi",
@@ -7447,6 +7447,19 @@
           "Rang": 2
         },
         {
+          "Joueur": "Gelson Martins",
+          "Équipe": "Olympiacos",
+          "Poste": "AD",
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 77.0,
+          "Score Décisif": 82.1,
+          "Cote Buteur": 3.1,
+          "Cote Décisif": 2.1,
+          "Contexte": "🔥 OVER — Percutant sur l'aile droite, gros volume de passes clés et dribbles.",
+          "Rang": 3
+        },
+        {
           "Joueur": "Kristoffer Velde",
           "Équipe": "Olympiacos",
           "Poste": "AG",
@@ -7457,29 +7470,16 @@
           "Cote Buteur": 2.9,
           "Cote Décisif": 1.95,
           "Contexte": "📐 CPA • 🔥 OVER — Danger permanent en percussion intérieure et preneur de coups de pied arrêtés.",
-          "Rang": 3
-        },
-        {
-          "Joueur": "Gelson Martins",
-          "Équipe": "Olympiacos",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 75.5,
-          "Score Décisif": 80.6,
-          "Cote Buteur": 3.1,
-          "Cote Décisif": 2.1,
-          "Contexte": "🔥 OVER — Percutant sur l'aile droite, gros volume de passes clés et dribbles.",
           "Rang": 4
         },
         {
           "Joueur": "Armandas Kučys",
           "Équipe": "NK Celje",
           "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 74.5,
-          "Score Décisif": 71.5,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 76.0,
+          "Score Décisif": 73.0,
           "Cote Buteur": 3.8,
           "Cote Décisif": 2.7,
           "Contexte": "🔥 OVER — Menace physique constante dans le jeu aérien et opportunités dans la boite.",
@@ -7499,6 +7499,19 @@
           "Rang": 6
         },
         {
+          "Joueur": "Mario Kvesić",
+          "Équipe": "NK Celje",
+          "Poste": "MOC",
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 69.5,
+          "Score Décisif": 84.0,
+          "Cote Buteur": 4.5,
+          "Cote Décisif": 3.1,
+          "Contexte": "📐 CPA • 🔥 OVER — Maître à jouer au milieu, tireur principal des coups de pied arrêtés pour Celje.",
+          "Rang": 7
+        },
+        {
           "Joueur": "Ivan Brnić",
           "Équipe": "NK Celje",
           "Poste": "AG",
@@ -7509,19 +7522,6 @@
           "Cote Buteur": 4.2,
           "Cote Décisif": 2.9,
           "Contexte": "📐 CPA • 🔥 OVER — Créateur d'occasions de part sa vivacité sur l'aile gauche et ses centres.",
-          "Rang": 7
-        },
-        {
-          "Joueur": "Mario Kvesić",
-          "Équipe": "NK Celje",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 68.0,
-          "Score Décisif": 82.5,
-          "Cote Buteur": 4.5,
-          "Cote Décisif": 3.1,
-          "Contexte": "📐 CPA • 🔥 OVER — Maître à jouer au milieu, tireur principal des coups de pied arrêtés pour Celje.",
           "Rang": 8
         },
         {
@@ -7538,10 +7538,10 @@
           "Rang": 9
         }
       ],
-      "source_compo": "UEFA / Whoscored Pré-match",
+      "source_compo": "ESPN Live",
       "heure": "18:45"
     },
-    "maj": "16:59"
+    "maj": "18:01"
   },
   "10/12/2026|Stade Rennais - Dinamo Zagreb": {
     "match": "Stade Rennais - Dinamo Zagreb",
