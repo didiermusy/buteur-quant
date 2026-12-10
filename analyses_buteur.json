@@ -5658,7 +5658,7 @@
         "nom": "Teun Koopmeiners",
         "equipe": "Juventus",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.8,
         "cote_decisif": 1.9,
         "cote_passeur": 2.8,
@@ -5692,7 +5692,7 @@
         "nom": "Francisco Conceicao",
         "equipe": "Juventus",
         "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 3.1,
         "cote_decisif": 2.1,
         "cote_passeur": 3.0,
@@ -5760,7 +5760,7 @@
         "nom": "Javon East",
         "equipe": "Hapoel Be'er Sheva",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 5.5,
         "cote_decisif": 4.0,
         "cote_passeur": 7.5,
@@ -5794,7 +5794,7 @@
         "nom": "Forson Amankwah",
         "equipe": "Hapoel Be'er Sheva",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 6.5,
         "cote_decisif": 4.5,
         "cote_passeur": 6.0,
@@ -5870,7 +5870,7 @@
       "match": "Hapoel Be'er - Juventus",
       "competition": "Ligue Europa",
       "date": "10/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Dusan Vlahovic",
@@ -5899,32 +5899,6 @@
           "Rang": 2
         },
         {
-          "Joueur": "Teun Koopmeiners",
-          "Équipe": "Juventus",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 84.3,
-          "Score Décisif": 91.0,
-          "Cote Buteur": 2.8,
-          "Cote Décisif": 1.9,
-          "Contexte": "📐 CPA • 🔥 OVER — Maître à jouer et spécialiste des coups de pied arrêtés, impact élevé à la passe et en projection.",
-          "Rang": 3
-        },
-        {
-          "Joueur": "Francisco Conceicao",
-          "Équipe": "Juventus",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 78.4,
-          "Score Décisif": 86.3,
-          "Cote Buteur": 3.1,
-          "Cote Décisif": 2.1,
-          "Contexte": "🔥 OVER — Perforateur de couloir très actif dans le dernier tiers, pourvoyeur majeur de caviars.",
-          "Rang": 4
-        },
-        {
           "Joueur": "Timothy Weah",
           "Équipe": "Juventus",
           "Poste": "AD",
@@ -5935,33 +5909,46 @@
           "Cote Buteur": 3.2,
           "Cote Décisif": 2.2,
           "Contexte": "🔥 OVER • 🚀 Super-Sub — Dynamiteur de fin de match ou option percutante sur l'aile droite.",
-          "Rang": 5
+          "Rang": 3
         },
         {
-          "Joueur": "Javon East",
-          "Équipe": "Hapoel Be'er Sheva",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 71.6,
-          "Score Décisif": 69.1,
-          "Cote Buteur": 5.5,
-          "Cote Décisif": 4.0,
-          "Contexte": "🎯 PEN • 🔥 OVER — Principal danger offensif de l'Hapoel, buteur référencé dans cette campagne européenne.",
-          "Rang": 6
+          "Joueur": "Teun Koopmeiners",
+          "Équipe": "Juventus",
+          "Poste": "MOC",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 70.3,
+          "Score Décisif": 79.0,
+          "Cote Buteur": 2.8,
+          "Cote Décisif": 1.9,
+          "Contexte": "📐 CPA • 🔥 OVER — Maître à jouer et spécialiste des coups de pied arrêtés, impact élevé à la passe et en projection.",
+          "Rang": 4
         },
         {
           "Joueur": "Forson Amankwah",
           "Équipe": "Hapoel Be'er Sheva",
           "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 64.3,
-          "Score Décisif": 73.6,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 65.8,
+          "Score Décisif": 75.1,
           "Cote Buteur": 6.5,
           "Cote Décisif": 4.5,
           "Contexte": "📐 CPA • 🔥 OVER — Relais créatif au milieu, capable de trouver la faille dans les transitions rapides.",
-          "Rang": 7
+          "Rang": 5
+        },
+        {
+          "Joueur": "Francisco Conceicao",
+          "Équipe": "Juventus",
+          "Poste": "AD",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 64.4,
+          "Score Décisif": 74.3,
+          "Cote Buteur": 3.1,
+          "Cote Décisif": 2.1,
+          "Contexte": "🔥 OVER — Perforateur de couloir très actif dans le dernier tiers, pourvoyeur majeur de caviars.",
+          "Rang": 6
         },
         {
           "Joueur": "Eylon Almog",
@@ -5974,13 +5961,26 @@
           "Cote Buteur": 7.0,
           "Cote Décisif": 5.0,
           "Contexte": "🔥 OVER — Ailier percutant chargé d'apporter de la largeur et de tenter des incursions solitaires.",
+          "Rang": 7
+        },
+        {
+          "Joueur": "Javon East",
+          "Équipe": "Hapoel Be'er Sheva",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 57.6,
+          "Score Décisif": 57.1,
+          "Cote Buteur": 5.5,
+          "Cote Décisif": 4.0,
+          "Contexte": "🎯 PEN • 🔥 OVER — Principal danger offensif de l'Hapoel, buteur référencé dans cette campagne européenne.",
           "Rang": 8
         }
       ],
-      "source_compo": "Winamax / La Gazzetta dello Sport (Pré-match)",
+      "source_compo": "ESPN Live",
       "heure": "18:45"
     },
-    "maj": "16:58"
+    "maj": "17:48"
   },
   "10/12/2026|Jagiellonia Bialystok - Crystal Palace": {
     "match": "Jagiellonia Bialystok - Crystal Palace",
