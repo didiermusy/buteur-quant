@@ -1,8 +1,11 @@
 import os
+import sys
 import json
 import time
+import subprocess
 import urllib.request
 import urllib.parse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 import moteur_buteur as mb
 
@@ -107,10 +110,11 @@ def _charger_cles_alertes_existantes(histo_path: str) -> set:
     return cles
 
 
-def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes_deja_vues: set):
+def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes_deja_vues: set) -> bool:
     bilan = mb.charger_json_local(bilan_path)
     if not isinstance(bilan, dict):
-        return
+        return False
+    nouvelle_alerte = False
     for sig, item in bilan.items():
         if not isinstance(item, dict) or not sig.startswith(f"{date_str}|"):
             continue
@@ -122,6 +126,7 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
         cle_alerte = f"{item.get('match', '')}|{item.get('joueur', '')}|{tier}"
         if cle_alerte not in alertes_deja_vues:
             alertes_deja_vues.add(cle_alerte)
+            nouvelle_alerte = True
             tier_lbl = "+++ VERT FONCÉ (SIÈGE)" if tier == "+++" else "++ VERT CLAIR (CONTRE-PIED)"
             titre = f"[{tier_lbl}] {item.get('joueur')} • {item.get('match')}"
             preuves = ", ".join((item.get("preuves_initiales") or [])[:3])
@@ -139,13 +144,44 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
                     msg,
                     priorite="urgent" if tier == "+++" else "high",
                 )
+    return nouvelle_alerte
+
+
+def _sync_git_vps():
+    """Synchronise les fichiers JSON et archives avec GitHub depuis le VPS."""
+    try:
+        subprocess.run(["git", "pull", "--rebase", "origin", "main"], cwd=BASE_DIR, timeout=20, check=False)
+        subprocess.run(
+            ["git", "add", "analyses_buteur.json", "live_buteur.json", "cotes_combis_buteur.json", "alertes_radar_histo.json", "bilan_lives.json", "archives/"],
+            cwd=BASE_DIR,
+            timeout=10,
+            check=False,
+        )
+        diff = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=BASE_DIR, timeout=10)
+        if diff.returncode != 0:
+            subprocess.run(["git", "commit", "-m", "chore(vps): sync live radar & bilan"], cwd=BASE_DIR, timeout=15, check=False)
+            subprocess.run(["git", "push", "origin", "main"], cwd=BASE_DIR, timeout=25, check=False)
+    except Exception:
+        pass
+
+
+def _interroger_match_espn(cle_m: str, val_a: dict, dt_cible):
+    match_nom = val_a.get("match", "")
+    comp_nom = val_a.get("competition", "")
+    if not match_nom:
+        return cle_m, None
+    try:
+        verdict = mb.recuperer_compos_espn_auto(match_nom, dt_cible, competition_hint=comp_nom)
+        return cle_m, verdict
+    except Exception:
+        return cle_m, None
 
 
 def executer_cycle_autonome(
     auditer_nouveaux: bool = False,
     persister_disque: bool = False,
     alertes_vues: set = None,
-) -> bool:
+) -> tuple[bool, bool]:
     if alertes_vues is None:
         alertes_vues = set()
 
@@ -159,17 +195,32 @@ def executer_cycle_autonome(
     modif_a = False
     modif_l = False
 
-    for cle_m, val_a in list(tous_a.items()):
-        if not isinstance(val_a, dict) or val_a.get("date") != date_str:
-            continue
-        match_nom = val_a.get("match", "")
-        comp_nom = val_a.get("competition", "")
-        if not match_nom:
-            continue
+    cibles = [
+        (cle_m, val_a)
+        for cle_m, val_a in list(tous_a.items())
+        if isinstance(val_a, dict) and val_a.get("date") == date_str and val_a.get("match")
+    ]
 
-        verdict = mb.recuperer_compos_espn_auto(match_nom, dt_cible, competition_hint=comp_nom)
+    verdicts_par_cle = {}
+    if cibles:
+        nb_workers = min(8, len(cibles))
+        with ThreadPoolExecutor(max_workers=nb_workers) as pool:
+            futurs = {
+                pool.submit(_interroger_match_espn, cle_m, val_a, dt_cible): cle_m
+                for cle_m, val_a in cibles
+            }
+            for fut in as_completed(futurs):
+                cle_m, verdict = fut.result()
+                if verdict:
+                    verdicts_par_cle[cle_m] = verdict
+
+    for cle_m, val_a in cibles:
+        verdict = verdicts_par_cle.get(cle_m)
         if not verdict:
             continue
+
+        match_nom = val_a.get("match", "")
+        comp_nom = val_a.get("competition", "")
 
         if auditer_nouveaux and verdict.get("compos_publiees") and not val_a.get("mode_h60"):
             val_a = mb.appliquer_verdict_compos_sur_analyse(val_a, verdict)
@@ -281,9 +332,9 @@ def executer_cycle_autonome(
         cold_start_silencieux=False,
     )
     _enrichir_delais_bilan(FICHIER_BILAN, tous_l, date_str)
-    _notifier_nouvelles_alertes_telegram(FICHIER_BILAN, date_str, alertes_vues)
+    nouvelle_alerte = _notifier_nouvelles_alertes_telegram(FICHIER_BILAN, date_str, alertes_vues)
 
-    if persister_disque:
+    if persister_disque or nouvelle_alerte:
         _archiver_avant_purge(tous_a, "archive_analyses", date_str)
         _archiver_avant_purge(tous_l, "archive_live", date_str)
         if modif_a:
@@ -291,21 +342,41 @@ def executer_cycle_autonome(
         if modif_l:
             mb.sauver_json_local(FICHIER_LIVE, mb.purger_anciens_matchs(tous_l))
 
-    return matchs_actifs
+    return matchs_actifs, nouvelle_alerte
 
 
 if __name__ == "__main__":
     vues = _charger_cles_alertes_existantes(FICHIER_HISTO)
-    debut_run = time.time()
-    for i in range(25):
-        actif = executer_cycle_autonome(
-            auditer_nouveaux=(i == 0),
-            persister_disque=(i == 0 or i % 5 == 0 or i == 24),
-            alertes_vues=vues,
-        )
-        if not actif and i > 0:
-            break
-        if (time.time() - debut_run) > 205:
-            executer_cycle_autonome(auditer_nouveaux=False, persister_disque=True, alertes_vues=vues)
-            break
-        time.sleep(8)
+    mode_daemon = "--daemon" in sys.argv
+
+    if mode_daemon:
+        dernier_sync_git = 0.0
+        dernier_audit_compos = 0.0
+        while True:
+            maintenant = time.time()
+            auditer = (maintenant - dernier_audit_compos) >= 120.0
+            if auditer:
+                dernier_audit_compos = maintenant
+            actif, alerte = executer_cycle_autonome(
+                auditer_nouveaux=auditer,
+                persister_disque=True,
+                alertes_vues=vues,
+            )
+            if alerte or (maintenant - dernier_sync_git) >= 90.0:
+                _sync_git_vps()
+                dernier_sync_git = time.time()
+            time.sleep(10 if actif else 45)
+    else:
+        debut_run = time.time()
+        for i in range(25):
+            actif, _ = executer_cycle_autonome(
+                auditer_nouveaux=(i == 0),
+                persister_disque=(i == 0 or i % 5 == 0 or i == 24),
+                alertes_vues=vues,
+            )
+            if not actif and i > 0:
+                break
+            if (time.time() - debut_run) > 205:
+                executer_cycle_autonome(auditer_nouveaux=False, persister_disque=True, alertes_vues=vues)
+                break
+            time.sleep(8)
