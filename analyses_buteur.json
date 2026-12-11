@@ -18105,5 +18105,313 @@
       "heure": "21:00"
     },
     "maj": "20:17"
+  },
+  "11/12/2026|Udinese - Frosinone": {
+    "match": "Udinese - Frosinone",
+    "competition": "Serie A",
+    "date": "11/12/2026",
+    "heure": "20:45",
+    "joueurs_bruts": [
+      {
+        "nom": "Nicolò Zaniolo",
+        "equipe": "Udinese",
+        "poste": "BU",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 2.8,
+        "cote_decisif": 1.95,
+        "cote_passeur": 4.5,
+        "notes": {
+          "tirs_surface": 7.8,
+          "xg_90": 7.5,
+          "duel_defensif": 6.2,
+          "minutes_attendues": 8.8,
+          "forme_recente": 7.0,
+          "tirs_cadres_90": 7.6,
+          "creativite_xa": 6.5,
+          "passes_cles": 6.8,
+          "qualite_service": 7.2,
+          "importance_match": 8.5,
+          "historique_adversaire": 7.0,
+          "momentum_equipe": 6.0
+        },
+        "flags": {
+          "penalty_taker": true,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Seule pointe disponible en l'absence de Davis, chargé de porter l'attaque friulane."
+      },
+      {
+        "nom": "Sandi Lovric",
+        "equipe": "Udinese",
+        "poste": "MOC",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 4.2,
+        "cote_decisif": 2.6,
+        "cote_passeur": 3.4,
+        "notes": {
+          "tirs_surface": 6.0,
+          "xg_90": 6.2,
+          "duel_defensif": 7.0,
+          "minutes_attendues": 8.5,
+          "forme_recente": 7.2,
+          "tirs_cadres_90": 6.5,
+          "creativite_xa": 7.8,
+          "passes_cles": 7.9,
+          "qualite_service": 8.1,
+          "importance_match": 8.0,
+          "historique_adversaire": 7.2,
+          "momentum_equipe": 6.0
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": true,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Créateur principal aligné en soutien, fort sur les phases arrêtées et la dernière passe."
+      },
+      {
+        "nom": "Jurgen Ekkelenkamp",
+        "equipe": "Udinese",
+        "poste": "MOC",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 3.9,
+        "cote_decisif": 2.5,
+        "cote_passeur": 3.6,
+        "notes": {
+          "tirs_surface": 6.8,
+          "xg_90": 6.7,
+          "duel_defensif": 6.5,
+          "minutes_attendues": 8.2,
+          "forme_recente": 7.1,
+          "tirs_cadres_90": 6.6,
+          "creativite_xa": 7.2,
+          "passes_cles": 7.3,
+          "qualite_service": 7.5,
+          "importance_match": 8.0,
+          "historique_adversaire": 7.0,
+          "momentum_equipe": 6.0
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": true,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Milieu offensif box-to-box capable de se projeter dans la surface adverse."
+      },
+      {
+        "nom": "Hassane Kamara",
+        "equipe": "Udinese",
+        "poste": "AG",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 5.5,
+        "cote_decisif": 3.4,
+        "cote_passeur": 4.1,
+        "notes": {
+          "tirs_surface": 4.5,
+          "xg_90": 5.0,
+          "duel_defensif": 7.5,
+          "minutes_attendues": 8.8,
+          "forme_recente": 7.0,
+          "tirs_cadres_90": 4.2,
+          "creativite_xa": 7.1,
+          "passes_cles": 6.9,
+          "qualite_service": 7.4,
+          "importance_match": 8.0,
+          "historique_adversaire": 7.1,
+          "momentum_equipe": 6.0
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Piston gauche très actif impliqué dans les transitions offensives."
+      },
+      {
+        "nom": "Lubomir Bobcek",
+        "equipe": "Frosinone",
+        "poste": "BU",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 3.1,
+        "cote_decisif": 2.1,
+        "cote_passeur": 4.8,
+        "notes": {
+          "tirs_surface": 8.2,
+          "xg_90": 8.0,
+          "duel_defensif": 5.5,
+          "minutes_attendues": 8.0,
+          "forme_recente": 8.2,
+          "tirs_cadres_90": 8.0,
+          "creativite_xa": 6.2,
+          "passes_cles": 6.0,
+          "qualite_service": 7.0,
+          "importance_match": 8.2,
+          "historique_adversaire": 7.5,
+          "momentum_equipe": 8.9
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": true,
+          "gardien_adverse_fragile": true,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "À la tête d'une attaque de Frosinone ultra-prolifique (32 buts), face à la fébrile défense d'Udinese."
+      },
+      {
+        "nom": "Alessio Zerbin",
+        "equipe": "Frosinone",
+        "poste": "AG",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 3.6,
+        "cote_decisif": 2.3,
+        "cote_passeur": 3.2,
+        "notes": {
+          "tirs_surface": 7.5,
+          "xg_90": 7.2,
+          "duel_defensif": 6.0,
+          "minutes_attendues": 8.5,
+          "forme_recente": 8.8,
+          "tirs_cadres_90": 7.4,
+          "creativite_xa": 8.2,
+          "passes_cles": 8.0,
+          "qualite_service": 8.3,
+          "importance_match": 8.5,
+          "historique_adversaire": 7.8,
+          "momentum_equipe": 9.0
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": true,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": true,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "En grande forme (buteur et passeur décisif récemment), danger permanent sur l'aile."
+      }
+    ],
+    "contexte_match": {
+      "match_ouvert_over": true,
+      "match_ferme_under": false,
+      "domicile_favori": false,
+      "arbitre_strict_penalties": false,
+      "meteo_difficile": false
+    },
+    "resultat": {
+      "match": "Udinese - Frosinone",
+      "competition": "Serie A",
+      "date": "11/12/2026",
+      "mode_h60": false,
+      "classement_complet": [
+        {
+          "Joueur": "Lubomir Bobcek",
+          "Équipe": "Frosinone",
+          "Poste": "BU",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 83.8,
+          "Score Décisif": 77.7,
+          "Cote Buteur": 3.1,
+          "Cote Décisif": 2.1,
+          "Contexte": "🔥 OVER — À la tête d'une attaque de Frosinone ultra-prolifique (32 buts), face à la fébrile défense d'Udinese.",
+          "Rang": 1
+        },
+        {
+          "Joueur": "Nicolò Zaniolo",
+          "Équipe": "Udinese",
+          "Poste": "BU",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 80.9,
+          "Score Décisif": 78.5,
+          "Cote Buteur": 2.8,
+          "Cote Décisif": 1.95,
+          "Contexte": "🎯 PEN • 🔥 OVER — Seule pointe disponible en l'absence de Davis, chargé de porter l'attaque friulane.",
+          "Rang": 2
+        },
+        {
+          "Joueur": "Alessio Zerbin",
+          "Équipe": "Frosinone",
+          "Poste": "AG",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 80.6,
+          "Score Décisif": 88.9,
+          "Cote Buteur": 3.6,
+          "Cote Décisif": 2.3,
+          "Contexte": "📐 CPA • 🔥 OVER — En grande forme (buteur et passeur décisif récemment), danger permanent sur l'aile.",
+          "Rang": 3
+        },
+        {
+          "Joueur": "Jurgen Ekkelenkamp",
+          "Équipe": "Udinese",
+          "Poste": "MOC",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 72.5,
+          "Score Décisif": 75.0,
+          "Cote Buteur": 3.9,
+          "Cote Décisif": 2.5,
+          "Contexte": "🔥 OVER — Milieu offensif box-to-box capable de se projeter dans la surface adverse.",
+          "Rang": 4
+        },
+        {
+          "Joueur": "Sandi Lovric",
+          "Équipe": "Udinese",
+          "Poste": "MOC",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 69.3,
+          "Score Décisif": 80.2,
+          "Cote Buteur": 4.2,
+          "Cote Décisif": 2.6,
+          "Contexte": "📐 CPA • 🔥 OVER — Créateur principal aligné en soutien, fort sur les phases arrêtées et la dernière passe.",
+          "Rang": 5
+        },
+        {
+          "Joueur": "Hassane Kamara",
+          "Équipe": "Udinese",
+          "Poste": "AG",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 61.5,
+          "Score Décisif": 71.7,
+          "Cote Buteur": 5.5,
+          "Cote Décisif": 3.4,
+          "Contexte": "🔥 OVER — Piston gauche très actif impliqué dans les transitions offensives.",
+          "Rang": 6
+        }
+      ],
+      "source_compo": "Sky Sport / La Gazzetta dello Sport (Probables)",
+      "heure": "20:45"
+    },
+    "maj": "11:53"
   }
 }
