@@ -1,39 +1,297 @@
+import os
+import json
+import time
+import urllib.request
+import urllib.parse
+from datetime import datetime
+import moteur_buteur as mb
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+FICHIER_ANALYSES = os.path.join(BASE_DIR, "analyses_buteur.json")
+FICHIER_LIVE = os.path.join(BASE_DIR, "live_buteur.json")
+FICHIER_HISTO = os.path.join(BASE_DIR, "alertes_radar_histo.json")
+FICHIER_BILAN = os.path.join(BASE_DIR, "bilan_lives.json")
+DOSSIER_ARCHIVES = os.path.join(BASE_DIR, "archives")
+
+TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
+
+
+def _envoyer_telegram_rapide(titre: str, message: str) -> bool:
+    if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
+        return False
+    try:
+        texte = f"🚨 <b>{titre}</b>\n{message}"
+        url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
+        payload = urllib.parse.urlencode({
+            "chat_id": TELEGRAM_CHAT_ID,
+            "text": texte,
+            "parse_mode": "HTML",
+            "disable_web_page_preview": "true",
+        }).encode("utf-8")
+        req = urllib.request.Request(url, data=payload, method="POST")
+        with urllib.request.urlopen(req, timeout=6):
+            return True
+    except Exception:
+        return False
+
+
+def _archiver_avant_purge(donnees: dict, prefixe: str, date_aujourdhui_str: str):
+    """Sauvegarde les matchs des jours précédents dans archives/ avant la purge."""
+    if not isinstance(donnees, dict) or not donnees:
+        return
+    par_mois = {}
+    for cle, val in donnees.items():
+        if not isinstance(val, dict):
+            continue
+        d_match = str(val.get("date") or "").strip()
+        if d_match and d_match != date_aujourdhui_str:
+            parties = d_match.split("/")
+            cle_mois = f"{parties[2]}-{parties[1]}" if len(parties) == 3 else "divers"
+            par_mois.setdefault(cle_mois, {})[cle] = val
+
+    if not par_mois:
+        return
+    os.makedirs(DOSSIER_ARCHIVES, exist_ok=True)
+    for cle_mois, bloc in par_mois.items():
+        chemin_arch = os.path.join(DOSSIER_ARCHIVES, f"{prefixe}_{cle_mois}.json")
+        existant = mb.charger_json_local(chemin_arch)
+        if not isinstance(existant, dict):
+            existant = {}
+        existant.update(bloc)
+        mb.sauver_json_local(chemin_arch, existant)
+
+
+def _enrichir_delais_bilan(bilan_path: str, tous_live: dict, date_str: str):
+    """Calcule le délai réel (en secondes et minutes) entre l'alerte et l'issue du match."""
+    bilan = mb.charger_json_local(bilan_path)
+    if not isinstance(bilan, dict) or not bilan:
+        return
+    modifie = False
+    maintenant_ts = time.time()
+
+    for sig, item in bilan.items():
+        if not isinstance(item, dict) or not sig.startswith(f"{date_str}|"):
+            continue
+        ts_debut = float(item.get("ts_debut") or 0.0)
+        statut = str(item.get("statut") or "EN_COURS")
+        m_key = f"{date_str}|{item.get('match', '')}"
+        lv = tous_live.get(m_key, {})
+
+        if statut in ("GAGNE", "PERDU") and ts_debut > 0 and not item.get("ts_resolution"):
+            ts_res = float(lv.get("ts_termine") or maintenant_ts) if statut == "PERDU" else maintenant_ts
+            delai_sec = max(0, int(ts_res - ts_debut))
+            item["ts_resolution"] = ts_res
+            item["delai_sec"] = delai_sec
+            item["delai_min"] = round(delai_sec / 60.0, 1)
+            item["minute_resolution"] = int(lv.get("minute") or item.get("minute_alerte", 0))
+            item["score_resolution"] = f"{lv.get('score_dom', 0)} - {lv.get('score_ext', 0)}" if lv else ""
+            modifie = True
+
+    if modifie:
+        mb.sauver_json_local(bilan_path, bilan)
+
+
 def _charger_cles_alertes_existantes(histo_path: str) -> set:
     cles = set()
     data = mb.charger_json_local(histo_path)
-    items = data if isinstance(data, list) else (data.get("alertes") if isinstance(data, dict) else [])
+    items = data.values() if isinstance(data, dict) else (data if isinstance(data, list) else [])
     for it in (items or []):
         if isinstance(it, dict):
             m_nom = str(it.get("match") or "")
             j_nom = str(it.get("joueur") or "")
-            cons = str(it.get("conseil") or it.get("niveau") or "")
-            if m_nom or j_nom or cons:
+            cons = str(it.get("tier_initial") or it.get("radar_tier") or it.get("conseil") or "")
+            if m_nom or j_nom:
                 cles.add(f"{m_nom}|{j_nom}|{cons}")
     return cles
 
 
-def _notifier_nouvelles_alertes(tous_live: dict, alertes_deja_vues: set, ntfy_topic: str):
-    if not ntfy_topic:
+def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes_deja_vues: set):
+    bilan = mb.charger_json_local(bilan_path)
+    if not isinstance(bilan, dict):
         return
-    for _, lv in (tous_live or {}).items():
-        if lv.get("termine"):
+    for sig, item in bilan.items():
+        if not isinstance(item, dict) or not sig.startswith(f"{date_str}|"):
             continue
-        match_nom = lv.get("match", "")
-        min_l = lv.get("minute", 0)
-        score_str = f"{lv.get('score_dom', 0)}-{lv.get('score_ext', 0)}"
-        for j in lv.get("classement_live", []):
-            if j.get("Remplacé"):
+        if item.get("statut") != "EN_COURS":
+            continue
+        tier = str(item.get("tier_initial") or item.get("radar_tier") or "")
+        if tier not in ("+++", "++"):
+            continue
+        cle_alerte = f"{item.get('match', '')}|{item.get('joueur', '')}|{tier}"
+        if cle_alerte not in alertes_deja_vues:
+            alertes_deja_vues.add(cle_alerte)
+            tier_lbl = "+++ VERT FONCÉ (SIÈGE)" if tier == "+++" else "++ VERT CLAIR (CONTRE-PIED)"
+            titre = f"[{tier_lbl}] {item.get('joueur')} • {item.get('match')}"
+            preuves = ", ".join((item.get("preuves_initiales") or [])[:3])
+            msg = (
+                f"{item.get('marche_initial', '🎯 BUTEUR')} | Score {item.get('score_live_initial', 0)}/100 | "
+                f"Cote ~{float(item.get('cote_alerte', 0.0)):.2f}\n"
+                f"Min {item.get('minute_alerte', 0)}' ({item.get('score_match_alerte', '0 - 0')}) • {item.get('competition', '')}\n"
+                f"Preuves : {preuves}"
+            )
+            envoye_tg = _envoyer_telegram_rapide(titre, msg)
+            if not envoye_tg and NTFY_TOPIC:
+                mb.envoyer_notification_android_ntfy(
+                    NTFY_TOPIC,
+                    titre,
+                    msg,
+                    priorite="urgent" if tier == "+++" else "high",
+                )
+
+
+def executer_cycle_autonome(
+    auditer_nouveaux: bool = False,
+    persister_disque: bool = False,
+    alertes_vues: set = None,
+) -> bool:
+    if alertes_vues is None:
+        alertes_vues = set()
+
+    dt_now = mb.maintenant_fr()
+    date_str = dt_now.strftime("%d/%m/%Y")
+    dt_cible = dt_now.date()
+
+    tous_a = mb.charger_json_local(FICHIER_ANALYSES)
+    tous_l = mb.charger_json_local(FICHIER_LIVE)
+    matchs_actifs = False
+    modif_a = False
+    modif_l = False
+
+    for cle_m, val_a in list(tous_a.items()):
+        if not isinstance(val_a, dict) or val_a.get("date") != date_str:
+            continue
+        match_nom = val_a.get("match", "")
+        comp_nom = val_a.get("competition", "")
+        if not match_nom:
+            continue
+
+        verdict = mb.recuperer_compos_espn_auto(match_nom, dt_cible, competition_hint=comp_nom)
+        if not verdict:
+            continue
+
+        if auditer_nouveaux and verdict.get("compos_publiees") and not val_a.get("mode_h60"):
+            val_a = mb.appliquer_verdict_compos_sur_analyse(val_a, verdict)
+            tous_a[cle_m] = val_a
+            modif_a = True
+
+        if not verdict.get("live_events") and not verdict.get("termine"):
+            continue
+
+        if not verdict.get("termine"):
+            matchs_actifs = True
+
+        m_key = f"{date_str}|{match_nom}"
+        ancien_lv = tous_l.get(m_key, {})
+        anciens_j = {j.get("Joueur"): j for j in ancien_lv.get("classement_live", []) if isinstance(j, dict)}
+        stats_espn = verdict.get("stats_joueurs_live") or {}
+        min_live = int(verdict.get("minute_live") or 0)
+        sd = int(verdict.get("score_dom") or 0)
+        se = int(verdict.get("score_ext") or 0)
+        faits = str(verdict.get("faits_match") or "")
+        ctx = val_a.get("contexte_match") or {}
+        est_over = bool(ctx.get("match_ouvert_over", False))
+
+        classement_pm = (val_a.get("resultat") or {}).get("classement_complet", [])
+        classement_live = []
+        maintenant_ts = time.time()
+
+        for row in classement_pm:
+            nom_j = row.get("Joueur", "")
+            if not nom_j:
                 continue
-            cons = str(j.get("Conseil Live") or "")
-            if cons.startswith("[+++]") or cons.startswith("[++]"):
-                cle_alerte = f"{match_nom}|{j.get('Joueur')}|{cons}"
-                if cle_alerte not in alertes_deja_vues:
-                    alertes_deja_vues.add(cle_alerte)
-                    _envoyer_ntfy_rapide(
-                        topic=ntfy_topic,
-                        titre=f"LIVE BUTEUR ({min_l}') • {match_nom}",
-                        message=f"{j.get('Joueur')} ({score_str}) -> {cons} | Score {j.get('Score Live')}",
-                    )
+            prev_j = anciens_j.get(nom_j, {})
+            st_j = {}
+            for k_espn, v_espn in stats_espn.items():
+                if mb.meme_joueur(nom_j, k_espn):
+                    st_j = v_espn
+                    break
+
+            buts = int(st_j.get("buts", prev_j.get("Buts Live", 0)))
+            passes = int(st_j.get("passes_d", prev_j.get("Passes D Live", 0)))
+            tirs_cad = int(st_j.get("tirs_cadres", prev_j.get("Tirs Cadrés", 0)))
+            tirs_tot = int(st_j.get("tirs_totaux", prev_j.get("Tirs Totaux", 0)))
+            jaunes = int(st_j.get("cartons_jaunes", prev_j.get("Cartons Jaunes", 0)))
+            remplace = bool(st_j.get("remplace", prev_j.get("Remplacé", False)))
+
+            prev_tirs = int(prev_j.get("Tirs Totaux", 0))
+            ts_dernier_tir = float(prev_j.get("Ts Dernier Tir") or 0.0)
+            if tirs_tot > prev_tirs:
+                ts_dernier_tir = maintenant_ts
+
+            sc_pm = float(row.get("Score Buteur", 70.0))
+            bonus_live = (tirs_cad * 4.5) + (tirs_tot * 1.5) + (passes * 2.0)
+            if (maintenant_ts - ts_dernier_tir) <= mb.DUREE_TIR_SIEGE_SEC and ts_dernier_tir > 0:
+                bonus_live += 4.0
+            sc_live = round(max(1.0, min(99.5, sc_pm + bonus_live)), 1)
+
+            j_live = {
+                "Joueur": nom_j,
+                "Équipe": row.get("Équipe", ""),
+                "Poste": row.get("Poste", ""),
+                "Contexte": row.get("Contexte", ""),
+                "Score Pré-Match": sc_pm,
+                "Score Live": sc_live,
+                "Cote Buteur": float(row.get("Cote Buteur") or 0.0),
+                "Cote Buteur Live": float(row.get("Cote Buteur") or 0.0),
+                "Buts Live": buts,
+                "Passes D Live": passes,
+                "Tirs Cadrés": tirs_cad,
+                "Tirs Totaux": tirs_tot,
+                "Cartons Jaunes": jaunes,
+                "Remplacé": remplace,
+                "Ts Dernier Tir": ts_dernier_tir,
+                "Delta Tirs 10m": 1 if tirs_tot > prev_tirs else 0,
+                "Match Ouvert": est_over,
+                "Penalty Taker": "PEN" in str(row.get("Contexte", "")),
+            }
+            tier_c, _, marche_c = mb.evaluer_2_radars_live(j_live, min_live, sd, se, faits, match_nom)
+            j_live["Conseil Live"] = f"[{tier_c}] {marche_c}" if tier_c else ""
+            classement_live.append(j_live)
+
+        classement_live.sort(key=lambda x: x.get("Score Live", 0.0), reverse=True)
+        est_termine = bool(verdict.get("termine", False))
+        ts_termine = float(ancien_lv.get("ts_termine") or 0.0)
+        if est_termine and ts_termine == 0.0:
+            ts_termine = maintenant_ts
+
+        tous_l[m_key] = {
+            "date": date_str,
+            "competition": comp_nom,
+            "match": match_nom,
+            "minute": min_live,
+            "score_dom": sd,
+            "score_ext": se,
+            "faits_match": faits,
+            "buteurs_live": verdict.get("buteurs_live_liste") or [],
+            "termine": est_termine,
+            "ts_termine": ts_termine,
+            "maj_live": dt_now.strftime("%H:%M:%S"),
+            "classement_live": classement_live,
+        }
+        modif_l = True
+
+    mb.synchroniser_radars_et_bilan(
+        tous_live=tous_l,
+        date_str=date_str,
+        histo_path=FICHIER_HISTO,
+        bilan_path=FICHIER_BILAN,
+        ntfy_topic="",
+        cold_start_silencieux=False,
+    )
+    _enrichir_delais_bilan(FICHIER_BILAN, tous_l, date_str)
+    _notifier_nouvelles_alertes_telegram(FICHIER_BILAN, date_str, alertes_vues)
+
+    if persister_disque:
+        _archiver_avant_purge(tous_a, "archive_analyses", date_str)
+        _archiver_avant_purge(tous_l, "archive_live", date_str)
+        if modif_a:
+            mb.sauver_json_local(FICHIER_ANALYSES, mb.purger_anciens_matchs(tous_a))
+        if modif_l:
+            mb.sauver_json_local(FICHIER_LIVE, mb.purger_anciens_matchs(tous_l))
+
+    return matchs_actifs
 
 
 if __name__ == "__main__":
