@@ -21097,7 +21097,7 @@
         "nom": "Raphinha",
         "equipe": "FC Barcelona",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 1.65,
         "cote_decisif": 1.25,
         "cote_passeur": 1.95,
@@ -21165,7 +21165,7 @@
         "nom": "Fermín López",
         "equipe": "FC Barcelona",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.1,
         "cote_decisif": 1.55,
         "cote_passeur": 2.4,
@@ -21199,7 +21199,7 @@
         "nom": "Dani Olmo",
         "equipe": "FC Barcelona",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 2.2,
         "cote_decisif": 1.6,
         "cote_passeur": 2.2,
@@ -21267,7 +21267,7 @@
         "nom": "Adrián Niño",
         "equipe": "Málaga",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 4.5,
         "cote_decisif": 3.2,
         "cote_passeur": 6.0,
@@ -21377,7 +21377,7 @@
       "match": "Málaga - Barcelona",
       "competition": "La Liga",
       "date": "12/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Robert Lewandowski",
@@ -21396,27 +21396,14 @@
           "Joueur": "Raphinha",
           "Équipe": "FC Barcelona",
           "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 93.7,
-          "Score Décisif": 97.6,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 95.2,
+          "Score Décisif": 99.1,
           "Cote Buteur": 1.65,
           "Cote Décisif": 1.25,
           "Contexte": "📐 CPA • 🔥 OVER — Meilleur Buteur de Liga en feu face à la lanterne rouge perméable.",
           "Rang": 2
-        },
-        {
-          "Joueur": "Fermín López",
-          "Équipe": "FC Barcelona",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 87.1,
-          "Score Décisif": 87.2,
-          "Cote Buteur": 2.1,
-          "Cote Décisif": 1.55,
-          "Contexte": "🔥 OVER — Très influent au cœur du jeu et prolifique dans les transitions offensives.",
-          "Rang": 3
         },
         {
           "Joueur": "Ferran Torres",
@@ -21429,32 +21416,45 @@
           "Cote Buteur": 1.9,
           "Cote Décisif": 1.45,
           "Contexte": "🔥 OVER — Option offensive majeure sur l'aile pour dynamiter la défense andalouse.",
-          "Rang": 4
+          "Rang": 3
         },
         {
           "Joueur": "Dani Olmo",
           "Équipe": "FC Barcelona",
           "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 84.8,
-          "Score Décisif": 88.3,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 86.3,
+          "Score Décisif": 89.8,
           "Cote Buteur": 2.2,
           "Cote Décisif": 1.6,
           "Contexte": "🔥 OVER — Maestro technique capable de débloquer les blocs bas par la passe ou la frappe.",
-          "Rang": 5
+          "Rang": 4
         },
         {
           "Joueur": "Adrián Niño",
           "Équipe": "Málaga",
           "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 72.7,
-          "Score Décisif": 71.6,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 74.2,
+          "Score Décisif": 73.1,
           "Cote Buteur": 4.5,
           "Cote Décisif": 3.2,
           "Contexte": "🎯 PEN • 🔥 OVER — Meilleur buteur de Malaga, esseulé face à la solide machine barcelonaise.",
+          "Rang": 5
+        },
+        {
+          "Joueur": "Fermín López",
+          "Équipe": "FC Barcelona",
+          "Poste": "MOC",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 73.1,
+          "Score Décisif": 75.2,
+          "Cote Buteur": 2.1,
+          "Cote Décisif": 1.55,
+          "Contexte": "🔥 OVER — Très influent au cœur du jeu et prolifique dans les transitions offensives.",
           "Rang": 6
         },
         {
@@ -21484,10 +21484,10 @@
           "Rang": 8
         }
       ],
-      "source_compo": "Winamax / Betclic / La Liga (Pré-match)",
+      "source_compo": "ESPN Live",
       "heure": "18:30"
     },
-    "maj": "09:27"
+    "maj": "18:38"
   },
   "12/12/2026|Borussia Mönchengladbach - Eintracht Frankfurt": {
     "match": "Borussia Mönchengladbach - Eintracht Frankfurt",
