@@ -343,5 +343,34 @@
     "buts_finaux": 0,
     "passes_finales": 0,
     "remplace": false
+  },
+  "12/12/2026|Borussia Mönchengladbach - Eintracht Frankfurt|Jonathan Burkardt": {
+    "sig": "12/12/2026|Borussia Mönchengladbach - Eintracht Frankfurt|Jonathan Burkardt",
+    "date": "12/12/2026",
+    "competition": "Bundesliga",
+    "match": "Borussia Mönchengladbach - Eintracht Frankfurt",
+    "joueur": "Jonathan Burkardt",
+    "equipe": "Eintracht Frankfurt",
+    "radar_tier": "+++",
+    "tier_initial": "+++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 1 tir cadré / 3 tirs",
+      "⚖️ Score serré (1-1)",
+      "🔥 Match Ouvert (Over)",
+      "🎯 Tireur Penalty N°1"
+    ],
+    "score_live_initial": 98.4,
+    "score_pm": 93.6,
+    "cote_alerte": 3.08,
+    "minute_alerte": 46,
+    "score_match_alerte": "1 - 1",
+    "ts_debut": 1797100558.3961263,
+    "heure_debut": "19:35",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": false
   }
 }
