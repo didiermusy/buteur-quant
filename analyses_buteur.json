@@ -19202,7 +19202,7 @@
         "nom": "Sven Michel",
         "equipe": "SC Paderborn 07",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.9,
         "cote_decisif": 2.0,
         "cote_passeur": 4.2,
@@ -19304,7 +19304,7 @@
         "nom": "Luca Schnellbacher",
         "equipe": "SV Elversberg",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 3.1,
         "cote_decisif": 2.1,
         "cote_passeur": 4.8,
@@ -19448,7 +19448,7 @@
       "match": "SC Paderborn 07 - SV Elversberg",
       "competition": "Bundesliga",
       "date": "12/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Filip Bilbija",
@@ -19464,19 +19464,6 @@
           "Rang": 1
         },
         {
-          "Joueur": "Luca Schnellbacher",
-          "Équipe": "SV Elversberg",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 83.6,
-          "Score Décisif": 80.9,
-          "Cote Buteur": 3.1,
-          "Cote Décisif": 2.1,
-          "Contexte": "🎯 PEN • 🔥 OVER — Finisseur clinique et principal point d'appui de l'attaque d'Elversberg.",
-          "Rang": 2
-        },
-        {
           "Joueur": "Luigi Zeitz",
           "Équipe": "SC Paderborn 07",
           "Poste": "MOC",
@@ -19487,20 +19474,7 @@
           "Cote Buteur": 3.4,
           "Cote Décisif": 2.2,
           "Contexte": "📐 CPA • 🔥 OVER — Maître à jouer et principal pourvoyeur de passes clés sur phases de transition.",
-          "Rang": 3
-        },
-        {
-          "Joueur": "Sven Michel",
-          "Équipe": "SC Paderborn 07",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 79.7,
-          "Score Décisif": 78.8,
-          "Cote Buteur": 2.9,
-          "Cote Décisif": 2.0,
-          "Contexte": "🔥 OVER — Attaquant expérimenté très remuant dans la surface adverse.",
-          "Rang": 4
+          "Rang": 2
         },
         {
           "Joueur": "fisnik Asllani",
@@ -19513,7 +19487,7 @@
           "Cote Buteur": 3.5,
           "Cote Décisif": 2.3,
           "Contexte": "🔥 OVER — Ailier très dynamique doté d'une excellente frappe de loin.",
-          "Rang": 5
+          "Rang": 3
         },
         {
           "Joueur": "Mohammad Mahmoud",
@@ -19526,7 +19500,7 @@
           "Cote Buteur": 3.8,
           "Cote Décisif": 2.5,
           "Contexte": "📐 CPA • 🔥 OVER — Plaque tournante offensive capable de déstabiliser les blocs compacts.",
-          "Rang": 6
+          "Rang": 4
         },
         {
           "Joueur": "Paul Stock",
@@ -19539,7 +19513,7 @@
           "Cote Buteur": 4.0,
           "Cote Décisif": 2.6,
           "Contexte": "🔥 OVER — Perroquet offensif percutant sur l'aile gauche, gros volume de courses.",
-          "Rang": 7
+          "Rang": 5
         },
         {
           "Joueur": "Aaron Zehnter",
@@ -19552,7 +19526,7 @@
           "Cote Buteur": 4.2,
           "Cote Décisif": 2.7,
           "Contexte": "📐 CPA • 🔥 OVER — Excellente qualité de centre et danger constant sur coups de pied arrêtés.",
-          "Rang": 8
+          "Rang": 6
         },
         {
           "Joueur": "Kiliann Sildillia",
@@ -19565,13 +19539,39 @@
           "Cote Buteur": 4.5,
           "Cote Décisif": 2.9,
           "Contexte": "🔥 OVER — Apporte le danger par ses montées tranchantes sur le couloir droit.",
+          "Rang": 7
+        },
+        {
+          "Joueur": "Luca Schnellbacher",
+          "Équipe": "SV Elversberg",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 69.6,
+          "Score Décisif": 68.9,
+          "Cote Buteur": 3.1,
+          "Cote Décisif": 2.1,
+          "Contexte": "🎯 PEN • 🔥 OVER — Finisseur clinique et principal point d'appui de l'attaque d'Elversberg.",
+          "Rang": 8
+        },
+        {
+          "Joueur": "Sven Michel",
+          "Équipe": "SC Paderborn 07",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 65.7,
+          "Score Décisif": 66.8,
+          "Cote Buteur": 2.9,
+          "Cote Décisif": 2.0,
+          "Contexte": "🔥 OVER — Attaquant expérimenté très remuant dans la surface adverse.",
           "Rang": 9
         }
       ],
-      "source_compo": "WhoScored / DFB Datencenter (Pré-match)",
+      "source_compo": "ESPN Live",
       "heure": "15:30"
     },
-    "maj": "08:58"
+    "maj": "14:39"
   },
   "12/12/2026|VfB Stuttgart - 1. FC Union Berlin": {
     "match": "VfB Stuttgart - 1. FC Union Berlin",
