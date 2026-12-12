@@ -226,5 +226,33 @@
     "buts_finaux": 0,
     "passes_finales": 0,
     "remplace": false
+  },
+  "12/12/2026|FC Cologne - RB Leipzig|Antonio Nusa": {
+    "sig": "12/12/2026|FC Cologne - RB Leipzig|Antonio Nusa",
+    "date": "12/12/2026",
+    "competition": "Bundesliga",
+    "match": "FC Cologne - RB Leipzig",
+    "joueur": "Antonio Nusa",
+    "equipe": "RB Leipzig",
+    "radar_tier": "++",
+    "tier_initial": "++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 1 tir cadré / 2 tirs",
+      "🔥 Favori mené au score (3-1) — Cote remontée",
+      "🔥 Match Ouvert (Over)"
+    ],
+    "score_live_initial": 86.7,
+    "score_pm": 82.9,
+    "cote_alerte": 4.02,
+    "minute_alerte": 57,
+    "score_match_alerte": "3 - 1",
+    "ts_debut": 1797090351.4350355,
+    "heure_debut": "16:45",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": false
   }
 }
