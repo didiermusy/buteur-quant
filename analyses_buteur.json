@@ -23144,5 +23144,313 @@
       "heure": "15:00"
     },
     "maj": "13:15"
+  },
+  "13/12/2026|Stade Rennais - AS Monaco": {
+    "match": "Stade Rennais - AS Monaco",
+    "competition": "Ligue 1",
+    "date": "13/12/2026",
+    "heure": "17:15",
+    "joueurs_bruts": [
+      {
+        "nom": "Estéban Lepaul",
+        "equipe": "Stade Rennais",
+        "poste": "BU",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 2.1,
+        "cote_decisif": 1.55,
+        "cote_passeur": 3.8,
+        "notes": {
+          "tirs_surface": 8.9,
+          "xg_90": 8.8,
+          "duel_defensif": 6.5,
+          "minutes_attendues": 9.0,
+          "forme_recente": 9.5,
+          "tirs_cadres_90": 9.0,
+          "creativite_xa": 6.2,
+          "passes_cles": 6.0,
+          "qualite_service": 8.2,
+          "importance_match": 8.8,
+          "historique_adversaire": 7.5,
+          "momentum_equipe": 8.6
+        },
+        "flags": {
+          "penalty_taker": true,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": true,
+          "jeu_aerien_fort": true,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Meilleur buteur de Ligue 1, en feu et ultra-efficace dans la surface."
+      },
+      {
+        "nom": "Matthis Abline",
+        "equipe": "AS Monaco",
+        "poste": "BU",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 2.75,
+        "cote_decisif": 2.05,
+        "cote_passeur": 4.5,
+        "notes": {
+          "tirs_surface": 8.1,
+          "xg_90": 7.9,
+          "duel_defensif": 6.8,
+          "minutes_attendues": 8.5,
+          "forme_recente": 8.2,
+          "tirs_cadres_90": 8.0,
+          "creativite_xa": 6.5,
+          "passes_cles": 6.3,
+          "qualite_service": 7.8,
+          "importance_match": 8.5,
+          "historique_adversaire": 8.0,
+          "momentum_equipe": 8.2
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": true,
+          "retour_blessure": false
+        },
+        "justification_courte": "Ancien Rennais en forme, très tranchant dans les transitions rapides."
+      },
+      {
+        "nom": "Ludovic Blas",
+        "equipe": "Stade Rennais",
+        "poste": "MOC",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 3.4,
+        "cote_decisif": 2.2,
+        "cote_passeur": 3.1,
+        "notes": {
+          "tirs_surface": 7.2,
+          "xg_90": 7.1,
+          "duel_defensif": 7.0,
+          "minutes_attendues": 9.0,
+          "forme_recente": 8.0,
+          "tirs_cadres_90": 7.4,
+          "creativite_xa": 8.4,
+          "passes_cles": 8.6,
+          "qualite_service": 8.8,
+          "importance_match": 8.4,
+          "historique_adversaire": 7.8,
+          "momentum_equipe": 8.4
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": true,
+          "super_sub": false,
+          "domicile_favori": true,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Maestro technique et principal pourvoyeur de passes clés et CPA."
+      },
+      {
+        "nom": "Aleksandr Golovin",
+        "equipe": "AS Monaco",
+        "poste": "MOC",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 3.6,
+        "cote_decisif": 2.3,
+        "cote_passeur": 3.2,
+        "notes": {
+          "tirs_surface": 7.0,
+          "xg_90": 6.8,
+          "duel_defensif": 7.2,
+          "minutes_attendues": 8.5,
+          "forme_recente": 8.1,
+          "tirs_cadres_90": 7.1,
+          "creativite_xa": 8.6,
+          "passes_cles": 8.8,
+          "qualite_service": 9.0,
+          "importance_match": 8.6,
+          "historique_adversaire": 8.2,
+          "momentum_equipe": 8.2
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": true,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": true,
+          "retour_blessure": false
+        },
+        "justification_courte": "Créateur numéro un monégasque, danger permanent sur frappes de loin et passes."
+      },
+      {
+        "nom": "Adrien Thomasson",
+        "equipe": "Stade Rennais",
+        "poste": "MOC",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 4.1,
+        "cote_decisif": 2.7,
+        "cote_passeur": 3.6,
+        "notes": {
+          "tirs_surface": 6.8,
+          "xg_90": 6.5,
+          "duel_defensif": 8.0,
+          "minutes_attendues": 8.5,
+          "forme_recente": 7.9,
+          "tirs_cadres_90": 6.7,
+          "creativite_xa": 7.5,
+          "passes_cles": 7.8,
+          "qualite_service": 7.9,
+          "importance_match": 8.2,
+          "historique_adversaire": 7.6,
+          "momentum_equipe": 8.4
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": true,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Volume de jeu élevé et projections constantes dans la surface adverse."
+      },
+      {
+        "nom": "Maghnes Akliouche",
+        "equipe": "AS Monaco",
+        "poste": "AD",
+        "statut_compo": "TITULAIRE PROBABLE",
+        "cote_winamax": 3.8,
+        "cote_decisif": 2.45,
+        "cote_passeur": 3.5,
+        "notes": {
+          "tirs_surface": 6.9,
+          "xg_90": 6.7,
+          "duel_defensif": 7.1,
+          "minutes_attendues": 8.5,
+          "forme_recente": 8.3,
+          "tirs_cadres_90": 7.0,
+          "creativite_xa": 8.2,
+          "passes_cles": 8.0,
+          "qualite_service": 8.5,
+          "importance_match": 8.5,
+          "historique_adversaire": 7.9,
+          "momentum_equipe": 8.2
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": true,
+          "retour_blessure": false
+        },
+        "justification_courte": "Excellente vision de jeu et percussion technique sur l'aile droite."
+      }
+    ],
+    "contexte_match": {
+      "match_ouvert_over": true,
+      "match_ferme_under": false,
+      "domicile_favori": true,
+      "arbitre_strict_penalties": false,
+      "meteo_difficile": false
+    },
+    "resultat": {
+      "match": "Stade Rennais - AS Monaco",
+      "competition": "Ligue 1",
+      "date": "13/12/2026",
+      "mode_h60": false,
+      "classement_complet": [
+        {
+          "Joueur": "Estéban Lepaul",
+          "Équipe": "Stade Rennais",
+          "Poste": "BU",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 96.2,
+          "Score Décisif": 87.2,
+          "Cote Buteur": 2.1,
+          "Cote Décisif": 1.55,
+          "Contexte": "🎯 PEN • 🔥 OVER — Meilleur buteur de Ligue 1, en feu et ultra-efficace dans la surface.",
+          "Rang": 1
+        },
+        {
+          "Joueur": "Matthis Abline",
+          "Équipe": "AS Monaco",
+          "Poste": "BU",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 81.5,
+          "Score Décisif": 78.0,
+          "Cote Buteur": 2.75,
+          "Cote Décisif": 2.05,
+          "Contexte": "🔥 OVER — Ancien Rennais en forme, très tranchant dans les transitions rapides.",
+          "Rang": 2
+        },
+        {
+          "Joueur": "Ludovic Blas",
+          "Équipe": "Stade Rennais",
+          "Poste": "MOC",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 80.0,
+          "Score Décisif": 90.0,
+          "Cote Buteur": 3.4,
+          "Cote Décisif": 2.2,
+          "Contexte": "📐 CPA • 🔥 OVER — Maestro technique et principal pourvoyeur de passes clés et CPA.",
+          "Rang": 3
+        },
+        {
+          "Joueur": "Adrien Thomasson",
+          "Équipe": "Stade Rennais",
+          "Poste": "MOC",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 77.3,
+          "Score Décisif": 81.2,
+          "Cote Buteur": 4.1,
+          "Cote Décisif": 2.7,
+          "Contexte": "🔥 OVER — Volume de jeu élevé et projections constantes dans la surface adverse.",
+          "Rang": 4
+        },
+        {
+          "Joueur": "Aleksandr Golovin",
+          "Équipe": "AS Monaco",
+          "Poste": "MOC",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 75.9,
+          "Score Décisif": 87.7,
+          "Cote Buteur": 3.6,
+          "Cote Décisif": 2.3,
+          "Contexte": "📐 CPA • 🔥 OVER — Créateur numéro un monégasque, danger permanent sur frappes de loin et passes.",
+          "Rang": 5
+        },
+        {
+          "Joueur": "Maghnes Akliouche",
+          "Équipe": "AS Monaco",
+          "Poste": "AD",
+          "Statut Compo": "TITULAIRE PROBABLE",
+          "Couverture %": 85.0,
+          "Score Buteur": 75.4,
+          "Score Décisif": 82.3,
+          "Cote Buteur": 3.8,
+          "Cote Décisif": 2.45,
+          "Contexte": "🔥 OVER — Excellente vision de jeu et percussion technique sur l'aile droite.",
+          "Rang": 6
+        }
+      ],
+      "source_compo": "Winamax / Ruedesjoueurs / Flashscore",
+      "heure": "17:15"
+    },
+    "maj": "13:15"
   }
 }
