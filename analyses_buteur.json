@@ -23959,7 +23959,7 @@
         "nom": "Patrik Schick",
         "equipe": "Bayer Leverkusen",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.15,
         "cote_decisif": 1.55,
         "cote_passeur": 4.5,
@@ -24197,7 +24197,7 @@
         "nom": "Marco Grüll",
         "equipe": "Werder Bremen",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.9,
         "cote_decisif": 2.4,
         "cote_passeur": 4.0,
@@ -24239,21 +24239,8 @@
       "match": "Werder Bremen - Bayer Leverkusen",
       "competition": "Bundesliga",
       "date": "13/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
-        {
-          "Joueur": "Patrik Schick",
-          "Équipe": "Bayer Leverkusen",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 87.8,
-          "Score Décisif": 79.0,
-          "Cote Buteur": 2.15,
-          "Cote Décisif": 1.55,
-          "Contexte": "🎯 PEN • 🔥 OVER — Principal point d'ancrage offensif de Leverkusen, excellent xG et tireur de penalties.",
-          "Rang": 1
-        },
         {
           "Joueur": "Victor Boniface",
           "Équipe": "Bayer Leverkusen",
@@ -24265,7 +24252,7 @@
           "Cote Buteur": 2.3,
           "Cote Décisif": 1.65,
           "Contexte": "🔥 OVER — Puissant, grand volume de tirs dans la surface et gros impact dans le jeu.",
-          "Rang": 2
+          "Rang": 1
         },
         {
           "Joueur": "Marvin Ducksch",
@@ -24278,7 +24265,7 @@
           "Cote Buteur": 3.2,
           "Cote Décisif": 2.0,
           "Contexte": "🎯 PEN • 📐 CPA • 🔥 OVER — Référence offensive de Brême, chargé des penalties et principal pourvoyeur de passes décisives.",
-          "Rang": 3
+          "Rang": 2
         },
         {
           "Joueur": "Florian Wirtz",
@@ -24291,6 +24278,19 @@
           "Cote Buteur": 2.75,
           "Cote Décisif": 1.7,
           "Contexte": "📐 CPA • 🔥 OVER — Maestro offensif, créateur numéro un et excellent pour distribuer les passes décisives.",
+          "Rang": 3
+        },
+        {
+          "Joueur": "Marco Grüll",
+          "Équipe": "Werder Bremen",
+          "Poste": "AG",
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 76.6,
+          "Score Décisif": 78.4,
+          "Cote Buteur": 3.9,
+          "Cote Décisif": 2.4,
+          "Contexte": "🔥 OVER — Percutant sur son flanc, capable de finir les actions et de peser sur la défense adverse.",
           "Rang": 4
         },
         {
@@ -24320,16 +24320,16 @@
           "Rang": 6
         },
         {
-          "Joueur": "Marco Grüll",
-          "Équipe": "Werder Bremen",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 75.1,
-          "Score Décisif": 76.9,
-          "Cote Buteur": 3.9,
-          "Cote Décisif": 2.4,
-          "Contexte": "🔥 OVER — Percutant sur son flanc, capable de finir les actions et de peser sur la défense adverse.",
+          "Joueur": "Patrik Schick",
+          "Équipe": "Bayer Leverkusen",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 73.8,
+          "Score Décisif": 67.0,
+          "Cote Buteur": 2.15,
+          "Cote Décisif": 1.55,
+          "Contexte": "🎯 PEN • 🔥 OVER — Principal point d'ancrage offensif de Leverkusen, excellent xG et tireur de penalties.",
           "Rang": 7
         },
         {
@@ -24346,10 +24346,10 @@
           "Rang": 8
         }
       ],
-      "source_compo": "Winamax / Bundesliga Preview",
+      "source_compo": "ESPN Live",
       "heure": "19:30"
     },
-    "maj": "13:16"
+    "maj": "18:54"
   },
   "13/12/2026|Crystal Palace - Manchester United": {
     "match": "Crystal Palace - Manchester United",
