@@ -23557,7 +23557,7 @@
         "nom": "Andrej Kramaric",
         "equipe": "TSG Hoffenheim",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.85,
         "cote_decisif": 1.95,
         "cote_passeur": 3.8,
@@ -23591,7 +23591,7 @@
         "nom": "Adam Hlozek",
         "equipe": "TSG Hoffenheim",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.2,
         "cote_decisif": 2.2,
         "cote_passeur": 4.5,
@@ -23727,7 +23727,7 @@
         "nom": "Serge Gnabry",
         "equipe": "Bayern Munich",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.25,
         "cote_decisif": 1.65,
         "cote_passeur": 3.1,
@@ -23761,7 +23761,7 @@
         "nom": "Aleksandar Pavlovic",
         "equipe": "Bayern Munich",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.8,
         "cote_decisif": 2.6,
         "cote_passeur": 3.2,
@@ -23837,33 +23837,20 @@
       "match": "TSG Hoffenheim - Bayern Munich",
       "competition": "Bundesliga",
       "date": "13/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
-          "Joueur": "Andrej Kramaric",
+          "Joueur": "Adam Hlozek",
           "Équipe": "TSG Hoffenheim",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 82.6,
-          "Score Décisif": 90.9,
-          "Cote Buteur": 2.85,
-          "Cote Décisif": 1.95,
-          "Contexte": "🎯 PEN • 📐 CPA • 🔥 OVER — Leader technique et tireur de penalties d'Hoffenheim face à une défense bavaroise fragilisée.",
-          "Rang": 1
-        },
-        {
-          "Joueur": "Serge Gnabry",
-          "Équipe": "Bayern Munich",
           "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 80.9,
-          "Score Décisif": 81.5,
-          "Cote Buteur": 2.25,
-          "Cote Décisif": 1.65,
-          "Contexte": "🔥 OVER — Ailier percutant très actif dans les 30 derniers mètres adverses.",
-          "Rang": 2
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 81.1,
+          "Score Décisif": 81.4,
+          "Cote Buteur": 3.2,
+          "Cote Décisif": 2.2,
+          "Contexte": "🔥 OVER — Profil percutant capable de multiplier les tirs dans la surface adverse.",
+          "Rang": 1
         },
         {
           "Joueur": "Mathys Tel",
@@ -23876,20 +23863,7 @@
           "Cote Buteur": 2.3,
           "Cote Décisif": 1.7,
           "Contexte": "🔥 OVER — Appelé à suppléer Harry Kane en pointe, gros potentiel de tirs dans la zone de vérité.",
-          "Rang": 3
-        },
-        {
-          "Joueur": "Adam Hlozek",
-          "Équipe": "TSG Hoffenheim",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 79.6,
-          "Score Décisif": 79.9,
-          "Cote Buteur": 3.2,
-          "Cote Décisif": 2.2,
-          "Contexte": "🔥 OVER — Profil percutant capable de multiplier les tirs dans la surface adverse.",
-          "Rang": 4
+          "Rang": 2
         },
         {
           "Joueur": "Michael Olise",
@@ -23902,7 +23876,7 @@
           "Cote Buteur": 2.1,
           "Cote Décisif": 1.55,
           "Contexte": "📐 CPA • 🔥 OVER — Créateur offensif numéro un du Bayern en l'absence de cadres, très influent sur CPA.",
-          "Rang": 5
+          "Rang": 3
         },
         {
           "Joueur": "Marius Bülter",
@@ -23915,7 +23889,7 @@
           "Cote Buteur": 3.4,
           "Cote Décisif": 2.4,
           "Contexte": "🔥 OVER — Point d'ancrage offensif axé sur le jeu aérien et les duels.",
-          "Rang": 6
+          "Rang": 4
         },
         {
           "Joueur": "Vincenzo Grifo",
@@ -23928,26 +23902,52 @@
           "Cote Buteur": 3.6,
           "Cote Décisif": 2.3,
           "Contexte": "📐 CPA • 🔥 OVER — Maître à jouer sur coups de pied arrêtés avec une excellente qualité de passe clé.",
-          "Rang": 7
+          "Rang": 5
         },
         {
           "Joueur": "Aleksandar Pavlovic",
           "Équipe": "Bayern Munich",
           "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 68.5,
-          "Score Décisif": 83.1,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 70.0,
+          "Score Décisif": 84.6,
           "Cote Buteur": 3.8,
           "Cote Décisif": 2.6,
           "Contexte": "📐 CPA • 🔥 OVER — Rampe de lancement au milieu avec un volume de passes clés élevé.",
+          "Rang": 6
+        },
+        {
+          "Joueur": "Andrej Kramaric",
+          "Équipe": "TSG Hoffenheim",
+          "Poste": "MOC",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 68.6,
+          "Score Décisif": 78.9,
+          "Cote Buteur": 2.85,
+          "Cote Décisif": 1.95,
+          "Contexte": "🎯 PEN • 📐 CPA • 🔥 OVER — Leader technique et tireur de penalties d'Hoffenheim face à une défense bavaroise fragilisée.",
+          "Rang": 7
+        },
+        {
+          "Joueur": "Serge Gnabry",
+          "Équipe": "Bayern Munich",
+          "Poste": "AG",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 66.9,
+          "Score Décisif": 69.5,
+          "Cote Buteur": 2.25,
+          "Cote Décisif": 1.65,
+          "Contexte": "🔥 OVER — Ailier percutant très actif dans les 30 derniers mètres adverses.",
           "Rang": 8
         }
       ],
-      "source_compo": "Winamax / Betclic / Bundesligaprev",
+      "source_compo": "ESPN Live",
       "heure": "17:30"
     },
-    "maj": "13:15"
+    "maj": "16:43"
   },
   "13/12/2026|Werder Bremen - Bayer Leverkusen": {
     "match": "Werder Bremen - Bayer Leverkusen",
