@@ -161,6 +161,28 @@ def _charger_cles_alertes_existantes(histo_path: str) -> set:
     return cles
 
 
+
+def _persister_alerte_histo(histo_path: str, cle_alerte: str, item: dict) -> None:
+    try:
+        from datetime import datetime
+        import json
+        p_h = Path(histo_path)
+        data = json.loads(p_h.read_text(encoding="utf-8")) if p_h.exists() else {}
+        if not isinstance(data, dict):
+            data = {}
+        data[cle_alerte] = {
+            "date": item.get("date", ""),
+            "match": item.get("match", ""),
+            "joueur": item.get("joueur", ""),
+            "equipe": item.get("equipe", ""),
+            "tier": item.get("tier_initial") or item.get("radar_tier") or "",
+            "marche_initial": item.get("marche_initial", ""),
+            "notifie_le": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        }
+        p_h.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    except Exception:
+        pass
+
 def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes_deja_vues: set) -> bool:
     bilan = mb.charger_json_local(bilan_path)
     if not isinstance(bilan, dict):
@@ -191,6 +213,7 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
             envoye_tg = _envoyer_telegram_rapide(titre, msg)
             if envoye_tg:
                 alertes_deja_vues.add(cle_alerte)
+                _persister_alerte_histo(FICHIER_HISTO, cle_alerte, item)
                 nouvelle_alerte = True
             if not envoye_tg and NTFY_TOPIC:
                 mb.envoyer_notification_android_ntfy(
