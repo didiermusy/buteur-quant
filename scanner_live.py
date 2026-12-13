@@ -177,7 +177,10 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
         cle_alerte = f"{item.get('match', '')}|{item.get('joueur', '')}|{tier}"
         if cle_alerte not in alertes_deja_vues:
             tier_lbl = "+++ VERT FONCÉ (SIÈGE)" if tier == "+++" else "++ VERT CLAIR (CONTRE-PIED)"
-            titre = f"[{tier_lbl}] {item.get('joueur')} • {item.get('match')}"
+            _eq = str(item.get('equipe') or item.get('team') or '').strip()
+            _j = str(item.get('joueur') or '').strip()
+            _j_aff = f"{_j} ({_eq})" if (_eq and _eq.lower() not in _j.lower()) else _j
+            titre = f"[{tier_lbl}] {_j_aff} • {item.get('match')}"
             preuves = ", ".join((item.get("preuves_initiales") or [])[:3])
             msg = (
                 f"{item.get('marche_initial', '🎯 BUTEUR')} | Score {item.get('score_live_initial', 0)}/100 | "
