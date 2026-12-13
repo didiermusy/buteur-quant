@@ -22,10 +22,11 @@
     "score_match_alerte": "0 - 1",
     "ts_debut": 1796851123.203469,
     "heure_debut": "22:18",
-    "statut": "EN_COURS",
+    "statut": "EXPIRE",
     "buts_finaux": 0,
     "passes_finales": 0,
-    "remplace": false
+    "remplace": false,
+    "cloture_auto": "expire_hors_date_13/12/2026"
   },
   "10/12/2026|Trabzonspor - Jablonec|Paul Onuachu": {
     "sig": "10/12/2026|Trabzonspor - Jablonec|Paul Onuachu",
@@ -195,10 +196,11 @@
     "score_match_alerte": "0 - 1",
     "ts_debut": 1796935163.2915137,
     "heure_debut": "21:39",
-    "statut": "EN_COURS",
+    "statut": "EXPIRE",
     "buts_finaux": 0,
     "passes_finales": 0,
-    "remplace": false
+    "remplace": false,
+    "cloture_auto": "expire_hors_date_13/12/2026"
   },
   "10/12/2026|Lech Poznan - Ferencvaros|Kristoffer Zachariassen": {
     "sig": "10/12/2026|Lech Poznan - Ferencvaros|Kristoffer Zachariassen",
@@ -222,10 +224,11 @@
     "score_match_alerte": "2 - 1",
     "ts_debut": 1796937726.9975145,
     "heure_debut": "22:22",
-    "statut": "EN_COURS",
+    "statut": "EXPIRE",
     "buts_finaux": 0,
     "passes_finales": 0,
-    "remplace": false
+    "remplace": false,
+    "cloture_auto": "expire_hors_date_13/12/2026"
   },
   "12/12/2026|FC Cologne - RB Leipzig|Antonio Nusa": {
     "sig": "12/12/2026|FC Cologne - RB Leipzig|Antonio Nusa",
@@ -310,10 +313,11 @@
     "score_match_alerte": "0 - 0",
     "ts_debut": 1797100556.6129045,
     "heure_debut": "19:35",
-    "statut": "EN_COURS",
+    "statut": "EXPIRE",
     "buts_finaux": 0,
     "passes_finales": 0,
-    "remplace": false
+    "remplace": false,
+    "cloture_auto": "expire_hors_date_13/12/2026"
   },
   "12/12/2026|Manchester City - Chelsea|Erling Haaland": {
     "sig": "12/12/2026|Manchester City - Chelsea|Erling Haaland",
@@ -339,10 +343,11 @@
     "score_match_alerte": "0 - 1",
     "ts_debut": 1797100556.6129045,
     "heure_debut": "19:35",
-    "statut": "EN_COURS",
+    "statut": "EXPIRE",
     "buts_finaux": 0,
     "passes_finales": 0,
-    "remplace": false
+    "remplace": false,
+    "cloture_auto": "expire_hors_date_13/12/2026"
   },
   "12/12/2026|Borussia Mönchengladbach - Eintracht Frankfurt|Jonathan Burkardt": {
     "sig": "12/12/2026|Borussia Mönchengladbach - Eintracht Frankfurt|Jonathan Burkardt",
@@ -368,9 +373,10 @@
     "score_match_alerte": "1 - 1",
     "ts_debut": 1797100558.3961263,
     "heure_debut": "19:35",
-    "statut": "EN_COURS",
+    "statut": "EXPIRE",
     "buts_finaux": 0,
     "passes_finales": 0,
-    "remplace": false
+    "remplace": false,
+    "cloture_auto": "expire_hors_date_13/12/2026"
   }
 }
