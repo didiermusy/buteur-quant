@@ -1,4 +1,19 @@
 
+def _formater_minute_mt(minute_val, statut_val="", periode_val="", est_termine=False):
+    st = str(statut_val or "").upper()
+    per = str(periode_val or "").upper()
+    m_str = str(minute_val or "").strip()
+    if any(k in st for k in ("MT", "MI_TEMPS", "MI-TEMPS", "HT", "HALFTIME", "HALF_TIME", "PAUSE")):
+        return "MT"
+    if any(k in per for k in ("MT", "MI_TEMPS", "MI-TEMPS", "HT", "HALFTIME", "HALF_TIME")):
+        return "MT"
+    if m_str in ("45", "45'", "45+", "45+1", "45+2", "45+3", "45+4", "45+5") and not est_termine:
+        if any(k in st for k in ("TERMINE", "FINI", "FT", "FULL_TIME", "ENDED", "2E", "2ND")):
+            return m_str
+        return "MT"
+    return m_str
+
+
 def _post_tg_message(token: str, chat_id: str, text: str, parse_mode: str | None = None):
     import urllib.request, urllib.parse, json
     url = f"https://api.telegram.org/bot{token}/sendMessage"
