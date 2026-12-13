@@ -1,3 +1,15 @@
+
+def _post_tg_message(token: str, chat_id: str, text: str, parse_mode: str | None = None):
+    import urllib.request, urllib.parse, json
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    payload = {"chat_id": str(chat_id), "text": text, "disable_web_page_preview": True}
+    if parse_mode:
+        payload["parse_mode"] = parse_mode
+    data = urllib.parse.urlencode(payload).encode("utf-8")
+    req = urllib.request.Request(url, data=data, method="POST")
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
 import os
 import sys
 import json
@@ -21,25 +33,48 @@ TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
 
 
-def _envoyer_telegram_rapide(titre: str, message: str) -> bool:
-    if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
-        return False
+def _envoyer_telegram_rapide(message: str, parse_mode: str = "HTML"):
+    import os, html, urllib.error
+    token = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("BOT_TOKEN") or "").strip()
+    chat_id = (os.getenv("TELEGRAM_CHAT_ID") or os.getenv("CHAT_ID") or "").strip()
+    if not token or not chat_id:
+        env_path = Path("/home/ubuntu/radar/.env")
+        if env_path.exists():
+            for line in env_path.read_text(encoding="utf-8").splitlines():
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                k, v = line.split("=", 1)
+                k = k.strip()
+                v = v.strip().strip('"').strip("'")
+                os.environ.setdefault(k, v)
+        token = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("BOT_TOKEN") or "").strip()
+        chat_id = (os.getenv("TELEGRAM_CHAT_ID") or os.getenv("CHAT_ID") or "").strip()
+    if not token or not chat_id:
+        return False, "Missing Telegram token/chat_id"
+    txt = str(message or "")
+    safe_html = txt.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;") if parse_mode == "HTML" else txt
     try:
-        texte = f"🚨 <b>{titre}</b>\n{message}"
-        url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
-        payload = urllib.parse.urlencode({
-            "chat_id": TELEGRAM_CHAT_ID,
-            "text": texte,
-            "parse_mode": "HTML",
-            "disable_web_page_preview": "true",
-        }).encode("utf-8")
-        req = urllib.request.Request(url, data=payload, method="POST")
-        with urllib.request.urlopen(req, timeout=6):
-            return True
-    except Exception as exc:
-        print(f"[TELEGRAM_ERR] {titre}: {exc}", flush=True)
-        return False
-
+        res = _post_tg_message(token, chat_id, safe_html, parse_mode=parse_mode)
+        if isinstance(res, dict) and res.get("ok"):
+            return True, "OK"
+        return False, str(res)
+    except urllib.error.HTTPError as e:
+        body = ""
+        try:
+            body = e.read().decode("utf-8", errors="replace")
+        except Exception:
+            pass
+        if e.code == 400:
+            try:
+                res2 = _post_tg_message(token, chat_id, txt, parse_mode=None)
+                if isinstance(res2, dict) and res2.get("ok"):
+                    return True, "OK_PLAIN"
+            except Exception as e2:
+                return False, f"HTTP Error 400: {e.reason} | fallback err: {e2} | {body[:120]}"
+        return False, f"HTTP Error {e.code}: {e.reason} {body[:120]}"
+    except Exception as e:
+        return False, str(e)
 
 def _archiver_avant_purge(donnees: dict, prefixe: str, date_aujourdhui_str: str):
     """Sauvegarde les matchs des jours précédents dans archives/ avant la purge."""
