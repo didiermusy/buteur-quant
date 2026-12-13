@@ -407,5 +407,34 @@
     "buts_finaux": 0,
     "passes_finales": 1,
     "remplace": false
+  },
+  "13/12/2026|Crystal Palace - Manchester United|Bruno Fernandes": {
+    "sig": "13/12/2026|Crystal Palace - Manchester United|Bruno Fernandes",
+    "date": "13/12/2026",
+    "competition": "Premier League",
+    "match": "Crystal Palace - Manchester United",
+    "joueur": "Bruno Fernandes",
+    "equipe": "Manchester United",
+    "radar_tier": "++",
+    "tier_initial": "++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 1 tir cadré / 2 tirs",
+      "🔥 Favori mené au score (2-0) — Cote remontée",
+      "🔥 Match Ouvert (Over)",
+      "🎯 Tireur Penalty N°1"
+    ],
+    "score_live_initial": 93.5,
+    "score_pm": 92.3,
+    "cote_alerte": 4.65,
+    "minute_alerte": 70,
+    "score_match_alerte": "2 - 0",
+    "ts_debut": 1797193643.014261,
+    "heure_debut": "21:27",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": false
   }
 }
