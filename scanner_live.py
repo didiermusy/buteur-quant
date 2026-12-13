@@ -11,7 +11,7 @@ import moteur_buteur as mb
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 FICHIER_ANALYSES = os.path.join(BASE_DIR, "analyses_buteur.json")
-FICHIER_LIVE = os.path.join(BASE_DIR, "live_buteur.json")
+FICHIER_LIVE = os.path.join(BASE_DIR)
 FICHIER_HISTO = os.path.join(BASE_DIR, "alertes_radar_histo.json")
 FICHIER_BILAN = os.path.join(BASE_DIR, "bilan_lives.json")
 DOSSIER_ARCHIVES = os.path.join(BASE_DIR, "archives")
@@ -36,7 +36,8 @@ def _envoyer_telegram_rapide(titre: str, message: str) -> bool:
         req = urllib.request.Request(url, data=payload, method="POST")
         with urllib.request.urlopen(req, timeout=6):
             return True
-    except Exception:
+    except Exception as exc:
+        print(f"[TELEGRAM_ERR] {titre}: {exc}", flush=True)
         return False
 
 
@@ -125,8 +126,6 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
             continue
         cle_alerte = f"{item.get('match', '')}|{item.get('joueur', '')}|{tier}"
         if cle_alerte not in alertes_deja_vues:
-            alertes_deja_vues.add(cle_alerte)
-            nouvelle_alerte = True
             tier_lbl = "+++ VERT FONCÉ (SIÈGE)" if tier == "+++" else "++ VERT CLAIR (CONTRE-PIED)"
             titre = f"[{tier_lbl}] {item.get('joueur')} • {item.get('match')}"
             preuves = ", ".join((item.get("preuves_initiales") or [])[:3])
@@ -137,6 +136,9 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
                 f"Preuves : {preuves}"
             )
             envoye_tg = _envoyer_telegram_rapide(titre, msg)
+            if envoye_tg:
+                alertes_deja_vues.add(cle_alerte)
+                nouvelle_alerte = True
             if not envoye_tg and NTFY_TOPIC:
                 mb.envoyer_notification_android_ntfy(
                     NTFY_TOPIC,
@@ -152,7 +154,6 @@ def _sync_git_vps():
     try:
         subprocess.run(["git", "pull", "--rebase", "origin", "main"], cwd=BASE_DIR, timeout=20, check=False)
         subprocess.run(
-            ["git", "add", "analyses_buteur.json", "live_buteur.json", "cotes_combis_buteur.json", "alertes_radar_histo.json", "bilan_lives.json", "archives/"],
             cwd=BASE_DIR,
             timeout=10,
             check=False,

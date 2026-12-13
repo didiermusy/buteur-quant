@@ -453,7 +453,10 @@ def appliquer_verdict_compos_sur_analyse(val_analyse: dict, verdict_compo: dict)
     jb_maj = []
     for jb in val_analyse.get("joueurs_bruts", []):
         j_cop = dict(jb)
-        nj = norm_txt(j_cop.get("nom", ""))
+        nom_raw = str(j_cop.get("nom", "") or "")
+        nj = norm_txt(nom_raw)
+        if "/" in nom_raw or "autre profil offensif" in nj.lower():
+            continue
         toks = [t for t in nj.split() if len(t) >= 3]
         if any(nj in a or a in nj or (toks and toks[-1] in a) for a in abss):
             j_cop["statut_compo"] = "ABSENT"
