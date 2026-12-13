@@ -1388,7 +1388,7 @@ def construire_combis_avant_match(options_legs: list) -> list:
     res_f, pris, joueurs_deja_utilises = [], set(), set()
     for p in paliers:
         src = combos_strict if p["strict_1_par_match"] else combos_mixtes
-        cands = [c for c in src if c["cote_totale"] >= p["seuil"] and c["k"] <= p["max_k"] and c["sig"] not in pris] or [c for c in combos_mixtes if c["cote_totale"] >= p["seuil"] and c["sig"] not in pris]
+        cands = [c for c in src if c["cote_totale"] >= p["seuil"] and c["k"] <= p["max_k"] and c["sig"] not in pris and len({str(lg.get("equipe") or "").strip().lower() for lg in c.get("legs", []) if str(lg.get("equipe") or "").strip()}) == len([lg for lg in c.get("legs", []) if str(lg.get("equipe") or "").strip()])] or [c for c in combos_mixtes if c["cote_totale"] >= p["seuil"] and c["sig"] not in pris and len({str(lg.get("equipe") or "").strip().lower() for lg in c.get("legs", []) if str(lg.get("equipe") or "").strip()}) == len([lg for lg in c.get("legs", []) if str(lg.get("equipe") or "").strip()])]
         if not cands:
             res_f.append({"palier": p, "trouve": False, "motif": f"Palier {p['seuil']:.0f}+ en attente des compos officielles H-60."})
             continue

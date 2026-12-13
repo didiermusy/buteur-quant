@@ -35,10 +35,11 @@ import urllib.parse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 import moteur_buteur as mb
+from pathlib import Path
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 FICHIER_ANALYSES = os.path.join(BASE_DIR, "analyses_buteur.json")
-FICHIER_LIVE = os.path.join(BASE_DIR)
+FICHIER_LIVE = os.path.join(BASE_DIR, "live_buteur.json")
 FICHIER_HISTO = os.path.join(BASE_DIR, "alertes_radar_histo.json")
 FICHIER_BILAN = os.path.join(BASE_DIR, "bilan_lives.json")
 DOSSIER_ARCHIVES = os.path.join(BASE_DIR, "archives")
@@ -228,8 +229,13 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
 def _sync_git_vps():
     """Synchronise les fichiers JSON et archives avec GitHub depuis le VPS."""
     try:
+        stashed = subprocess.run(["git", "stash", "push", "-u", "-m", "scanner_auto_sync"], cwd=BASE_DIR, timeout=15, capture_output=True, text=True, check=False)
+        did_stash = "No local changes to save" not in (stashed.stdout or "") and stashed.returncode == 0
         subprocess.run(["git", "pull", "--rebase", "origin", "main"], cwd=BASE_DIR, timeout=20, check=False)
+        if did_stash:
+            subprocess.run(["git", "stash", "pop"], cwd=BASE_DIR, timeout=15, check=False)
         subprocess.run(
+            ["git", "add", "-A"],
             cwd=BASE_DIR,
             timeout=10,
             check=False,
@@ -261,6 +267,14 @@ def executer_cycle_autonome(
 ) -> tuple[bool, bool]:
     if alertes_vues is None:
         alertes_vues = set()
+    try:
+        _hp = Path(BASE_DIR) / "alertes_radar_histo.json"
+        if _hp.exists():
+            _hdata = json.loads(_hp.read_text(encoding="utf-8"))
+            if isinstance(_hdata, dict):
+                alertes_vues.update(_hdata.keys())
+    except Exception:
+        pass
 
     dt_now = mb.maintenant_fr()
     date_str = dt_now.strftime("%d/%m/%Y")
@@ -277,6 +291,7 @@ def executer_cycle_autonome(
         for cle_m, val_a in list(tous_a.items())
         if isinstance(val_a, dict) and val_a.get("date") == date_str and val_a.get("match")
     ]
+    print(f"[RADAR] Date cible={date_str} | cibles_jour={len(cibles)} | alertes_connues={len(alertes_vues)}", flush=True)
 
     verdicts_par_cle = {}
     if cibles:
@@ -406,7 +421,7 @@ def executer_cycle_autonome(
         histo_path=FICHIER_HISTO,
         bilan_path=FICHIER_BILAN,
         ntfy_topic="",
-        cold_start_silencieux=False,
+        cold_start_silencieux=True,
     )
     _enrichir_delais_bilan(FICHIER_BILAN, tous_l, date_str)
     nouvelle_alerte = _notifier_nouvelles_alertes_telegram(FICHIER_BILAN, date_str, alertes_vues)

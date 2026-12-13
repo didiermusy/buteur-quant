@@ -61,8 +61,8 @@ def sauver_json_local(path: str, data: dict):
     os.replace(tmp_path, path)
 
 
-def purger_anciens_matchs(d: dict, jours_max: int = 7) -> dict:
-    if not isinstance(d, dict) or len(d) <= 20:
+def purger_anciens_matchs(d: dict, jours_max: int = 1) -> dict:
+    if not isinstance(d, dict) or len(d) <= 5:
         return d
     limite = (maintenant_fr() - timedelta(days=jours_max)).date()
     propre = {}
@@ -819,3 +819,81 @@ def synchroniser_radars_et_bilan(
         sauver_json_local(bilan_path, bilan_clean)
 
     return alertes_vivantes, nb_notifs_envoyees
+
+
+def _espn_via_relay(url: str, timeout: float = 5.0):
+    relay = os.environ.get("ESPN_RELAY_URL", "").strip()
+    if not relay:
+        return None
+    sep = "&" if "?" in relay else "?"
+    target = f"{relay}{sep}url={urllib.parse.quote(url, safe='')}"
+    req = urllib.request.Request(target, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+def recuperer_live_fallback(match_nom: str, dt_cible, competition_hint: str = ""):
+    nom_l = (match_nom or "").strip().lower()
+    for fname in ("live_buteur.json", "bilan_lives.json"):
+        fp = os.path.join(os.path.dirname(os.path.abspath(__file__)), fname)
+        if os.path.exists(fp):
+            try:
+                with open(fp, "r", encoding="utf-8") as f:
+                    data = json.load(f)
+                items = data.items() if isinstance(data, dict) else enumerate(data)
+                for _, v in items:
+                    if isinstance(v, dict) and nom_l and nom_l in str(v.get("match", "")).lower():
+                        return v
+            except Exception:
+                pass
+
+    api_key = os.environ.get("FOOTBALL_DATA_API_KEY", "").strip()
+    if not api_key:
+        return None
+
+    date_iso = dt_cible.strftime("%Y-%m-%d") if hasattr(dt_cible, "strftime") else str(dt_cible)
+    url = f"https://api.football-data.org/v4/matches?dateFrom={date_iso}&dateTo={date_iso}"
+    req = urllib.request.Request(url, headers={"X-Auth-Token": api_key, "User-Agent": "Mozilla/5.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=6.0) as r:
+            payload = json.loads(r.read().decode("utf-8"))
+    except Exception:
+        return None
+
+    parties = [x.strip().lower() for x in re.split(r"\s+-\s+|\s+vs\s+", match_nom or "", flags=re.I) if x.strip()]
+    if len(parties) < 2:
+        return None
+
+    for m in payload.get("matches", []):
+        home = ((m.get("homeTeam") or {}).get("name") or "").lower()
+        away = ((m.get("awayTeam") or {}).get("name") or "").lower()
+        if (parties[0] in home or home in parties[0]) and (parties[1] in away or away in parties[1]):
+            status = (m.get("status") or "").upper()
+            score = (m.get("score") or {}).get("fullTime") or {}
+            goals = []
+            for g in m.get("goals", []) or []:
+                sc = ((g.get("scorer") or {}).get("name") or "").strip()
+                mn = g.get("minute")
+                if sc:
+                    goals.append(f"⚽ {sc} ({mn}')" if mn is not None else f"⚽ {sc}")
+            return {
+                "compos_publiees": True,
+                "source": "Football-Data Fallback",
+                "titulaires": [],
+                "remplacants": [],
+                "absents": [],
+                "live_events": status in ("IN_PLAY", "PAUSED", "FINISHED"),
+                "termine": status == "FINISHED",
+                "minute_live": m.get("minute") or 0,
+                "score_dom": int(score.get("home") or 0),
+                "score_ext": int(score.get("away") or 0),
+                "faits_match": status,
+                "buteurs_live_liste": goals,
+                "stats_joueurs_live": {},
+            }
+    try:
+        fb = recuperer_live_fallback(match_nom, dt_cible, competition_hint)
+        if fb:
+            return fb
+    except Exception:
+        pass
+    return None
