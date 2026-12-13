@@ -378,5 +378,34 @@
     "passes_finales": 0,
     "remplace": false,
     "cloture_auto": "expire_hors_date_13/12/2026"
+  },
+  "13/12/2026|Internazionale - Torino|Lautaro Martínez": {
+    "sig": "13/12/2026|Internazionale - Torino|Lautaro Martínez",
+    "date": "13/12/2026",
+    "competition": "Serie A",
+    "match": "Internazionale - Torino",
+    "joueur": "Lautaro Martínez",
+    "equipe": "Internazionale",
+    "radar_tier": "+++",
+    "tier_initial": "+++",
+    "marche_initial": "🎯 BUTEUR",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 1 tir cadré / 2 tirs",
+      "🔥 Favori mené au score (1-2) — Cote remontée",
+      "🔥 Match Ouvert (Over)",
+      "🎯 Tireur Penalty N°1"
+    ],
+    "score_live_initial": 99.5,
+    "score_pm": 96.0,
+    "cote_alerte": 2.33,
+    "minute_alerte": 45,
+    "score_match_alerte": "1 - 2",
+    "ts_debut": 1797173469.975751,
+    "heure_debut": "15:51",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 1,
+    "remplace": false
   }
 }
