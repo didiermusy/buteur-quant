@@ -203,18 +203,17 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
             _eq = str(item.get('equipe') or item.get('team') or '').strip()
             _j = str(item.get('joueur') or '').strip()
             _j_aff = f"{_j} ({_eq})" if (_eq and _eq.lower() not in _j.lower()) else _j
-            titre = f"[{tier_lbl}] {_j_aff} • {item.get('match')}"
-                _raw_m = str(item.get('marche_initial') or '').strip()
-                _m_up = _raw_m.upper()
-                if 'DÉCISIF' in _m_up or 'DECISIF' in _m_up:
-                    _type_court, _marche_aff = 'DÉCISIF', '⚡ DÉCISIF (Buteur ou Passeur)'
-                elif 'PASSEUR' in _m_up or 'PASSE' in _m_up:
-                    _type_court, _marche_aff = 'PASSEUR', '🅰️ PASSEUR'
-                elif 'BUTEUR' in _m_up:
-                    _type_court, _marche_aff = 'BUTEUR', '🎯 BUTEUR'
-                else:
-                    _type_court, _marche_aff = 'BUTEUR', '🎯 BUTEUR'
-                titre = f'[{_type_court}] {titre}'
+                        _raw_m = str(item.get('marche_initial') or '').strip()
+            _m_up = _raw_m.upper()
+            if 'DÉCISIF' in _m_up or 'DECISIF' in _m_up:
+                _type_court, _marche_aff = 'DÉCISIF', '⚡ DÉCISIF (Buteur ou Passeur)'
+            elif 'PASSEUR' in _m_up or 'PASSE' in _m_up:
+                _type_court, _marche_aff = 'PASSEUR', '🅰️ PASSEUR'
+            elif 'BUTEUR' in _m_up:
+                _type_court, _marche_aff = 'BUTEUR', '🎯 BUTEUR'
+            else:
+                _type_court, _marche_aff = 'BUTEUR', '🎯 BUTEUR'
+            titre = f'[{_type_court}] [{tier_lbl}] {_j_aff} • {item.get(\'match\')}'
             preuves = ", ".join((item.get("preuves_initiales") or [])[:3])
             msg = (
                 f"Type : <b>{_type_court}</b> ({_marche_aff}) | Score {item.get('score_live_initial', 0)}/100 | "
