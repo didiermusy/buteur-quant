@@ -328,7 +328,7 @@ def espn_scoreboard_json(slug: str, date_iso: str, timeout: float = 4.0) -> dict
     entree = _CACHE_ESPN_SB.get(cle)
     if entree and (maintenant - entree[0]) < 20.0:
         return entree[1]
-    url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={date_iso}"
+    url = f"https://espn-relay.didiermusy40600.workers.dev/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={date_iso}"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         data = json.loads(r.read().decode("utf-8"))
@@ -361,7 +361,7 @@ def recuperer_compos_espn_auto(match_nom: str, dt_cible: date, competition_hint:
                     sd = int(next((c.get("score", 0) for c in comps if c.get("homeAway") == "home"), 0) or 0)
                     se = int(next((c.get("score", 0) for c in comps if c.get("homeAway") == "away"), 0) or 0)
 
-                    url_sum = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/summary?event={ev_id}"
+                    url_sum = f"https://espn-relay.didiermusy40600.workers.dev/apis/site/v2/sports/soccer/{slug}/summary?event={ev_id}"
                     req_s = urllib.request.Request(url_sum, headers={"User-Agent": "Mozilla/5.0"})
                     with urllib.request.urlopen(req_s, timeout=4.5) as rs:
                         sum_data = json.loads(rs.read().decode("utf-8"))
