@@ -17,7 +17,7 @@
     ],
     "termine": true,
     "ts_termine": 1797544307.6465423,
-    "maj_live": "23:07:28",
+    "maj_live": "23:09:01",
     "classement_live": [
       {
         "Joueur": "Folarin Balogun",
@@ -165,7 +165,7 @@
     ],
     "termine": true,
     "ts_termine": 1797544328.309848,
-    "maj_live": "23:07:28",
+    "maj_live": "23:09:01",
     "classement_live": [
       {
         "Joueur": "Pau Víctor",
@@ -291,7 +291,7 @@
     ],
     "termine": true,
     "ts_termine": 1797544518.1404443,
-    "maj_live": "23:07:28",
+    "maj_live": "23:09:01",
     "classement_live": [
       {
         "Joueur": "Leandro Godoy",
@@ -330,27 +330,6 @@
         "Cartons Jaunes": 0,
         "Remplacé": false,
         "Ts Dernier Tir": 1797544032.3338716,
-        "Delta Tirs 10m": 0,
-        "Match Ouvert": true,
-        "Penalty Taker": false,
-        "Conseil Live": ""
-      },
-      {
-        "Joueur": "Jean-Philippe Gbamin",
-        "Équipe": "CSKA Sofia",
-        "Poste": "MOC",
-        "Contexte": "🔥 OVER — Impact physique important au milieu et capacité à se projeter sur les seconds ballons.",
-        "Score Pré-Match": 75.1,
-        "Score Live": 80.6,
-        "Cote Buteur": 4.5,
-        "Cote Buteur Live": 4.5,
-        "Buts Live": 0,
-        "Passes D Live": 0,
-        "Tirs Cadrés": 0,
-        "Tirs Totaux": 1,
-        "Cartons Jaunes": 0,
-        "Remplacé": false,
-        "Ts Dernier Tir": 1797544833.3307266,
         "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": false,
@@ -397,6 +376,27 @@
         "Match Ouvert": true,
         "Penalty Taker": false,
         "Conseil Live": ""
+      },
+      {
+        "Joueur": "Jean-Philippe Gbamin",
+        "Équipe": "CSKA Sofia",
+        "Poste": "MOC",
+        "Contexte": "🔥 OVER — Impact physique important au milieu et capacité à se projeter sur les seconds ballons.",
+        "Score Pré-Match": 75.1,
+        "Score Live": 76.6,
+        "Cote Buteur": 4.5,
+        "Cote Buteur Live": 4.5,
+        "Buts Live": 0,
+        "Passes D Live": 0,
+        "Tirs Cadrés": 0,
+        "Tirs Totaux": 1,
+        "Cartons Jaunes": 0,
+        "Remplacé": false,
+        "Ts Dernier Tir": 1797544833.3307266,
+        "Delta Tirs 10m": 0,
+        "Match Ouvert": true,
+        "Penalty Taker": false,
+        "Conseil Live": ""
       }
     ]
   },
@@ -414,7 +414,7 @@
     ],
     "termine": true,
     "ts_termine": 1797544538.8318799,
-    "maj_live": "23:07:28",
+    "maj_live": "23:09:01",
     "classement_live": [
       {
         "Joueur": "Renato Steffen",
@@ -454,7 +454,7 @@
     ],
     "termine": true,
     "ts_termine": 1797544602.4624302,
-    "maj_live": "23:07:28",
+    "maj_live": "23:09:01",
     "classement_live": [
       {
         "Joueur": "Borja Mayoral",
@@ -497,7 +497,7 @@
     ],
     "termine": true,
     "ts_termine": 1797544433.6750476,
-    "maj_live": "23:07:28",
+    "maj_live": "23:09:01",
     "classement_live": [
       {
         "Joueur": "David Vukovic",
@@ -559,7 +559,7 @@
     ],
     "termine": true,
     "ts_termine": 1797544497.390319,
-    "maj_live": "23:07:28",
+    "maj_live": "23:09:01",
     "classement_live": [
       {
         "Joueur": "Nicola Zalewski",
