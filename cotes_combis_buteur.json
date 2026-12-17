@@ -118,5 +118,180 @@
     "buteur": 5.5,
     "decisif": 4.0,
     "passeur": 6.0
+  },
+  "17/12/2026|Borac Banja Luka - Riga FC|Jovo Lukic": {
+    "buteur": 2.75,
+    "decisif": 1.95,
+    "passeur": 4.5
+  },
+  "17/12/2026|Borac Banja Luka - Riga FC|David Vukovic": {
+    "buteur": 3.4,
+    "decisif": 2.3,
+    "passeur": 3.6
+  },
+  "17/12/2026|Borac Banja Luka - Riga FC|Enver Kulasin": {
+    "buteur": 3.6,
+    "decisif": 2.45,
+    "passeur": 3.9
+  },
+  "17/12/2026|Borac Banja Luka - Riga FC|Stefan Savic": {
+    "buteur": 4.0,
+    "decisif": 2.7,
+    "passeur": 3.2
+  },
+  "17/12/2026|Borac Banja Luka - Riga FC|Marko Vukcevic": {
+    "buteur": 4.5,
+    "decisif": 3.1,
+    "passeur": 4.1
+  },
+  "17/12/2026|Borac Banja Luka - Riga FC|Reginaldo Ramires": {
+    "buteur": 3.2,
+    "decisif": 2.2,
+    "passeur": 4.8
+  },
+  "17/12/2026|Borac Banja Luka - Riga FC|Marko Regza": {
+    "buteur": 3.5,
+    "decisif": 2.4,
+    "passeur": 5.0
+  },
+  "17/12/2026|Borac Banja Luka - Riga FC|Hrvoje Babic": {
+    "buteur": 4.2,
+    "decisif": 2.9,
+    "passeur": 3.8
+  },
+  "17/12/2026|Borac Banja Luka - Riga FC|Brian Pena": {
+    "buteur": 4.6,
+    "decisif": 3.2,
+    "passeur": 3.4
+  },
+  "17/12/2026|Borac Banja Luka - Riga FC|Muzinga": {
+    "buteur": 4.8,
+    "decisif": 3.4,
+    "passeur": 4.2
+  },
+  "17/12/2026|Braga - Egnatia|Pau Víctor": {
+    "buteur": 1.95,
+    "decisif": 1.45,
+    "passeur": 3.1
+  },
+  "17/12/2026|Braga - Egnatia|Ricardo Horta": {
+    "buteur": 2.2,
+    "decisif": 1.6,
+    "passeur": 2.75
+  },
+  "17/12/2026|Braga - Egnatia|Gabri Martínez": {
+    "buteur": 2.5,
+    "decisif": 1.8,
+    "passeur": 3.4
+  },
+  "17/12/2026|Braga - Egnatia|Fran Navarro": {
+    "buteur": 2.3,
+    "decisif": 1.7,
+    "passeur": 4.5
+  },
+  "17/12/2026|Braga - Egnatia|Roger Fernandes": {
+    "buteur": 2.8,
+    "decisif": 1.95,
+    "passeur": 3.2
+  },
+  "17/12/2026|Braga - Egnatia|João Moutinho": {
+    "buteur": 4.5,
+    "decisif": 2.8,
+    "passeur": 2.5
+  },
+  "17/12/2026|Braga - Egnatia|Attacker Egnatia 1": {
+    "buteur": 5.5,
+    "decisif": 3.8,
+    "passeur": 7.5
+  },
+  "17/12/2026|Braga - Egnatia|Winger Egnatia 2": {
+    "buteur": 6.0,
+    "decisif": 4.2,
+    "passeur": 6.8
+  },
+  "17/12/2026|CSKA Sofia - FC Thun|Leandro Godoy": {
+    "buteur": 2.3,
+    "decisif": 1.65,
+    "passeur": 4.5
+  },
+  "17/12/2026|CSKA Sofia - FC Thun|Joel Zwarts": {
+    "buteur": 2.6,
+    "decisif": 1.85,
+    "passeur": 4.8
+  },
+  "17/12/2026|CSKA Sofia - FC Thun|Stefano Sensi": {
+    "buteur": 3.4,
+    "decisif": 2.1,
+    "passeur": 2.5
+  },
+  "17/12/2026|CSKA Sofia - FC Thun|Jean-Philippe Gbamin": {
+    "buteur": 4.5,
+    "decisif": 2.9,
+    "passeur": 4.0
+  },
+  "17/12/2026|CSKA Sofia - FC Thun|Nico Maier": {
+    "buteur": 3.8,
+    "decisif": 2.5,
+    "passeur": 4.2
+  },
+  "17/12/2026|CSKA Sofia - FC Thun|Attaquant Principal Thun": {
+    "buteur": 3.2,
+    "decisif": 2.2,
+    "passeur": 5.0
+  },
+  "17/12/2026|CSKA Sofia - FC Thun|Milieu Offensif Suisse": {
+    "buteur": 4.2,
+    "decisif": 2.8,
+    "passeur": 3.5
+  },
+  "17/12/2026|CSKA Sofia - FC Thun|Ailier Droit Thun": {
+    "buteur": 4.0,
+    "decisif": 2.7,
+    "passeur": 4.5
+  },
+  "17/12/2026|FC Lugano - Sint-Truidense|Zan Celar": {
+    "buteur": 2.35,
+    "decisif": 1.65,
+    "passeur": 4.5
+  },
+  "17/12/2026|FC Lugano - Sint-Truidense|Mattia Bottani": {
+    "buteur": 3.4,
+    "decisif": 2.1,
+    "passeur": 3.1
+  },
+  "17/12/2026|FC Lugano - Sint-Truidense|Renato Steffen": {
+    "buteur": 2.9,
+    "decisif": 1.85,
+    "passeur": 3.4
+  },
+  "17/12/2026|FC Lugano - Sint-Truidense|Ignacio Aliseda": {
+    "buteur": 3.1,
+    "decisif": 2.0,
+    "passeur": 3.6
+  },
+  "17/12/2026|FC Lugano - Sint-Truidense|Jonathan Sabbatini": {
+    "buteur": 4.5,
+    "decisif": 3.0,
+    "passeur": 4.8
+  },
+  "17/12/2026|FC Lugano - Sint-Truidense|Adriano Bertaccini": {
+    "buteur": 3.2,
+    "decisif": 2.2,
+    "passeur": 4.2
+  },
+  "17/12/2026|FC Lugano - Sint-Truidense|Joel Fujita": {
+    "buteur": 4.8,
+    "decisif": 3.1,
+    "passeur": 3.9
+  },
+  "17/12/2026|FC Lugano - Sint-Truidense|Kahveh Zahiroleslam": {
+    "buteur": 3.8,
+    "decisif": 2.6,
+    "passeur": 4.5
+  },
+  "17/12/2026|FC Lugano - Sint-Truidense|Rihout Horemans": {
+    "buteur": 4.2,
+    "decisif": 2.8,
+    "passeur": 3.8
   }
 }
