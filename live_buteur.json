@@ -3,7 +3,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "AS Monaco - Lincoln Red Imps",
-    "minute": 64,
+    "minute": 65,
     "score_dom": 5,
     "score_ext": 0,
     "faits_match": "Second Half",
@@ -16,7 +16,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:22:37",
+    "maj_live": "22:24:11",
     "classement_live": [
       {
         "Joueur": "Folarin Balogun",
@@ -150,7 +150,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Braga - Egnatia",
-    "minute": 65,
+    "minute": 66,
     "score_dom": 3,
     "score_ext": 2,
     "faits_match": "Second Half",
@@ -163,7 +163,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:22:37",
+    "maj_live": "22:24:11",
     "classement_live": [
       {
         "Joueur": "Pau Víctor",
@@ -192,20 +192,20 @@
         "Poste": "AD",
         "Contexte": "📐 CPA • 🔥 OVER — Capitaine et maître à jouer, décisif sur coups de pied arrêtés.",
         "Score Pré-Match": 87.4,
-        "Score Live": 96.9,
+        "Score Live": 99.5,
         "Cote Buteur": 2.2,
         "Cote Buteur Live": 2.2,
         "Buts Live": 0,
         "Passes D Live": 1,
         "Tirs Cadrés": 1,
-        "Tirs Totaux": 2,
+        "Tirs Totaux": 3,
         "Cartons Jaunes": 0,
         "Remplacé": false,
-        "Ts Dernier Tir": 1797540340.0990412,
+        "Ts Dernier Tir": 1797542611.0351708,
         "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": false,
-        "Conseil Live": ""
+        "Conseil Live": "[+++] 🎯 BUTEUR"
       },
       {
         "Joueur": "Gabri Martínez",
@@ -276,17 +276,18 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "CSKA Sofia - FC Thun",
-    "minute": 62,
-    "score_dom": 2,
+    "minute": 64,
+    "score_dom": 3,
     "score_ext": 0,
     "faits_match": "Second Half",
     "buteurs_live": [
       "⚽ Dinis Almeida (29')",
-      "⚽ Ioannis Pittas (54')"
+      "⚽ Ioannis Pittas (54')",
+      "⚽ Tamimou Ouorou (62')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:22:37",
+    "maj_live": "22:24:11",
     "classement_live": [
       {
         "Joueur": "Leandro Godoy",
@@ -399,7 +400,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "FC Lugano - Sint-Truidense",
-    "minute": 61,
+    "minute": 63,
     "score_dom": 2,
     "score_ext": 0,
     "faits_match": "Second Half",
@@ -409,7 +410,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:22:37",
+    "maj_live": "22:24:11",
     "classement_live": [
       {
         "Joueur": "Renato Steffen",
@@ -438,7 +439,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Ajax Amsterdam - Getafe",
-    "minute": 61,
+    "minute": 62,
     "score_dom": 1,
     "score_ext": 0,
     "faits_match": "Second Half",
@@ -447,7 +448,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:22:37",
+    "maj_live": "22:24:11",
     "classement_live": [
       {
         "Joueur": "Borja Mayoral",
@@ -476,7 +477,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Borac Banja Luka - Riga FC",
-    "minute": 63,
+    "minute": 65,
     "score_dom": 0,
     "score_ext": 4,
     "faits_match": "Second Half",
@@ -488,7 +489,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:22:37",
+    "maj_live": "22:24:11",
     "classement_live": [
       {
         "Joueur": "David Vukovic",
@@ -538,7 +539,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Atalanta - Mjällby AIF",
-    "minute": 61,
+    "minute": 63,
     "score_dom": 3,
     "score_ext": 0,
     "faits_match": "Second Half",
@@ -549,7 +550,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:22:37",
+    "maj_live": "22:24:11",
     "classement_live": [
       {
         "Joueur": "Nicola Zalewski",
