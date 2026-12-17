@@ -12,7 +12,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:24:37",
+    "maj_live": "21:24:59",
     "classement_live": [
       {
         "Joueur": "Edan Diop",
@@ -146,7 +146,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Braga - Egnatia",
-    "minute": 24,
+    "minute": 25,
     "score_dom": 1,
     "score_ext": 0,
     "faits_match": "First Half",
@@ -155,7 +155,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:24:37",
+    "maj_live": "21:24:59",
     "classement_live": [
       {
         "Joueur": "Pau Víctor",
@@ -184,20 +184,20 @@
         "Poste": "AD",
         "Contexte": "📐 CPA • 🔥 OVER — Capitaine et maître à jouer, décisif sur coups de pied arrêtés.",
         "Score Pré-Match": 87.4,
-        "Score Live": 87.4,
+        "Score Live": 97.4,
         "Cote Buteur": 2.2,
         "Cote Buteur Live": 2.2,
         "Buts Live": 0,
         "Passes D Live": 0,
-        "Tirs Cadrés": 0,
-        "Tirs Totaux": 0,
+        "Tirs Cadrés": 1,
+        "Tirs Totaux": 1,
         "Cartons Jaunes": 0,
         "Remplacé": false,
-        "Ts Dernier Tir": 0.0,
-        "Delta Tirs 10m": 0,
+        "Ts Dernier Tir": 1797539100.0421128,
+        "Delta Tirs 10m": 1,
         "Match Ouvert": true,
         "Penalty Taker": false,
-        "Conseil Live": ""
+        "Conseil Live": "[+++] 🎯 BUTEUR"
       },
       {
         "Joueur": "Gabri Martínez",
@@ -268,14 +268,14 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "CSKA Sofia - FC Thun",
-    "minute": 23,
+    "minute": 24,
     "score_dom": 0,
     "score_ext": 0,
     "faits_match": "First Half",
     "buteurs_live": [],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:24:37",
+    "maj_live": "21:24:59",
     "classement_live": [
       {
         "Joueur": "Leandro Godoy",
@@ -389,7 +389,7 @@
     "competition": "Conference League",
     "match": "FC Lugano - Sint-Truidense",
     "minute": 24,
-    "score_dom": 0,
+    "score_dom": 1,
     "score_ext": 0,
     "faits_match": "First Half",
     "buteurs_live": [
@@ -397,7 +397,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:24:37",
+    "maj_live": "21:24:59",
     "classement_live": [
       {
         "Joueur": "Renato Steffen",
@@ -426,7 +426,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Ajax Amsterdam - Getafe",
-    "minute": 23,
+    "minute": 24,
     "score_dom": 1,
     "score_ext": 0,
     "faits_match": "First Half",
@@ -435,7 +435,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:24:37",
+    "maj_live": "21:24:59",
     "classement_live": [
       {
         "Joueur": "Borja Mayoral",
@@ -464,7 +464,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Borac Banja Luka - Riga FC",
-    "minute": 23,
+    "minute": 24,
     "score_dom": 0,
     "score_ext": 1,
     "faits_match": "First Half",
@@ -473,7 +473,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:24:37",
+    "maj_live": "21:24:59",
     "classement_live": [
       {
         "Joueur": "David Vukovic",
@@ -523,16 +523,16 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Atalanta - Mjällby AIF",
-    "minute": 22,
+    "minute": 23,
     "score_dom": 1,
     "score_ext": 0,
-    "faits_match": "First Half",
+    "faits_match": "In Progress",
     "buteurs_live": [
       "⚽ Gianluca Scamacca (7')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:24:37",
+    "maj_live": "21:24:59",
     "classement_live": [
       {
         "Joueur": "Nicola Zalewski",

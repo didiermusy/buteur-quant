@@ -436,5 +436,32 @@
     "buts_finaux": 0,
     "passes_finales": 0,
     "remplace": false
+  },
+  "17/12/2026|Braga - Egnatia|Ricardo Horta": {
+    "sig": "17/12/2026|Braga - Egnatia|Ricardo Horta",
+    "date": "17/12/2026",
+    "competition": "Conference League",
+    "match": "Braga - Egnatia",
+    "joueur": "Ricardo Horta",
+    "equipe": "Braga",
+    "radar_tier": "+++",
+    "tier_initial": "+++",
+    "marche_initial": "🎯 BUTEUR",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 1 tir cadré / 1 tirs",
+      "🔥 Match Ouvert (Over)"
+    ],
+    "score_live_initial": 97.4,
+    "score_pm": 87.4,
+    "cote_alerte": 2.2,
+    "minute_alerte": 25,
+    "score_match_alerte": "1 - 0",
+    "ts_debut": 1797539100.0447907,
+    "heure_debut": "21:25",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": false
   }
 }
