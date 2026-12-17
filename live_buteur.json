@@ -3,10 +3,10 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "AS Monaco - Lincoln Red Imps",
-    "minute": 81,
+    "minute": 83,
     "score_dom": 5,
     "score_ext": 0,
-    "faits_match": "Second Half",
+    "faits_match": "In Progress",
     "buteurs_live": [
       "⚽ Edan Diop (10')",
       "⚽ Folarin Balogun (27')",
@@ -16,7 +16,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:40:08",
+    "maj_live": "22:41:43",
     "classement_live": [
       {
         "Joueur": "Folarin Balogun",
@@ -150,7 +150,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Braga - Egnatia",
-    "minute": 82,
+    "minute": 83,
     "score_dom": 4,
     "score_ext": 2,
     "faits_match": "Second Half",
@@ -164,7 +164,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:40:08",
+    "maj_live": "22:41:43",
     "classement_live": [
       {
         "Joueur": "Pau Víctor",
@@ -277,7 +277,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "CSKA Sofia - FC Thun",
-    "minute": 80,
+    "minute": 81,
     "score_dom": 3,
     "score_ext": 1,
     "faits_match": "Second Half",
@@ -289,7 +289,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:40:08",
+    "maj_live": "22:41:43",
     "classement_live": [
       {
         "Joueur": "Leandro Godoy",
@@ -334,6 +334,27 @@
         "Conseil Live": ""
       },
       {
+        "Joueur": "Stefano Sensi",
+        "Équipe": "CSKA Sofia",
+        "Poste": "MOC",
+        "Contexte": "📐 CPA • 🔥 OVER — Maestro et meilleur passeur de l'équipe, responsable de tous les coups de pied arrêtés.",
+        "Score Pré-Match": 77.0,
+        "Score Live": 79.0,
+        "Cote Buteur": 3.4,
+        "Cote Buteur Live": 3.4,
+        "Buts Live": 0,
+        "Passes D Live": 1,
+        "Tirs Cadrés": 0,
+        "Tirs Totaux": 0,
+        "Cartons Jaunes": 1,
+        "Remplacé": true,
+        "Ts Dernier Tir": 0.0,
+        "Delta Tirs 10m": 0,
+        "Match Ouvert": true,
+        "Penalty Taker": false,
+        "Conseil Live": ""
+      },
+      {
         "Joueur": "Nico Maier",
         "Équipe": "FC Thun",
         "Poste": "AG",
@@ -348,27 +369,6 @@
         "Tirs Totaux": 0,
         "Cartons Jaunes": 0,
         "Remplacé": false,
-        "Ts Dernier Tir": 0.0,
-        "Delta Tirs 10m": 0,
-        "Match Ouvert": true,
-        "Penalty Taker": false,
-        "Conseil Live": ""
-      },
-      {
-        "Joueur": "Stefano Sensi",
-        "Équipe": "CSKA Sofia",
-        "Poste": "MOC",
-        "Contexte": "📐 CPA • 🔥 OVER — Maestro et meilleur passeur de l'équipe, responsable de tous les coups de pied arrêtés.",
-        "Score Pré-Match": 77.0,
-        "Score Live": 77.0,
-        "Cote Buteur": 3.4,
-        "Cote Buteur Live": 3.4,
-        "Buts Live": 0,
-        "Passes D Live": 0,
-        "Tirs Cadrés": 0,
-        "Tirs Totaux": 0,
-        "Cartons Jaunes": 1,
-        "Remplacé": true,
         "Ts Dernier Tir": 0.0,
         "Delta Tirs 10m": 0,
         "Match Ouvert": true,
@@ -402,7 +402,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "FC Lugano - Sint-Truidense",
-    "minute": 79,
+    "minute": 80,
     "score_dom": 2,
     "score_ext": 0,
     "faits_match": "Second Half",
@@ -412,7 +412,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:40:08",
+    "maj_live": "22:41:43",
     "classement_live": [
       {
         "Joueur": "Renato Steffen",
@@ -441,7 +441,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Ajax Amsterdam - Getafe",
-    "minute": 78,
+    "minute": 79,
     "score_dom": 1,
     "score_ext": 0,
     "faits_match": "Second Half",
@@ -450,7 +450,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:40:08",
+    "maj_live": "22:41:43",
     "classement_live": [
       {
         "Joueur": "Borja Mayoral",
@@ -479,20 +479,21 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Borac Banja Luka - Riga FC",
-    "minute": 80,
+    "minute": 82,
     "score_dom": 0,
-    "score_ext": 5,
+    "score_ext": 6,
     "faits_match": "Second Half",
     "buteurs_live": [
       "⚽ Orlando Galo (5')",
       "⚽ Muhammed Badamosi (49')",
       "⚽ Caio Martins (53')",
       "⚽ Samuel Pedro (60')",
-      "⚽ Meissa Diop (71')"
+      "⚽ Meissa Diop (71')",
+      "⚽ Ahmed Ankrah (81')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:40:08",
+    "maj_live": "22:41:43",
     "classement_live": [
       {
         "Joueur": "David Vukovic",
@@ -542,7 +543,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Atalanta - Mjällby AIF",
-    "minute": 79,
+    "minute": 81,
     "score_dom": 3,
     "score_ext": 0,
     "faits_match": "Second Half",
@@ -553,7 +554,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:40:08",
+    "maj_live": "22:41:43",
     "classement_live": [
       {
         "Joueur": "Nicola Zalewski",
