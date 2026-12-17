@@ -1975,18 +1975,19 @@ elif ong == "PREMATCH":
 
         cb1, cb2 = st.columns(2)
         with cb1:
-            if st.button("🔄 Actualiser la compo officielle H-60 (IA Web)", key="btn_h60_one", use_container_width=True):
-                cli = get_gemini_client(api_key)
-                if cli:
-                    with st.spinner("Vérification compo officielle..."):
-                        verd = verifier_compos_web_gemini(cli, modele_ia, v_cur["match"], v_cur["competition"], v_cur["date"], v_cur.get("heure", ""))
-                        if verd.get("compos_publiees"):
-                            v_maj = mb.appliquer_verdict_compos_sur_analyse(v_cur, verd)
-                            sauvegarder_analyse(cle_sel, v_maj)
-                            st.success("Compo officielle appliquée !")
-                            st.rerun()
-                        else:
-                            st.info("Compo officielle pas encore publiée.")
+            if st.button("🔄 Actualiser la compo officielle H-60 (ESPN)", key="btn_h60_one", use_container_width=True):
+                with st.spinner("Vérification compo officielle ESPN..."):
+                    d_str = str(v_cur.get("date", "")).strip()
+                    fmt = "%d/%m/%Y" if "/" in d_str else "%Y-%m-%d"
+                    dt_m = datetime.strptime(d_str, fmt).date()
+                    verd = mb.recuperer_compos_espn_auto(v_cur["match"], dt_m, v_cur.get("competition", ""))
+                    if verd and verd.get("compos_publiees"):
+                        v_maj = mb.appliquer_verdict_compos_sur_analyse(v_cur, verd)
+                        sauvegarder_analyse(cle_sel, v_maj)
+                        st.success("Compo officielle ESPN appliquée !")
+                        st.rerun()
+                    else:
+                        st.info("Compo officielle ESPN pas encore publiée.")
         with cb2:
             if st.button("📡 Envoyer ce match vers le Direct Live", key="btn_send_live", type="primary", use_container_width=True):
                 lv_new = recalculer_live_complet(v_cur, live_jour.get(cle_sel), odds_api_key=odds_api_key)
