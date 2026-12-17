@@ -3,7 +3,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "AS Monaco - Lincoln Red Imps",
-    "minute": 59,
+    "minute": 60,
     "score_dom": 5,
     "score_ext": 0,
     "faits_match": "Second Half",
@@ -16,7 +16,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:17:50",
+    "maj_live": "22:19:26",
     "classement_live": [
       {
         "Joueur": "Folarin Balogun",
@@ -150,7 +150,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Braga - Egnatia",
-    "minute": 59,
+    "minute": 61,
     "score_dom": 3,
     "score_ext": 2,
     "faits_match": "Second Half",
@@ -163,7 +163,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:17:50",
+    "maj_live": "22:19:26",
     "classement_live": [
       {
         "Joueur": "Pau Víctor",
@@ -242,7 +242,7 @@
         "Tirs Cadrés": 0,
         "Tirs Totaux": 0,
         "Cartons Jaunes": 0,
-        "Remplacé": false,
+        "Remplacé": true,
         "Ts Dernier Tir": 0.0,
         "Delta Tirs 10m": 0,
         "Match Ouvert": true,
@@ -276,7 +276,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "CSKA Sofia - FC Thun",
-    "minute": 57,
+    "minute": 59,
     "score_dom": 2,
     "score_ext": 0,
     "faits_match": "Second Half",
@@ -286,7 +286,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:17:50",
+    "maj_live": "22:19:26",
     "classement_live": [
       {
         "Joueur": "Leandro Godoy",
@@ -399,7 +399,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "FC Lugano - Sint-Truidense",
-    "minute": 57,
+    "minute": 58,
     "score_dom": 2,
     "score_ext": 0,
     "faits_match": "Second Half",
@@ -409,7 +409,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:17:50",
+    "maj_live": "22:19:26",
     "classement_live": [
       {
         "Joueur": "Renato Steffen",
@@ -438,7 +438,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Ajax Amsterdam - Getafe",
-    "minute": 56,
+    "minute": 57,
     "score_dom": 1,
     "score_ext": 0,
     "faits_match": "Second Half",
@@ -447,7 +447,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:17:50",
+    "maj_live": "22:19:26",
     "classement_live": [
       {
         "Joueur": "Borja Mayoral",
@@ -476,7 +476,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Borac Banja Luka - Riga FC",
-    "minute": 58,
+    "minute": 60,
     "score_dom": 0,
     "score_ext": 3,
     "faits_match": "Second Half",
@@ -487,7 +487,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:17:50",
+    "maj_live": "22:19:26",
     "classement_live": [
       {
         "Joueur": "David Vukovic",
@@ -537,7 +537,7 @@
     "date": "17/12/2026",
     "competition": "Conference League",
     "match": "Atalanta - Mjällby AIF",
-    "minute": 57,
+    "minute": 58,
     "score_dom": 3,
     "score_ext": 0,
     "faits_match": "Second Half",
@@ -548,7 +548,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:17:50",
+    "maj_live": "22:19:26",
     "classement_live": [
       {
         "Joueur": "Nicola Zalewski",
@@ -564,7 +564,7 @@
         "Tirs Cadrés": 0,
         "Tirs Totaux": 5,
         "Cartons Jaunes": 0,
-        "Remplacé": false,
+        "Remplacé": true,
         "Ts Dernier Tir": 1797542250.3266637,
         "Delta Tirs 10m": 0,
         "Match Ouvert": true,
