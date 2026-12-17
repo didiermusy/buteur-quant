@@ -1261,7 +1261,7 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:04"
+    "maj": "20:07"
   },
   "17/12/2026|Atalanta - Mjällby AIF": {
     "match": "Atalanta - Mjällby AIF",
@@ -1663,7 +1663,7 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:04"
+    "maj": "20:07"
   },
   "17/12/2026|Borac Banja Luka - Riga FC": {
     "match": "Borac Banja Luka - Riga FC",
@@ -1709,7 +1709,7 @@
         "nom": "David Vukovic",
         "equipe": "Borac Banja Luka",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.4,
         "cote_decisif": 2.3,
         "cote_passeur": 3.6,
@@ -1845,7 +1845,7 @@
         "nom": "Reginaldo Ramires",
         "equipe": "Riga FC",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 3.2,
         "cote_decisif": 2.2,
         "cote_passeur": 4.8,
@@ -2023,7 +2023,7 @@
       "match": "Borac Banja Luka - Riga FC",
       "competition": "Conference League",
       "date": "17/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Jovo Lukic",
@@ -2039,16 +2039,16 @@
           "Rang": 1
         },
         {
-          "Joueur": "Reginaldo Ramires",
-          "Équipe": "Riga FC",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 85.7,
-          "Score Décisif": 79.0,
-          "Cote Buteur": 3.2,
-          "Cote Décisif": 2.2,
-          "Contexte": "🎯 PEN • 🔥 OVER — Atout numéro un de l'attaque lettone, principal point de fixation.",
+          "Joueur": "David Vukovic",
+          "Équipe": "Borac Banja Luka",
+          "Poste": "AG",
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 79.0,
+          "Score Décisif": 86.4,
+          "Cote Buteur": 3.4,
+          "Cote Décisif": 2.3,
+          "Contexte": "📐 CPA • 🔥 OVER — Ailier percutant et créatif, chargé des transmissions clés et phases arrêtées.",
           "Rang": 2
         },
         {
@@ -2078,19 +2078,6 @@
           "Rang": 4
         },
         {
-          "Joueur": "David Vukovic",
-          "Équipe": "Borac Banja Luka",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 77.5,
-          "Score Décisif": 84.9,
-          "Cote Buteur": 3.4,
-          "Cote Décisif": 2.3,
-          "Contexte": "📐 CPA • 🔥 OVER — Ailier percutant et créatif, chargé des transmissions clés et phases arrêtées.",
-          "Rang": 5
-        },
-        {
           "Joueur": "Stefan Savic",
           "Équipe": "Borac Banja Luka",
           "Poste": "MOC",
@@ -2101,7 +2088,7 @@
           "Cote Buteur": 4.0,
           "Cote Décisif": 2.7,
           "Contexte": "📐 CPA • 🔥 OVER — Meneur de jeu et rampe de lancement principale pour les phases offensives.",
-          "Rang": 6
+          "Rang": 5
         },
         {
           "Joueur": "Hrvoje Babic",
@@ -2114,7 +2101,7 @@
           "Cote Buteur": 4.2,
           "Cote Décisif": 2.9,
           "Contexte": "📐 CPA • 🔥 OVER — Perroquet de percussion excentré et tireur de corners potentiels.",
-          "Rang": 7
+          "Rang": 6
         },
         {
           "Joueur": "Marko Vukcevic",
@@ -2127,6 +2114,19 @@
           "Cote Buteur": 4.5,
           "Cote Décisif": 3.1,
           "Contexte": "🔥 OVER — Apporte stabilité tactique et projection dans le camp adverse.",
+          "Rang": 7
+        },
+        {
+          "Joueur": "Reginaldo Ramires",
+          "Équipe": "Riga FC",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 71.7,
+          "Score Décisif": 67.0,
+          "Cote Buteur": 3.2,
+          "Cote Décisif": 2.2,
+          "Contexte": "🎯 PEN • 🔥 OVER — Atout numéro un de l'attaque lettone, principal point de fixation.",
           "Rang": 8
         },
         {
@@ -2156,10 +2156,10 @@
           "Rang": 10
         }
       ],
-      "source_compo": "Analyses probables UEFA Conference League",
+      "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "11:22"
+    "maj": "20:07"
   },
   "17/12/2026|Braga - Egnatia": {
     "match": "Braga - Egnatia",
@@ -2573,7 +2573,7 @@
         "nom": "Leandro Godoy",
         "equipe": "CSKA Sofia",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 2.3,
         "cote_decisif": 1.65,
         "cote_passeur": 4.5,
@@ -2607,7 +2607,7 @@
         "nom": "Joel Zwarts",
         "equipe": "CSKA Sofia",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.6,
         "cote_decisif": 1.85,
         "cote_passeur": 4.8,
@@ -2641,7 +2641,7 @@
         "nom": "Stefano Sensi",
         "equipe": "CSKA Sofia",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.4,
         "cote_decisif": 2.1,
         "cote_passeur": 2.5,
@@ -2675,7 +2675,7 @@
         "nom": "Jean-Philippe Gbamin",
         "equipe": "CSKA Sofia",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 4.5,
         "cote_decisif": 2.9,
         "cote_passeur": 4.0,
@@ -2709,7 +2709,7 @@
         "nom": "Nico Maier",
         "equipe": "FC Thun",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.8,
         "cote_decisif": 2.5,
         "cote_passeur": 4.2,
@@ -2854,16 +2854,16 @@
       "match": "CSKA Sofia - FC Thun",
       "competition": "Conference League",
       "date": "17/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Leandro Godoy",
           "Équipe": "CSKA Sofia",
           "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 94.3,
-          "Score Décisif": 85.0,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 95.8,
+          "Score Décisif": 86.5,
           "Cote Buteur": 2.3,
           "Cote Décisif": 1.65,
           "Contexte": "🎯 PEN • 🔥 OVER — Meilleur buteur de l'équipe en Europe, point d'ancrage offensif majeur à domicile.",
@@ -2883,56 +2883,43 @@
           "Rang": 2
         },
         {
-          "Joueur": "Joel Zwarts",
-          "Équipe": "CSKA Sofia",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 83.4,
-          "Score Décisif": 77.7,
-          "Cote Buteur": 2.6,
-          "Cote Décisif": 1.85,
-          "Contexte": "🔥 OVER — Atout offensif puissant complémentaire, volume de tirs élevé dans la surface.",
-          "Rang": 3
-        },
-        {
           "Joueur": "Nico Maier",
           "Équipe": "FC Thun",
           "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 77.2,
-          "Score Décisif": 84.2,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 78.8,
+          "Score Décisif": 85.7,
           "Cote Buteur": 3.8,
           "Cote Décisif": 2.5,
           "Contexte": "📐 CPA • 🔥 OVER — Buteur récent en championnat, principal danger offensif excentré pour Thun.",
-          "Rang": 4
+          "Rang": 3
         },
         {
           "Joueur": "Stefano Sensi",
           "Équipe": "CSKA Sofia",
           "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 75.5,
-          "Score Décisif": 91.7,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 77.0,
+          "Score Décisif": 93.2,
           "Cote Buteur": 3.4,
           "Cote Décisif": 2.1,
           "Contexte": "📐 CPA • 🔥 OVER — Maestro et meilleur passeur de l'équipe, responsable de tous les coups de pied arrêtés.",
-          "Rang": 5
+          "Rang": 4
         },
         {
           "Joueur": "Jean-Philippe Gbamin",
           "Équipe": "CSKA Sofia",
           "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 73.6,
-          "Score Décisif": 78.6,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 75.1,
+          "Score Décisif": 80.1,
           "Cote Buteur": 4.5,
           "Cote Décisif": 2.9,
           "Contexte": "🔥 OVER — Impact physique important au milieu et capacité à se projeter sur les seconds ballons.",
-          "Rang": 6
+          "Rang": 5
         },
         {
           "Joueur": "Ailier Droit Thun",
@@ -2945,7 +2932,7 @@
           "Cote Buteur": 4.0,
           "Cote Décisif": 2.7,
           "Contexte": "🔥 OVER — Percuteur rapide sur le flanc droit pour dynamiser le jeu de contre helvétique.",
-          "Rang": 7
+          "Rang": 6
         },
         {
           "Joueur": "Milieu Offensif Suisse",
@@ -2958,13 +2945,26 @@
           "Cote Buteur": 4.2,
           "Cote Décisif": 2.8,
           "Contexte": "📐 CPA • 🔥 OVER — Rampe de lancement essentielle dans l'animation offensive et les phases de transition.",
+          "Rang": 7
+        },
+        {
+          "Joueur": "Joel Zwarts",
+          "Équipe": "CSKA Sofia",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 69.4,
+          "Score Décisif": 65.7,
+          "Cote Buteur": 2.6,
+          "Cote Décisif": 1.85,
+          "Contexte": "🔥 OVER — Atout offensif puissant complémentaire, volume de tirs élevé dans la surface.",
           "Rang": 8
         }
       ],
-      "source_compo": "UEFA / Flashscore Pré-match",
+      "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "11:23"
+    "maj": "20:07"
   },
   "17/12/2026|FC Lugano - Sint-Truidense": {
     "match": "FC Lugano - Sint-Truidense",
@@ -3413,6 +3413,6 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:04"
+    "maj": "20:07"
   }
 }
