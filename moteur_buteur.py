@@ -464,6 +464,8 @@ def appliquer_verdict_compos_sur_analyse(val_analyse: dict, verdict_compo: dict)
             j_cop["statut_compo"] = "BANC"
         elif any(nj in t or t in nj or (toks and toks[-1] in t) for t in tits):
             j_cop["statut_compo"] = "TITULAIRE OFFICIEL"
+        else:
+            continue
         jb_maj.append(j_cop)
     res_calc = analyser_match_buteurs(
         match_nom=val_analyse["match"],

@@ -466,176 +466,6 @@
     "heure": "21:00",
     "joueurs_bruts": [
       {
-        "nom": "Brian Brobbey",
-        "equipe": "Ajax Amsterdam",
-        "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 2.1,
-        "cote_decisif": 1.55,
-        "cote_passeur": 3.8,
-        "notes": {
-          "tirs_surface": 8.2,
-          "xg_90": 8.0,
-          "duel_defensif": 7.5,
-          "minutes_attendues": 8.5,
-          "forme_recente": 7.8,
-          "tirs_cadres_90": 7.9,
-          "creativite_xa": 6.5,
-          "passes_cles": 6.2,
-          "qualite_service": 7.0,
-          "importance_match": 8.8,
-          "historique_adversaire": 7.2,
-          "momentum_equipe": 8.0
-        },
-        "flags": {
-          "penalty_taker": true,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": true,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Point d'ancrage puissant et principal danger offensif de l'Ajax à domicile."
-      },
-      {
-        "nom": "Chuba Akpom",
-        "equipe": "Ajax Amsterdam",
-        "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 2.3,
-        "cote_decisif": 1.65,
-        "cote_passeur": 4.1,
-        "notes": {
-          "tirs_surface": 7.8,
-          "xg_90": 7.6,
-          "duel_defensif": 7.0,
-          "minutes_attendues": 8.0,
-          "forme_recente": 8.0,
-          "tirs_cadres_90": 7.5,
-          "creativite_xa": 6.8,
-          "passes_cles": 6.5,
-          "qualite_service": 7.2,
-          "importance_match": 8.5,
-          "historique_adversaire": 7.0,
-          "momentum_equipe": 8.0
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": true,
-          "domicile_favori": true,
-          "jeu_aerien_fort": true,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Profil percutant très efficace dans les phases offensives cruciales."
-      },
-      {
-        "nom": "Steven Berghuis",
-        "equipe": "Ajax Amsterdam",
-        "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.0,
-        "cote_decisif": 1.9,
-        "cote_passeur": 2.7,
-        "notes": {
-          "tirs_surface": 6.5,
-          "xg_90": 6.2,
-          "duel_defensif": 7.2,
-          "minutes_attendues": 8.5,
-          "forme_recente": 8.2,
-          "tirs_cadres_90": 6.8,
-          "creativite_xa": 8.8,
-          "passes_cles": 8.6,
-          "qualite_service": 9.0,
-          "importance_match": 8.9,
-          "historique_adversaire": 7.8,
-          "momentum_equipe": 8.0
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Maître à jouer et principal pourvoyeur de caviars sur coups de pied arrêtés."
-      },
-      {
-        "nom": "Mika Godts",
-        "equipe": "Ajax Amsterdam",
-        "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.2,
-        "cote_decisif": 2.05,
-        "cote_passeur": 3.4,
-        "notes": {
-          "tirs_surface": 7.0,
-          "xg_90": 6.8,
-          "duel_defensif": 6.5,
-          "minutes_attendues": 8.0,
-          "forme_recente": 8.1,
-          "tirs_cadres_90": 7.1,
-          "creativite_xa": 7.9,
-          "passes_cles": 7.7,
-          "qualite_service": 8.0,
-          "importance_match": 8.2,
-          "historique_adversaire": 6.8,
-          "momentum_equipe": 8.0
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Ailier percutant capable de faire des différences majeures en un contre un."
-      },
-      {
-        "nom": "Kenneth Taylor",
-        "equipe": "Ajax Amsterdam",
-        "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.5,
-        "cote_decisif": 2.2,
-        "cote_passeur": 3.2,
-        "notes": {
-          "tirs_surface": 6.8,
-          "xg_90": 6.5,
-          "duel_defensif": 7.8,
-          "minutes_attendues": 8.8,
-          "forme_recente": 8.3,
-          "tirs_cadres_90": 6.6,
-          "creativite_xa": 8.0,
-          "passes_cles": 7.9,
-          "qualite_service": 8.1,
-          "importance_match": 8.7,
-          "historique_adversaire": 7.2,
-          "momentum_equipe": 8.0
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Milieu box-to-box influent doté d'une excellente frappe de loin."
-      },
-      {
         "nom": "Borja Mayoral",
         "equipe": "Getafe",
         "poste": "BU",
@@ -668,74 +498,6 @@
           "retour_blessure": false
         },
         "justification_courte": "Menace offensive numéro un de Getafe et tireur attitré des penalties."
-      },
-      {
-        "nom": "Mauro Arambarri",
-        "equipe": "Getafe",
-        "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 4.5,
-        "cote_decisif": 2.9,
-        "cote_passeur": 4.8,
-        "notes": {
-          "tirs_surface": 6.0,
-          "xg_90": 5.8,
-          "duel_defensif": 8.5,
-          "minutes_attendues": 9.0,
-          "forme_recente": 7.8,
-          "tirs_cadres_90": 5.9,
-          "creativite_xa": 7.0,
-          "passes_cles": 6.8,
-          "qualite_service": 7.5,
-          "importance_match": 8.8,
-          "historique_adversaire": 7.0,
-          "momentum_equipe": 7.0
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": true,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Cadre du milieu impliqué dans les transitions et les coups de pied arrêtés."
-      },
-      {
-        "nom": "Carles Perez",
-        "equipe": "Getafe",
-        "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 4.2,
-        "cote_decisif": 2.7,
-        "cote_passeur": 4.5,
-        "notes": {
-          "tirs_surface": 6.5,
-          "xg_90": 6.2,
-          "duel_defensif": 6.0,
-          "minutes_attendues": 8.0,
-          "forme_recente": 7.4,
-          "tirs_cadres_90": 6.3,
-          "creativite_xa": 7.2,
-          "passes_cles": 7.0,
-          "qualite_service": 7.2,
-          "importance_match": 8.5,
-          "historique_adversaire": 6.5,
-          "momentum_equipe": 7.0
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Apporte de la percussion sur l'aile droite et la créativité nécessaire en contre."
       }
     ],
     "contexte_match": {
@@ -752,97 +514,6 @@
       "mode_h60": true,
       "classement_complet": [
         {
-          "Joueur": "Brian Brobbey",
-          "Équipe": "Ajax Amsterdam",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 82.6,
-          "Score Décisif": 75.3,
-          "Cote Buteur": 2.1,
-          "Cote Décisif": 1.55,
-          "Contexte": "🎯 PEN — Point d'ancrage puissant et principal danger offensif de l'Ajax à domicile.",
-          "Rang": 1
-        },
-        {
-          "Joueur": "Chuba Akpom",
-          "Équipe": "Ajax Amsterdam",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 75.2,
-          "Score Décisif": 71.8,
-          "Cote Buteur": 2.3,
-          "Cote Décisif": 1.65,
-          "Contexte": "🚀 Super-Sub — Profil percutant très efficace dans les phases offensives cruciales.",
-          "Rang": 2
-        },
-        {
-          "Joueur": "Kenneth Taylor",
-          "Équipe": "Ajax Amsterdam",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 70.5,
-          "Score Décisif": 79.5,
-          "Cote Buteur": 3.5,
-          "Cote Décisif": 2.2,
-          "Contexte": "📐 CPA — Milieu box-to-box influent doté d'une excellente frappe de loin.",
-          "Rang": 3
-        },
-        {
-          "Joueur": "Mika Godts",
-          "Équipe": "Ajax Amsterdam",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 69.5,
-          "Score Décisif": 75.0,
-          "Cote Buteur": 3.2,
-          "Cote Décisif": 2.05,
-          "Contexte": "Ailier percutant capable de faire des différences majeures en un contre un.",
-          "Rang": 4
-        },
-        {
-          "Joueur": "Steven Berghuis",
-          "Équipe": "Ajax Amsterdam",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 68.2,
-          "Score Décisif": 82.1,
-          "Cote Buteur": 3.0,
-          "Cote Décisif": 1.9,
-          "Contexte": "📐 CPA — Maître à jouer et principal pourvoyeur de caviars sur coups de pied arrêtés.",
-          "Rang": 5
-        },
-        {
-          "Joueur": "Mauro Arambarri",
-          "Équipe": "Getafe",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 67.2,
-          "Score Décisif": 73.1,
-          "Cote Buteur": 4.5,
-          "Cote Décisif": 2.9,
-          "Contexte": "📐 CPA — Cadre du milieu impliqué dans les transitions et les coups de pied arrêtés.",
-          "Rang": 6
-        },
-        {
-          "Joueur": "Carles Perez",
-          "Équipe": "Getafe",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 64.0,
-          "Score Décisif": 69.2,
-          "Cote Buteur": 4.2,
-          "Cote Décisif": 2.7,
-          "Contexte": "Apporte de la percussion sur l'aile droite et la créativité nécessaire en contre.",
-          "Rang": 7
-        },
-        {
           "Joueur": "Borja Mayoral",
           "Équipe": "Getafe",
           "Poste": "BU",
@@ -853,13 +524,13 @@
           "Cote Buteur": 3.8,
           "Cote Décisif": 2.4,
           "Contexte": "🎯 PEN — Menace offensive numéro un de Getafe et tireur attitré des penalties.",
-          "Rang": 8
+          "Rang": 1
         }
       ],
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:48"
+    "maj": "20:51"
   },
   "17/12/2026|AS Monaco - Lincoln Red Imps": {
     "match": "AS Monaco - Lincoln Red Imps",
@@ -936,40 +607,6 @@
         "justification_courte": "En grande forme européenne avec un doublé récent crucial, très percutant."
       },
       {
-        "nom": "Ansu Fati",
-        "equipe": "AS Monaco",
-        "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 1.9,
-        "cote_decisif": 1.45,
-        "cote_passeur": 3.0,
-        "notes": {
-          "tirs_surface": 8.8,
-          "xg_90": 8.5,
-          "duel_defensif": 5.0,
-          "minutes_attendues": 8.0,
-          "forme_recente": 8.5,
-          "tirs_cadres_90": 8.6,
-          "creativite_xa": 8.0,
-          "passes_cles": 7.8,
-          "qualite_service": 8.2,
-          "importance_match": 8.0,
-          "historique_adversaire": 7.8,
-          "momentum_equipe": 8.5
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": true,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Efficace dans la compétition, redoutable par sa percussion et ses tirs."
-      },
-      {
         "nom": "Lamine Camara",
         "equipe": "AS Monaco",
         "poste": "MOC",
@@ -1002,40 +639,6 @@
           "retour_blessure": false
         },
         "justification_courte": "Maestro du milieu, gros potentiel sur les passes clés et coups de pied arrêtés."
-      },
-      {
-        "nom": "Maghnes Akliouche",
-        "equipe": "AS Monaco",
-        "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 2.2,
-        "cote_decisif": 1.6,
-        "cote_passeur": 2.5,
-        "notes": {
-          "tirs_surface": 7.8,
-          "xg_90": 7.5,
-          "duel_defensif": 6.0,
-          "minutes_attendues": 8.5,
-          "forme_recente": 8.2,
-          "tirs_cadres_90": 7.6,
-          "creativite_xa": 8.9,
-          "passes_cles": 8.8,
-          "qualite_service": 9.0,
-          "importance_match": 8.0,
-          "historique_adversaire": 7.5,
-          "momentum_equipe": 8.4
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Créateur hors pair, grand fournisseur de caviars depuis l'aile droite."
       },
       {
         "nom": "Kiko Gomez",
@@ -1180,19 +783,6 @@
           "Rang": 2
         },
         {
-          "Joueur": "Ansu Fati",
-          "Équipe": "AS Monaco",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 86.8,
-          "Score Décisif": 90.3,
-          "Cote Buteur": 1.9,
-          "Cote Décisif": 1.45,
-          "Contexte": "📐 CPA • 🔥 OVER — Efficace dans la compétition, redoutable par sa percussion et ses tirs.",
-          "Rang": 3
-        },
-        {
           "Joueur": "Lamine Camara",
           "Équipe": "AS Monaco",
           "Poste": "MOC",
@@ -1203,20 +793,7 @@
           "Cote Buteur": 2.8,
           "Cote Décisif": 1.9,
           "Contexte": "📐 CPA • 🔥 OVER — Maestro du milieu, gros potentiel sur les passes clés et coups de pied arrêtés.",
-          "Rang": 4
-        },
-        {
-          "Joueur": "Maghnes Akliouche",
-          "Équipe": "AS Monaco",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 81.0,
-          "Score Décisif": 91.5,
-          "Cote Buteur": 2.2,
-          "Cote Décisif": 1.6,
-          "Contexte": "📐 CPA • 🔥 OVER — Créateur hors pair, grand fournisseur de caviars depuis l'aile droite.",
-          "Rang": 5
+          "Rang": 3
         },
         {
           "Joueur": "Kiko Gomez",
@@ -1229,7 +806,7 @@
           "Cote Buteur": 7.5,
           "Cote Décisif": 5.0,
           "Contexte": "🎯 PEN • 🔥 OVER — Principale menace offensive de Lincoln, buteur en phase de ligue.",
-          "Rang": 6
+          "Rang": 4
         },
         {
           "Joueur": "Nano",
@@ -1242,7 +819,7 @@
           "Cote Buteur": 8.0,
           "Cote Décisif": 5.5,
           "Contexte": "🔥 OVER — Ailier capable de fulgurances en contre-attaque pour les visiteurs.",
-          "Rang": 7
+          "Rang": 5
         },
         {
           "Joueur": "Yassine Idrissi",
@@ -1255,13 +832,13 @@
           "Cote Buteur": 8.5,
           "Cote Décisif": 6.0,
           "Contexte": "📐 CPA • 🔥 OVER — Utilisé pour apporter de la vitesse sur le flanc droit et tenter quelques offrandes.",
-          "Rang": 8
+          "Rang": 6
         }
       ],
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:48"
+    "maj": "20:51"
   },
   "17/12/2026|Atalanta - Mjällby AIF": {
     "match": "Atalanta - Mjällby AIF",
@@ -1406,40 +983,6 @@
         "justification_courte": "Maestro technique et principal créateur de passes clés dans le dernier tiers."
       },
       {
-        "nom": "Ademola Lookman",
-        "equipe": "Atalanta",
-        "poste": "AG",
-        "statut_compo": "REMPLAÇANT / ROTATION",
-        "cote_winamax": 2.1,
-        "cote_decisif": 1.55,
-        "cote_passeur": 3.2,
-        "notes": {
-          "tirs_surface": 8.5,
-          "xg_90": 8.3,
-          "duel_defensif": 6.0,
-          "minutes_attendues": 6.0,
-          "forme_recente": 8.8,
-          "tirs_cadres_90": 8.4,
-          "creativite_xa": 8.0,
-          "passes_cles": 7.6,
-          "qualite_service": 8.2,
-          "importance_match": 8.5,
-          "historique_adversaire": 8.2,
-          "momentum_equipe": 9.0
-        },
-        "flags": {
-          "penalty_taker": true,
-          "cpa_taker": false,
-          "super_sub": true,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Facteur X redoutable en sortie de banc ou titulaire selon turnover, explosif."
-      },
-      {
         "nom": "Jacob Bergström",
         "equipe": "Mjällby AIF",
         "poste": "BU",
@@ -1472,74 +1015,6 @@
           "retour_blessure": false
         },
         "justification_courte": "Principal point d'appui offensif du Mjällby, ciblé sur les contres et duels aériens."
-      },
-      {
-        "nom": "Elliot Stroud",
-        "equipe": "Mjällby AIF",
-        "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 5.2,
-        "cote_decisif": 3.8,
-        "cote_passeur": 5.5,
-        "notes": {
-          "tirs_surface": 4.8,
-          "xg_90": 4.6,
-          "duel_defensif": 7.2,
-          "minutes_attendues": 8.5,
-          "forme_recente": 7.4,
-          "tirs_cadres_90": 4.5,
-          "creativite_xa": 6.8,
-          "passes_cles": 6.5,
-          "qualite_service": 6.8,
-          "importance_match": 8.0,
-          "historique_adversaire": 6.2,
-          "momentum_equipe": 7.0
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Activité importante sur le couloir gauche et chargé des transmissions vers l'avant."
-      },
-      {
-        "nom": "Herman Johansson",
-        "equipe": "Mjällby AIF",
-        "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 5.5,
-        "cote_decisif": 4.0,
-        "cote_passeur": 6.0,
-        "notes": {
-          "tirs_surface": 4.5,
-          "xg_90": 4.3,
-          "duel_defensif": 7.5,
-          "minutes_attendues": 8.0,
-          "forme_recente": 7.1,
-          "tirs_cadres_90": 4.2,
-          "creativite_xa": 6.5,
-          "passes_cles": 6.2,
-          "qualite_service": 6.5,
-          "importance_match": 8.0,
-          "historique_adversaire": 6.0,
-          "momentum_equipe": 7.0
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Profil travailleur sur l'aile droite, utile dans l'effort défensif et les contres rapides."
       }
     ],
     "contexte_match": {
@@ -1556,19 +1031,6 @@
       "mode_h60": true,
       "classement_complet": [
         {
-          "Joueur": "Ademola Lookman",
-          "Équipe": "Atalanta",
-          "Poste": "AG",
-          "Statut Compo": "REMPLAÇANT / ROTATION",
-          "Couverture %": 85.0,
-          "Score Buteur": 87.4,
-          "Score Décisif": 87.4,
-          "Cote Buteur": 2.1,
-          "Cote Décisif": 1.55,
-          "Contexte": "🎯 PEN • 🔥 OVER • 🚀 Super-Sub — Facteur X redoutable en sortie de banc ou titulaire selon turnover, explosif.",
-          "Rang": 1
-        },
-        {
           "Joueur": "Nicola Zalewski",
           "Équipe": "Atalanta",
           "Poste": "AG",
@@ -1579,7 +1041,7 @@
           "Cote Buteur": 2.75,
           "Cote Décisif": 1.95,
           "Contexte": "📐 CPA • 🔥 OVER — Excellente qualité de percussion et danger permanent sur les phases de transition et CPA.",
-          "Rang": 2
+          "Rang": 1
         },
         {
           "Joueur": "Nikola Krstović",
@@ -1592,7 +1054,7 @@
           "Cote Buteur": 1.9,
           "Cote Décisif": 1.45,
           "Contexte": "🎯 PEN • 🔥 OVER — Point d'ancrage offensif majeur de la Dea à domicile, très gros volume de tirs.",
-          "Rang": 3
+          "Rang": 2
         },
         {
           "Joueur": "Jacob Bergström",
@@ -1605,7 +1067,7 @@
           "Cote Buteur": 4.5,
           "Cote Décisif": 3.2,
           "Contexte": "🎯 PEN • 🔥 OVER — Principal point d'appui offensif du Mjällby, ciblé sur les contres et duels aériens.",
-          "Rang": 4
+          "Rang": 3
         },
         {
           "Joueur": "Mario Pašalić",
@@ -1618,7 +1080,7 @@
           "Cote Buteur": 2.6,
           "Cote Décisif": 1.85,
           "Contexte": "🔥 OVER — Appels tranchants depuis le milieu, redoutable dans la surface adverse.",
-          "Rang": 5
+          "Rang": 4
         },
         {
           "Joueur": "Charles De Ketelaere",
@@ -1631,39 +1093,13 @@
           "Cote Buteur": 2.4,
           "Cote Décisif": 1.7,
           "Contexte": "📐 CPA • 🔥 OVER — Maestro technique et principal créateur de passes clés dans le dernier tiers.",
-          "Rang": 6
-        },
-        {
-          "Joueur": "Elliot Stroud",
-          "Équipe": "Mjällby AIF",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 63.6,
-          "Score Décisif": 74.6,
-          "Cote Buteur": 5.2,
-          "Cote Décisif": 3.8,
-          "Contexte": "📐 CPA • 🔥 OVER — Activité importante sur le couloir gauche et chargé des transmissions vers l'avant.",
-          "Rang": 7
-        },
-        {
-          "Joueur": "Herman Johansson",
-          "Équipe": "Mjällby AIF",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 61.2,
-          "Score Décisif": 68.7,
-          "Cote Buteur": 5.5,
-          "Cote Décisif": 4.0,
-          "Contexte": "🔥 OVER — Profil travailleur sur l'aile droite, utile dans l'effort défensif et les contres rapides.",
-          "Rang": 8
+          "Rang": 5
         }
       ],
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:48"
+    "maj": "20:51"
   },
   "17/12/2026|Borac Banja Luka - Riga FC": {
     "match": "Borac Banja Luka - Riga FC",
@@ -1671,40 +1107,6 @@
     "date": "17/12/2026",
     "heure": "21:00",
     "joueurs_bruts": [
-      {
-        "nom": "Jovo Lukic",
-        "equipe": "Borac Banja Luka",
-        "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 2.75,
-        "cote_decisif": 1.95,
-        "cote_passeur": 4.5,
-        "notes": {
-          "tirs_surface": 7.8,
-          "xg_90": 7.5,
-          "duel_defensif": 6.5,
-          "minutes_attendues": 8.5,
-          "forme_recente": 8.0,
-          "tirs_cadres_90": 7.6,
-          "creativite_xa": 6.2,
-          "passes_cles": 6.0,
-          "qualite_service": 7.0,
-          "importance_match": 9.0,
-          "historique_adversaire": 7.2,
-          "momentum_equipe": 8.2
-        },
-        "flags": {
-          "penalty_taker": true,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": true,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Point d'ancrage offensif et principal tireur de penalties pour Borac à domicile."
-      },
       {
         "nom": "David Vukovic",
         "equipe": "Borac Banja Luka",
@@ -1740,108 +1142,6 @@
         "justification_courte": "Ailier percutant et créatif, chargé des transmissions clés et phases arrêtées."
       },
       {
-        "nom": "Enver Kulasin",
-        "equipe": "Borac Banja Luka",
-        "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.6,
-        "cote_decisif": 2.45,
-        "cote_passeur": 3.9,
-        "notes": {
-          "tirs_surface": 7.2,
-          "xg_90": 6.9,
-          "duel_defensif": 7.4,
-          "minutes_attendues": 8.0,
-          "forme_recente": 7.9,
-          "tirs_cadres_90": 7.1,
-          "creativite_xa": 7.2,
-          "passes_cles": 7.1,
-          "qualite_service": 7.5,
-          "importance_match": 8.5,
-          "historique_adversaire": 6.8,
-          "momentum_equipe": 8.0
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Profondeur sur l'aile droite et gros volume de courses dans le couloir."
-      },
-      {
-        "nom": "Stefan Savic",
-        "equipe": "Borac Banja Luka",
-        "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 4.0,
-        "cote_decisif": 2.7,
-        "cote_passeur": 3.2,
-        "notes": {
-          "tirs_surface": 6.5,
-          "xg_90": 6.2,
-          "duel_defensif": 7.6,
-          "minutes_attendues": 8.5,
-          "forme_recente": 8.2,
-          "tirs_cadres_90": 6.4,
-          "creativite_xa": 8.4,
-          "passes_cles": 8.3,
-          "qualite_service": 8.5,
-          "importance_match": 8.8,
-          "historique_adversaire": 7.1,
-          "momentum_equipe": 8.2
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Meneur de jeu et rampe de lancement principale pour les phases offensives."
-      },
-      {
-        "nom": "Marko Vukcevic",
-        "equipe": "Borac Banja Luka",
-        "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 4.5,
-        "cote_decisif": 3.1,
-        "cote_passeur": 4.1,
-        "notes": {
-          "tirs_surface": 6.1,
-          "xg_90": 5.8,
-          "duel_defensif": 7.9,
-          "minutes_attendues": 7.8,
-          "forme_recente": 7.8,
-          "tirs_cadres_90": 6.0,
-          "creativite_xa": 7.0,
-          "passes_cles": 7.2,
-          "qualite_service": 7.6,
-          "importance_match": 8.2,
-          "historique_adversaire": 6.7,
-          "momentum_equipe": 8.0
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Apporte stabilité tactique et projection dans le camp adverse."
-      },
-      {
         "nom": "Reginaldo Ramires",
         "equipe": "Riga FC",
         "poste": "BU",
@@ -1874,142 +1174,6 @@
           "retour_blessure": false
         },
         "justification_courte": "Atout numéro un de l'attaque lettone, principal point de fixation."
-      },
-      {
-        "nom": "Marko Regza",
-        "equipe": "Riga FC",
-        "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.5,
-        "cote_decisif": 2.4,
-        "cote_passeur": 5.0,
-        "notes": {
-          "tirs_surface": 7.4,
-          "xg_90": 7.1,
-          "duel_defensif": 6.8,
-          "minutes_attendues": 8.0,
-          "forme_recente": 7.4,
-          "tirs_cadres_90": 7.2,
-          "creativite_xa": 6.1,
-          "passes_cles": 6.0,
-          "qualite_service": 6.9,
-          "importance_match": 8.8,
-          "historique_adversaire": 6.9,
-          "momentum_equipe": 7.2
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": true,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Puissant attaquant de soutien utile dans la surface et le jeu aérien."
-      },
-      {
-        "nom": "Hrvoje Babic",
-        "equipe": "Riga FC",
-        "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 4.2,
-        "cote_decisif": 2.9,
-        "cote_passeur": 3.8,
-        "notes": {
-          "tirs_surface": 6.6,
-          "xg_90": 6.4,
-          "duel_defensif": 7.2,
-          "minutes_attendues": 8.2,
-          "forme_recente": 7.6,
-          "tirs_cadres_90": 6.5,
-          "creativite_xa": 7.4,
-          "passes_cles": 7.5,
-          "qualite_service": 7.8,
-          "importance_match": 8.5,
-          "historique_adversaire": 6.8,
-          "momentum_equipe": 7.2
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Perroquet de percussion excentré et tireur de corners potentiels."
-      },
-      {
-        "nom": "Brian Pena",
-        "equipe": "Riga FC",
-        "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 4.6,
-        "cote_decisif": 3.2,
-        "cote_passeur": 3.4,
-        "notes": {
-          "tirs_surface": 6.2,
-          "xg_90": 6.0,
-          "duel_defensif": 7.0,
-          "minutes_attendues": 8.0,
-          "forme_recente": 7.5,
-          "tirs_cadres_90": 6.1,
-          "creativite_xa": 8.1,
-          "passes_cles": 8.0,
-          "qualite_service": 8.2,
-          "importance_match": 8.5,
-          "historique_adversaire": 6.7,
-          "momentum_equipe": 7.2
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Animateur axial capable de trouver des décalages dans les petits espaces."
-      },
-      {
-        "nom": "Muzinga",
-        "equipe": "Riga FC",
-        "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 4.8,
-        "cote_decisif": 3.4,
-        "cote_passeur": 4.2,
-        "notes": {
-          "tirs_surface": 6.0,
-          "xg_90": 5.7,
-          "duel_defensif": 7.5,
-          "minutes_attendues": 7.8,
-          "forme_recente": 7.3,
-          "tirs_cadres_90": 5.9,
-          "creativite_xa": 6.9,
-          "passes_cles": 7.0,
-          "qualite_service": 7.4,
-          "importance_match": 8.2,
-          "historique_adversaire": 6.6,
-          "momentum_equipe": 7.2
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Apporte de la vitesse en transition rapide sur le flanc droit."
       }
     ],
     "contexte_match": {
@@ -2026,19 +1190,6 @@
       "mode_h60": true,
       "classement_complet": [
         {
-          "Joueur": "Jovo Lukic",
-          "Équipe": "Borac Banja Luka",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 86.5,
-          "Score Décisif": 80.9,
-          "Cote Buteur": 2.75,
-          "Cote Décisif": 1.95,
-          "Contexte": "🎯 PEN • 🔥 OVER — Point d'ancrage offensif et principal tireur de penalties pour Borac à domicile.",
-          "Rang": 1
-        },
-        {
           "Joueur": "David Vukovic",
           "Équipe": "Borac Banja Luka",
           "Poste": "AG",
@@ -2049,72 +1200,7 @@
           "Cote Buteur": 3.4,
           "Cote Décisif": 2.3,
           "Contexte": "📐 CPA • 🔥 OVER — Ailier percutant et créatif, chargé des transmissions clés et phases arrêtées.",
-          "Rang": 2
-        },
-        {
-          "Joueur": "Marko Regza",
-          "Équipe": "Riga FC",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 78.2,
-          "Score Décisif": 74.1,
-          "Cote Buteur": 3.5,
-          "Cote Décisif": 2.4,
-          "Contexte": "🔥 OVER — Puissant attaquant de soutien utile dans la surface et le jeu aérien.",
-          "Rang": 3
-        },
-        {
-          "Joueur": "Enver Kulasin",
-          "Équipe": "Borac Banja Luka",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 77.9,
-          "Score Décisif": 79.1,
-          "Cote Buteur": 3.6,
-          "Cote Décisif": 2.45,
-          "Contexte": "🔥 OVER — Profondeur sur l'aile droite et gros volume de courses dans le couloir.",
-          "Rang": 4
-        },
-        {
-          "Joueur": "Stefan Savic",
-          "Équipe": "Borac Banja Luka",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 75.4,
-          "Score Décisif": 87.2,
-          "Cote Buteur": 4.0,
-          "Cote Décisif": 2.7,
-          "Contexte": "📐 CPA • 🔥 OVER — Meneur de jeu et rampe de lancement principale pour les phases offensives.",
-          "Rang": 5
-        },
-        {
-          "Joueur": "Hrvoje Babic",
-          "Équipe": "Riga FC",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 73.8,
-          "Score Décisif": 81.8,
-          "Cote Buteur": 4.2,
-          "Cote Décisif": 2.9,
-          "Contexte": "📐 CPA • 🔥 OVER — Perroquet de percussion excentré et tireur de corners potentiels.",
-          "Rang": 6
-        },
-        {
-          "Joueur": "Marko Vukcevic",
-          "Équipe": "Borac Banja Luka",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 71.9,
-          "Score Décisif": 76.5,
-          "Cote Buteur": 4.5,
-          "Cote Décisif": 3.1,
-          "Contexte": "🔥 OVER — Apporte stabilité tactique et projection dans le camp adverse.",
-          "Rang": 7
+          "Rang": 1
         },
         {
           "Joueur": "Reginaldo Ramires",
@@ -2127,39 +1213,13 @@
           "Cote Buteur": 3.2,
           "Cote Décisif": 2.2,
           "Contexte": "🎯 PEN • 🔥 OVER — Atout numéro un de l'attaque lettone, principal point de fixation.",
-          "Rang": 8
-        },
-        {
-          "Joueur": "Brian Pena",
-          "Équipe": "Riga FC",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 71.0,
-          "Score Décisif": 83.1,
-          "Cote Buteur": 4.6,
-          "Cote Décisif": 3.2,
-          "Contexte": "📐 CPA • 🔥 OVER — Animateur axial capable de trouver des décalages dans les petits espaces.",
-          "Rang": 9
-        },
-        {
-          "Joueur": "Muzinga",
-          "Équipe": "Riga FC",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 69.7,
-          "Score Décisif": 74.4,
-          "Cote Buteur": 4.8,
-          "Cote Décisif": 3.4,
-          "Contexte": "🔥 OVER — Apporte de la vitesse en transition rapide sur le flanc droit.",
-          "Rang": 10
+          "Rang": 2
         }
       ],
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:48"
+    "maj": "20:51"
   },
   "17/12/2026|Braga - Egnatia": {
     "match": "Braga - Egnatia",
@@ -2304,40 +1364,6 @@
         "justification_courte": "Redoutable finisseur en sortie de banc pour dynamiser l'attaque."
       },
       {
-        "nom": "Roger Fernandes",
-        "equipe": "Braga",
-        "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 2.8,
-        "cote_decisif": 1.95,
-        "cote_passeur": 3.2,
-        "notes": {
-          "tirs_surface": 7.2,
-          "xg_90": 7.0,
-          "duel_defensif": 7.2,
-          "minutes_attendues": 7.5,
-          "forme_recente": 8.0,
-          "tirs_cadres_90": 7.1,
-          "creativite_xa": 8.2,
-          "passes_cles": 8.0,
-          "qualite_service": 8.3,
-          "importance_match": 8.0,
-          "historique_adversaire": 7.2,
-          "momentum_equipe": 8.4
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Ailier très actif dans la création de décalages et le dernier geste."
-      },
-      {
         "nom": "João Moutinho",
         "equipe": "Braga",
         "poste": "MOC",
@@ -2370,74 +1396,6 @@
           "retour_blessure": false
         },
         "justification_courte": "Rampe de lancement tactique, excellent pour alimenter les attaquants en passes clés."
-      },
-      {
-        "nom": "Attacker Egnatia 1",
-        "equipe": "Egnatia",
-        "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 5.5,
-        "cote_decisif": 3.8,
-        "cote_passeur": 7.5,
-        "notes": {
-          "tirs_surface": 5.5,
-          "xg_90": 5.2,
-          "duel_defensif": 5.0,
-          "minutes_attendues": 8.5,
-          "forme_recente": 7.2,
-          "tirs_cadres_90": 5.3,
-          "creativite_xa": 5.0,
-          "passes_cles": 4.8,
-          "qualite_service": 6.0,
-          "importance_match": 8.0,
-          "historique_adversaire": 6.5,
-          "momentum_equipe": 7.5
-        },
-        "flags": {
-          "penalty_taker": true,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": true,
-          "retour_blessure": false
-        },
-        "justification_courte": "Principal point d'ancrage en contre-attaque pour l'équipe albanaise."
-      },
-      {
-        "nom": "Winger Egnatia 2",
-        "equipe": "Egnatia",
-        "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 6.0,
-        "cote_decisif": 4.2,
-        "cote_passeur": 6.8,
-        "notes": {
-          "tirs_surface": 5.0,
-          "xg_90": 4.9,
-          "duel_defensif": 5.5,
-          "minutes_attendues": 8.0,
-          "forme_recente": 7.0,
-          "tirs_cadres_90": 4.8,
-          "creativite_xa": 5.5,
-          "passes_cles": 5.2,
-          "qualite_service": 6.2,
-          "importance_match": 8.0,
-          "historique_adversaire": 6.0,
-          "momentum_equipe": 7.5
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": true,
-          "retour_blessure": false
-        },
-        "justification_courte": "Chargé de dynamiser les transitions rapides sur l'aile opposée."
       }
     ],
     "contexte_match": {
@@ -2493,19 +1451,6 @@
           "Rang": 3
         },
         {
-          "Joueur": "Roger Fernandes",
-          "Équipe": "Braga",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 77.7,
-          "Score Décisif": 85.9,
-          "Cote Buteur": 2.8,
-          "Cote Décisif": 1.95,
-          "Contexte": "📐 CPA • 🔥 OVER — Ailier très actif dans la création de décalages et le dernier geste.",
-          "Rang": 4
-        },
-        {
           "Joueur": "João Moutinho",
           "Équipe": "Braga",
           "Poste": "MOC",
@@ -2516,20 +1461,7 @@
           "Cote Buteur": 4.5,
           "Cote Décisif": 2.8,
           "Contexte": "📐 CPA • 🔥 OVER — Rampe de lancement tactique, excellent pour alimenter les attaquants en passes clés.",
-          "Rang": 5
-        },
-        {
-          "Joueur": "Attacker Egnatia 1",
-          "Équipe": "Egnatia",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 67.1,
-          "Score Décisif": 67.7,
-          "Cote Buteur": 5.5,
-          "Cote Décisif": 3.8,
-          "Contexte": "🎯 PEN • 🔥 OVER — Principal point d'ancrage en contre-attaque pour l'équipe albanaise.",
-          "Rang": 6
+          "Rang": 4
         },
         {
           "Joueur": "Fran Navarro",
@@ -2542,26 +1474,13 @@
           "Cote Buteur": 2.3,
           "Cote Décisif": 1.7,
           "Contexte": "🔥 OVER • 🚀 Super-Sub — Redoutable finisseur en sortie de banc pour dynamiser l'attaque.",
-          "Rang": 7
-        },
-        {
-          "Joueur": "Winger Egnatia 2",
-          "Équipe": "Egnatia",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 60.2,
-          "Score Décisif": 67.5,
-          "Cote Buteur": 6.0,
-          "Cote Décisif": 4.2,
-          "Contexte": "📐 CPA • 🔥 OVER — Chargé de dynamiser les transitions rapides sur l'aile opposée.",
-          "Rang": 8
+          "Rang": 5
         }
       ],
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:48"
+    "maj": "20:51"
   },
   "17/12/2026|CSKA Sofia - FC Thun": {
     "match": "CSKA Sofia - FC Thun",
@@ -2738,109 +1657,6 @@
           "retour_blessure": false
         },
         "justification_courte": "Buteur récent en championnat, principal danger offensif excentré pour Thun."
-      },
-      {
-        "nom": "Attaquant Principal Thun",
-        "equipe": "FC Thun",
-        "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.2,
-        "cote_decisif": 2.2,
-        "cote_passeur": 5.0,
-        "notes": {
-          "tirs_surface": 7.5,
-          "xg_90": 7.4,
-          "duel_defensif": 5.8,
-          "minutes_attendues": 8.5,
-          "forme_recente": 7.8,
-          "tirs_cadres_90": 7.2,
-          "creativite_xa": 5.5,
-          "passes_cles": 5.2,
-          "qualite_service": 6.5,
-          "importance_match": 8.5,
-          "historique_adversaire": 7.0,
-          "momentum_equipe": 7.4
-        },
-        "flags": {
-          "penalty_taker": true,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": true,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Référence offensive de pointe pour exploiter les moindres largesses de la défense bulgare."
-      },
-      {
-        "nom": "Milieu Offensif Suisse",
-        "equipe": "FC Thun",
-        "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 4.2,
-        "cote_decisif": 2.8,
-        "cote_passeur": 3.5,
-        "notes": {
-          "tirs_surface": 6.2,
-          "xg_90": 6.0,
-          "duel_defensif": 6.8,
-          "minutes_attendues": 8.5,
-          "forme_recente": 7.9,
-          "tirs_cadres_90": 5.9,
-          "creativite_xa": 8.4,
-          "passes_cles": 8.1,
-          "qualite_service": 8.2,
-          "importance_match": 8.5,
-          "historique_adversaire": 7.2,
-          "momentum_equipe": 7.6
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_capacitor": true,
-        "justification_courte": "Rampe de lancement essentielle dans l'animation offensive et les phases de transition."
-      },
-      {
-        "nom": "Ailier Droit Thun",
-        "equipe": "FC Thun",
-        "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 4.0,
-        "cote_decisif": 2.7,
-        "cote_passeur": 4.5,
-        "notes": {
-          "tirs_surface": 6.8,
-          "xg_90": 6.5,
-          "duel_defensif": 6.2,
-          "minutes_attendues": 8.0,
-          "forme_recente": 7.7,
-          "tirs_cadres_90": 6.4,
-          "creativite_xa": 7.0,
-          "passes_cles": 6.8,
-          "qualite_service": 7.2,
-          "importance_match": 8.2,
-          "historique_adversaire": 6.8,
-          "momentum_equipe": 7.4
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Percuteur rapide sur le flanc droit pour dynamiser le jeu de contre helvétique."
       }
     ],
     "contexte_match": {
@@ -2870,19 +1686,6 @@
           "Rang": 1
         },
         {
-          "Joueur": "Attaquant Principal Thun",
-          "Équipe": "FC Thun",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 83.6,
-          "Score Décisif": 76.6,
-          "Cote Buteur": 3.2,
-          "Cote Décisif": 2.2,
-          "Contexte": "🎯 PEN • 🔥 OVER — Référence offensive de pointe pour exploiter les moindres largesses de la défense bulgare.",
-          "Rang": 2
-        },
-        {
           "Joueur": "Nico Maier",
           "Équipe": "FC Thun",
           "Poste": "AG",
@@ -2893,7 +1696,7 @@
           "Cote Buteur": 3.8,
           "Cote Décisif": 2.5,
           "Contexte": "📐 CPA • 🔥 OVER — Buteur récent en championnat, principal danger offensif excentré pour Thun.",
-          "Rang": 3
+          "Rang": 2
         },
         {
           "Joueur": "Stefano Sensi",
@@ -2906,7 +1709,7 @@
           "Cote Buteur": 3.4,
           "Cote Décisif": 2.1,
           "Contexte": "📐 CPA • 🔥 OVER — Maestro et meilleur passeur de l'équipe, responsable de tous les coups de pied arrêtés.",
-          "Rang": 4
+          "Rang": 3
         },
         {
           "Joueur": "Jean-Philippe Gbamin",
@@ -2919,33 +1722,7 @@
           "Cote Buteur": 4.5,
           "Cote Décisif": 2.9,
           "Contexte": "🔥 OVER — Impact physique important au milieu et capacité à se projeter sur les seconds ballons.",
-          "Rang": 5
-        },
-        {
-          "Joueur": "Ailier Droit Thun",
-          "Équipe": "FC Thun",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 73.3,
-          "Score Décisif": 76.4,
-          "Cote Buteur": 4.0,
-          "Cote Décisif": 2.7,
-          "Contexte": "🔥 OVER — Percuteur rapide sur le flanc droit pour dynamiser le jeu de contre helvétique.",
-          "Rang": 6
-        },
-        {
-          "Joueur": "Milieu Offensif Suisse",
-          "Équipe": "FC Thun",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 72.0,
-          "Score Décisif": 85.3,
-          "Cote Buteur": 4.2,
-          "Cote Décisif": 2.8,
-          "Contexte": "📐 CPA • 🔥 OVER — Rampe de lancement essentielle dans l'animation offensive et les phases de transition.",
-          "Rang": 7
+          "Rang": 4
         },
         {
           "Joueur": "Joel Zwarts",
@@ -2958,13 +1735,13 @@
           "Cote Buteur": 2.6,
           "Cote Décisif": 1.85,
           "Contexte": "🔥 OVER — Atout offensif puissant complémentaire, volume de tirs élevé dans la surface.",
-          "Rang": 8
+          "Rang": 5
         }
       ],
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:48"
+    "maj": "20:51"
   },
   "17/12/2026|FC Lugano - Sint-Truidense": {
     "match": "FC Lugano - Sint-Truidense",
@@ -2972,74 +1749,6 @@
     "date": "17/12/2026",
     "heure": "21:00",
     "joueurs_bruts": [
-      {
-        "nom": "Zan Celar",
-        "equipe": "FC Lugano",
-        "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 2.35,
-        "cote_decisif": 1.65,
-        "cote_passeur": 4.5,
-        "notes": {
-          "tirs_surface": 8.5,
-          "xg_90": 8.4,
-          "duel_defensif": 6.5,
-          "minutes_attendues": 9.0,
-          "forme_recente": 8.2,
-          "tirs_cadres_90": 8.3,
-          "creativite_xa": 6.0,
-          "passes_cles": 6.2,
-          "qualite_service": 7.5,
-          "importance_match": 8.8,
-          "historique_adversaire": 7.5,
-          "momentum_equipe": 8.0
-        },
-        "flags": {
-          "penalty_taker": true,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": true,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Principal point d'ancrage offensif et tireur de penalties pour Lugano à domicile."
-      },
-      {
-        "nom": "Mattia Bottani",
-        "equipe": "FC Lugano",
-        "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.4,
-        "cote_decisif": 2.1,
-        "cote_passeur": 3.1,
-        "notes": {
-          "tirs_surface": 7.0,
-          "xg_90": 6.8,
-          "duel_defensif": 7.0,
-          "minutes_attendues": 8.5,
-          "forme_recente": 7.8,
-          "tirs_cadres_90": 7.1,
-          "creativite_xa": 8.6,
-          "passes_cles": 8.8,
-          "qualite_service": 8.5,
-          "importance_match": 8.5,
-          "historique_adversaire": 7.8,
-          "momentum_equipe": 8.0
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Créateur numéro un et principal exécutant des coups de pied arrêtés."
-      },
       {
         "nom": "Renato Steffen",
         "equipe": "FC Lugano",
@@ -3073,210 +1782,6 @@
           "retour_blessure": false
         },
         "justification_courte": "Impact constant sur l'aile droite, fort volume de centres et danger permanent."
-      },
-      {
-        "nom": "Ignacio Aliseda",
-        "equipe": "FC Lugano",
-        "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.1,
-        "cote_decisif": 2.0,
-        "cote_passeur": 3.6,
-        "notes": {
-          "tirs_surface": 7.8,
-          "xg_90": 7.6,
-          "duel_defensif": 6.8,
-          "minutes_attendues": 8.2,
-          "forme_recente": 7.9,
-          "tirs_cadres_90": 7.8,
-          "creativite_xa": 7.5,
-          "passes_cles": 7.2,
-          "qualite_service": 7.6,
-          "importance_match": 8.2,
-          "historique_adversaire": 7.4,
-          "momentum_equipe": 8.0
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Perroquet technique capable de rentrer sur son pied droit pour frapper."
-      },
-      {
-        "nom": "Jonathan Sabbatini",
-        "equipe": "FC Lugano",
-        "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 4.5,
-        "cote_decisif": 3.0,
-        "cote_passeur": 4.8,
-        "notes": {
-          "tirs_surface": 6.0,
-          "xg_90": 5.8,
-          "duel_defensif": 8.5,
-          "minutes_attendues": 9.0,
-          "forme_recente": 7.5,
-          "tirs_cadres_90": 6.0,
-          "creativite_xa": 6.5,
-          "passes_cles": 6.8,
-          "qualite_service": 7.0,
-          "importance_match": 8.5,
-          "historique_adversaire": 7.5,
-          "momentum_equipe": 8.0
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": true,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Milieu box-to-box dangereux sur les secondes balles et phases arrêtées."
-      },
-      {
-        "nom": "Adriano Bertaccini",
-        "equipe": "Sint-Truidense",
-        "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.2,
-        "cote_decisif": 2.2,
-        "cote_passeur": 4.2,
-        "notes": {
-          "tirs_surface": 8.0,
-          "xg_90": 7.9,
-          "duel_defensif": 6.2,
-          "minutes_attendues": 8.8,
-          "forme_recente": 8.4,
-          "tirs_cadres_90": 8.0,
-          "creativite_xa": 6.2,
-          "passes_cles": 6.5,
-          "qualite_service": 7.2,
-          "importance_match": 8.5,
-          "historique_adversaire": 7.2,
-          "momentum_equipe": 8.5
-        },
-        "flags": {
-          "penalty_taker": true,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Atout offensif numéro un des Belges, efficace en contre-attaque."
-      },
-      {
-        "nom": "Joel Fujita",
-        "equipe": "Sint-Truidense",
-        "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 4.8,
-        "cote_decisif": 3.1,
-        "cote_passeur": 3.9,
-        "notes": {
-          "tirs_surface": 6.2,
-          "xg_90": 6.0,
-          "duel_defensif": 8.0,
-          "minutes_attendues": 9.0,
-          "forme_recente": 8.1,
-          "tirs_cadres_90": 6.3,
-          "creativite_xa": 7.8,
-          "passes_cles": 7.9,
-          "qualite_service": 8.0,
-          "importance_match": 8.5,
-          "historique_adversaire": 7.5,
-          "momentum_equipe": 8.5
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Plaque tournante du milieu de terrain, oriente le jeu et distille des passes clés."
-      },
-      {
-        "nom": "Kahveh Zahiroleslam",
-        "equipe": "Sint-Truidense",
-        "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.8,
-        "cote_decisif": 2.6,
-        "cote_passeur": 4.5,
-        "notes": {
-          "tirs_surface": 7.2,
-          "xg_90": 7.0,
-          "duel_defensif": 6.9,
-          "minutes_attendues": 8.2,
-          "forme_recente": 8.0,
-          "tirs_cadres_90": 7.1,
-          "creativite_xa": 6.8,
-          "passes_cles": 6.7,
-          "qualite_service": 7.4,
-          "importance_match": 8.2,
-          "historique_adversaire": 7.0,
-          "momentum_equipe": 8.5
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": true,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Ailier percutant doté d'un bon jeu sans ballon dans la surface."
-      },
-      {
-        "nom": "Rihout Horemans",
-        "equipe": "Sint-Truidense",
-        "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 4.2,
-        "cote_decisif": 2.8,
-        "cote_passeur": 3.8,
-        "notes": {
-          "tirs_surface": 6.5,
-          "xg_90": 6.3,
-          "duel_defensif": 7.8,
-          "minutes_attendues": 8.8,
-          "forme_recente": 7.8,
-          "tirs_cadres_90": 6.4,
-          "creativite_xa": 8.0,
-          "passes_cles": 8.1,
-          "qualite_service": 8.3,
-          "importance_match": 8.3,
-          "historique_adversaire": 7.2,
-          "momentum_equipe": 8.5
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Très actif dans couloir droit, gros volume de centres exploitables."
       }
     ],
     "contexte_match": {
@@ -3293,32 +1798,6 @@
       "mode_h60": true,
       "classement_complet": [
         {
-          "Joueur": "Zan Celar",
-          "Équipe": "FC Lugano",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 91.7,
-          "Score Décisif": 83.6,
-          "Cote Buteur": 2.35,
-          "Cote Décisif": 1.65,
-          "Contexte": "🎯 PEN • 🔥 OVER — Principal point d'ancrage offensif et tireur de penalties pour Lugano à domicile.",
-          "Rang": 1
-        },
-        {
-          "Joueur": "Adriano Bertaccini",
-          "Équipe": "Sint-Truidense",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 87.9,
-          "Score Décisif": 83.4,
-          "Cote Buteur": 3.2,
-          "Cote Décisif": 2.2,
-          "Contexte": "🎯 PEN • 🔥 OVER — Atout offensif numéro un des Belges, efficace en contre-attaque.",
-          "Rang": 2
-        },
-        {
           "Joueur": "Renato Steffen",
           "Équipe": "FC Lugano",
           "Poste": "AD",
@@ -3329,90 +1808,12 @@
           "Cote Buteur": 2.9,
           "Cote Décisif": 1.85,
           "Contexte": "📐 CPA • 🔥 OVER — Impact constant sur l'aile droite, fort volume de centres et danger permanent.",
-          "Rang": 3
-        },
-        {
-          "Joueur": "Ignacio Aliseda",
-          "Équipe": "FC Lugano",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 81.2,
-          "Score Décisif": 81.3,
-          "Cote Buteur": 3.1,
-          "Cote Décisif": 2.0,
-          "Contexte": "🔥 OVER — Perroquet technique capable de rentrer sur son pied droit pour frapper.",
-          "Rang": 4
-        },
-        {
-          "Joueur": "Kahveh Zahiroleslam",
-          "Équipe": "Sint-Truidense",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 79.6,
-          "Score Décisif": 78.5,
-          "Cote Buteur": 3.8,
-          "Cote Décisif": 2.6,
-          "Contexte": "🔥 OVER — Ailier percutant doté d'un bon jeu sans ballon dans la surface.",
-          "Rang": 5
-        },
-        {
-          "Joueur": "Mattia Bottani",
-          "Équipe": "FC Lugano",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 77.3,
-          "Score Décisif": 88.6,
-          "Cote Buteur": 3.4,
-          "Cote Décisif": 2.1,
-          "Contexte": "📐 CPA • 🔥 OVER — Créateur numéro un et principal exécutant des coups de pied arrêtés.",
-          "Rang": 6
-        },
-        {
-          "Joueur": "Rihout Horemans",
-          "Équipe": "Sint-Truidense",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 76.0,
-          "Score Décisif": 86.1,
-          "Cote Buteur": 4.2,
-          "Cote Décisif": 2.8,
-          "Contexte": "📐 CPA • 🔥 OVER — Très actif dans couloir droit, gros volume de centres exploitables.",
-          "Rang": 7
-        },
-        {
-          "Joueur": "Joel Fujita",
-          "Équipe": "Sint-Truidense",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 75.4,
-          "Score Décisif": 85.2,
-          "Cote Buteur": 4.8,
-          "Cote Décisif": 3.1,
-          "Contexte": "📐 CPA • 🔥 OVER — Plaque tournante du milieu de terrain, oriente le jeu et distille des passes clés.",
-          "Rang": 8
-        },
-        {
-          "Joueur": "Jonathan Sabbatini",
-          "Équipe": "FC Lugano",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 74.8,
-          "Score Décisif": 75.7,
-          "Cote Buteur": 4.5,
-          "Cote Décisif": 3.0,
-          "Contexte": "🔥 OVER — Milieu box-to-box dangereux sur les secondes balles et phases arrêtées.",
-          "Rang": 9
+          "Rang": 1
         }
       ],
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:48"
+    "maj": "20:51"
   }
 }
