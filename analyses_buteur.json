@@ -639,7 +639,7 @@
         "nom": "Borja Mayoral",
         "equipe": "Getafe",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 3.8,
         "cote_decisif": 2.4,
         "cote_passeur": 5.5,
@@ -749,7 +749,7 @@
       "match": "Ajax Amsterdam - Getafe",
       "competition": "Conference League",
       "date": "17/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Brian Brobbey",
@@ -778,19 +778,6 @@
           "Rang": 2
         },
         {
-          "Joueur": "Borja Mayoral",
-          "Équipe": "Getafe",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 73.6,
-          "Score Décisif": 68.1,
-          "Cote Buteur": 3.8,
-          "Cote Décisif": 2.4,
-          "Contexte": "🎯 PEN — Menace offensive numéro un de Getafe et tireur attitré des penalties.",
-          "Rang": 3
-        },
-        {
           "Joueur": "Kenneth Taylor",
           "Équipe": "Ajax Amsterdam",
           "Poste": "MOC",
@@ -801,7 +788,7 @@
           "Cote Buteur": 3.5,
           "Cote Décisif": 2.2,
           "Contexte": "📐 CPA — Milieu box-to-box influent doté d'une excellente frappe de loin.",
-          "Rang": 4
+          "Rang": 3
         },
         {
           "Joueur": "Mika Godts",
@@ -814,7 +801,7 @@
           "Cote Buteur": 3.2,
           "Cote Décisif": 2.05,
           "Contexte": "Ailier percutant capable de faire des différences majeures en un contre un.",
-          "Rang": 5
+          "Rang": 4
         },
         {
           "Joueur": "Steven Berghuis",
@@ -827,7 +814,7 @@
           "Cote Buteur": 3.0,
           "Cote Décisif": 1.9,
           "Contexte": "📐 CPA — Maître à jouer et principal pourvoyeur de caviars sur coups de pied arrêtés.",
-          "Rang": 6
+          "Rang": 5
         },
         {
           "Joueur": "Mauro Arambarri",
@@ -840,7 +827,7 @@
           "Cote Buteur": 4.5,
           "Cote Décisif": 2.9,
           "Contexte": "📐 CPA — Cadre du milieu impliqué dans les transitions et les coups de pied arrêtés.",
-          "Rang": 7
+          "Rang": 6
         },
         {
           "Joueur": "Carles Perez",
@@ -853,13 +840,26 @@
           "Cote Buteur": 4.2,
           "Cote Décisif": 2.7,
           "Contexte": "Apporte de la percussion sur l'aile droite et la créativité nécessaire en contre.",
+          "Rang": 7
+        },
+        {
+          "Joueur": "Borja Mayoral",
+          "Équipe": "Getafe",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 59.6,
+          "Score Décisif": 56.1,
+          "Cote Buteur": 3.8,
+          "Cote Décisif": 2.4,
+          "Contexte": "🎯 PEN — Menace offensive numéro un de Getafe et tireur attitré des penalties.",
           "Rang": 8
         }
       ],
-      "source_compo": "Winamax / Betclic / UEFA Pre-match Press",
+      "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "11:21"
+    "maj": "20:09"
   },
   "17/12/2026|AS Monaco - Lincoln Red Imps": {
     "match": "AS Monaco - Lincoln Red Imps",
@@ -1261,7 +1261,7 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:07"
+    "maj": "20:09"
   },
   "17/12/2026|Atalanta - Mjällby AIF": {
     "match": "Atalanta - Mjällby AIF",
@@ -1663,7 +1663,7 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:07"
+    "maj": "20:09"
   },
   "17/12/2026|Borac Banja Luka - Riga FC": {
     "match": "Borac Banja Luka - Riga FC",
@@ -2159,7 +2159,7 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:07"
+    "maj": "20:09"
   },
   "17/12/2026|Braga - Egnatia": {
     "match": "Braga - Egnatia",
@@ -2964,7 +2964,7 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:07"
+    "maj": "20:09"
   },
   "17/12/2026|FC Lugano - Sint-Truidense": {
     "match": "FC Lugano - Sint-Truidense",
@@ -3413,6 +3413,6 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:07"
+    "maj": "20:09"
   }
 }
