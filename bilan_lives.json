@@ -462,7 +462,7 @@
     "statut": "GAGNE",
     "buts_finaux": 1,
     "passes_finales": 1,
-    "remplace": false,
+    "remplace": true,
     "heure_resolution": "22:27",
     "ts_resolution": 1797542854.7078729,
     "delai_sec": 3754,
