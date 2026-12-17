@@ -859,7 +859,7 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:09"
+    "maj": "20:11"
   },
   "17/12/2026|AS Monaco - Lincoln Red Imps": {
     "match": "AS Monaco - Lincoln Red Imps",
@@ -1261,7 +1261,7 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:09"
+    "maj": "20:11"
   },
   "17/12/2026|Atalanta - Mjällby AIF": {
     "match": "Atalanta - Mjällby AIF",
@@ -1663,7 +1663,7 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:09"
+    "maj": "20:11"
   },
   "17/12/2026|Borac Banja Luka - Riga FC": {
     "match": "Borac Banja Luka - Riga FC",
@@ -2159,7 +2159,7 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:09"
+    "maj": "20:11"
   },
   "17/12/2026|Braga - Egnatia": {
     "match": "Braga - Egnatia",
@@ -2171,7 +2171,7 @@
         "nom": "Pau Víctor",
         "equipe": "Braga",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 1.95,
         "cote_decisif": 1.45,
         "cote_passeur": 3.1,
@@ -2205,7 +2205,7 @@
         "nom": "Ricardo Horta",
         "equipe": "Braga",
         "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 2.2,
         "cote_decisif": 1.6,
         "cote_passeur": 2.75,
@@ -2239,7 +2239,7 @@
         "nom": "Gabri Martínez",
         "equipe": "Braga",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 2.5,
         "cote_decisif": 1.8,
         "cote_passeur": 3.4,
@@ -2273,7 +2273,7 @@
         "nom": "Fran Navarro",
         "equipe": "Braga",
         "poste": "BU",
-        "statut_compo": "REMPLAÇANT",
+        "statut_compo": "BANC",
         "cote_winamax": 2.3,
         "cote_decisif": 1.7,
         "cote_passeur": 4.5,
@@ -2341,7 +2341,7 @@
         "nom": "João Moutinho",
         "equipe": "Braga",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 4.5,
         "cote_decisif": 2.8,
         "cote_passeur": 2.5,
@@ -2451,16 +2451,16 @@
       "match": "Braga - Egnatia",
       "competition": "Conference League",
       "date": "17/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Pau Víctor",
           "Équipe": "Braga",
           "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 94.1,
-          "Score Décisif": 91.3,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 95.6,
+          "Score Décisif": 92.8,
           "Cote Buteur": 1.95,
           "Cote Décisif": 1.45,
           "Contexte": "🎯 PEN • 🔥 OVER — Leader offensif redoutable en C4 et Liga Portugal, très gros volume de xG.",
@@ -2470,10 +2470,10 @@
           "Joueur": "Ricardo Horta",
           "Équipe": "Braga",
           "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 85.9,
-          "Score Décisif": 92.6,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 87.4,
+          "Score Décisif": 94.1,
           "Cote Buteur": 2.2,
           "Cote Décisif": 1.6,
           "Contexte": "📐 CPA • 🔥 OVER — Capitaine et maître à jouer, décisif sur coups de pied arrêtés.",
@@ -2483,27 +2483,14 @@
           "Joueur": "Gabri Martínez",
           "Équipe": "Braga",
           "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 81.3,
-          "Score Décisif": 84.1,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 82.8,
+          "Score Décisif": 85.6,
           "Cote Buteur": 2.5,
           "Cote Décisif": 1.8,
           "Contexte": "🔥 OVER — percutant sur l'aile gauche, grosse capacité d'élimination en 1c1.",
           "Rang": 3
-        },
-        {
-          "Joueur": "Fran Navarro",
-          "Équipe": "Braga",
-          "Poste": "BU",
-          "Statut Compo": "REMPLAÇANT",
-          "Couverture %": 85.0,
-          "Score Buteur": 79.6,
-          "Score Décisif": 74.2,
-          "Cote Buteur": 2.3,
-          "Cote Décisif": 1.7,
-          "Contexte": "🔥 OVER • 🚀 Super-Sub — Redoutable finisseur en sortie de banc pour dynamiser l'attaque.",
-          "Rang": 4
         },
         {
           "Joueur": "Roger Fernandes",
@@ -2516,20 +2503,20 @@
           "Cote Buteur": 2.8,
           "Cote Décisif": 1.95,
           "Contexte": "📐 CPA • 🔥 OVER — Ailier très actif dans la création de décalages et le dernier geste.",
-          "Rang": 5
+          "Rang": 4
         },
         {
           "Joueur": "João Moutinho",
           "Équipe": "Braga",
           "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 67.4,
-          "Score Décisif": 87.2,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 68.9,
+          "Score Décisif": 88.7,
           "Cote Buteur": 4.5,
           "Cote Décisif": 2.8,
           "Contexte": "📐 CPA • 🔥 OVER — Rampe de lancement tactique, excellent pour alimenter les attaquants en passes clés.",
-          "Rang": 6
+          "Rang": 5
         },
         {
           "Joueur": "Attacker Egnatia 1",
@@ -2542,6 +2529,19 @@
           "Cote Buteur": 5.5,
           "Cote Décisif": 3.8,
           "Contexte": "🎯 PEN • 🔥 OVER — Principal point d'ancrage en contre-attaque pour l'équipe albanaise.",
+          "Rang": 6
+        },
+        {
+          "Joueur": "Fran Navarro",
+          "Équipe": "Braga",
+          "Poste": "BU",
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 65.6,
+          "Score Décisif": 62.2,
+          "Cote Buteur": 2.3,
+          "Cote Décisif": 1.7,
+          "Contexte": "🔥 OVER • 🚀 Super-Sub — Redoutable finisseur en sortie de banc pour dynamiser l'attaque.",
           "Rang": 7
         },
         {
@@ -2558,10 +2558,10 @@
           "Rang": 8
         }
       ],
-      "source_compo": "Ruedesjoueurs / UEFA Probas",
+      "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "11:23"
+    "maj": "20:11"
   },
   "17/12/2026|CSKA Sofia - FC Thun": {
     "match": "CSKA Sofia - FC Thun",
@@ -2964,7 +2964,7 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:09"
+    "maj": "20:11"
   },
   "17/12/2026|FC Lugano - Sint-Truidense": {
     "match": "FC Lugano - Sint-Truidense",
@@ -3413,6 +3413,6 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:09"
+    "maj": "20:11"
   }
 }
