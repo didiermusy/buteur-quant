@@ -39,10 +39,11 @@
     "score_match_alerte": "1 - 0",
     "ts_debut": 1797539100.0447907,
     "heure_debut": "21:25",
-    "statut": "EN_COURS",
-    "buts_finaux": 0,
+    "statut": "GAGNE",
+    "buts_finaux": 1,
     "passes_finales": 1,
-    "remplace": false
+    "remplace": false,
+    "heure_resolution": "22:27"
   },
   "Braga - Egnatia|Ricardo Horta|+++": {
     "date": "17/12/2026",
