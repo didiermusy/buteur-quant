@@ -16,7 +16,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:52:14",
+    "maj_live": "21:53:54",
     "classement_live": [
       {
         "Joueur": "Folarin Balogun",
@@ -162,7 +162,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:52:14",
+    "maj_live": "21:53:54",
     "classement_live": [
       {
         "Joueur": "Pau Víctor",
@@ -175,8 +175,8 @@
         "Cote Buteur Live": 1.95,
         "Buts Live": 1,
         "Passes D Live": 0,
-        "Tirs Cadrés": 2,
-        "Tirs Totaux": 2,
+        "Tirs Cadrés": 1,
+        "Tirs Totaux": 1,
         "Cartons Jaunes": 0,
         "Remplacé": false,
         "Ts Dernier Tir": 1797538887.1075485,
@@ -191,7 +191,7 @@
         "Poste": "AD",
         "Contexte": "📐 CPA • 🔥 OVER — Capitaine et maître à jouer, décisif sur coups de pied arrêtés.",
         "Score Pré-Match": 87.4,
-        "Score Live": 99.5,
+        "Score Live": 96.9,
         "Cote Buteur": 2.2,
         "Cote Buteur Live": 2.2,
         "Buts Live": 0,
@@ -204,7 +204,7 @@
         "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": false,
-        "Conseil Live": "[+++] 🎯 BUTEUR"
+        "Conseil Live": ""
       },
       {
         "Joueur": "Gabri Martínez",
@@ -284,7 +284,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:52:14",
+    "maj_live": "21:53:54",
     "classement_live": [
       {
         "Joueur": "Leandro Godoy",
@@ -407,7 +407,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:52:14",
+    "maj_live": "21:53:54",
     "classement_live": [
       {
         "Joueur": "Renato Steffen",
@@ -445,7 +445,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:52:14",
+    "maj_live": "21:53:54",
     "classement_live": [
       {
         "Joueur": "Borja Mayoral",
@@ -483,7 +483,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:52:14",
+    "maj_live": "21:53:54",
     "classement_live": [
       {
         "Joueur": "David Vukovic",
@@ -491,7 +491,7 @@
         "Poste": "AG",
         "Contexte": "📐 CPA • 🔥 OVER — Ailier percutant et créatif, chargé des transmissions clés et phases arrêtées.",
         "Score Pré-Match": 79.0,
-        "Score Live": 84.5,
+        "Score Live": 80.5,
         "Cote Buteur": 3.4,
         "Cote Buteur Live": 3.4,
         "Buts Live": 0,
@@ -544,7 +544,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:52:14",
+    "maj_live": "21:53:54",
     "classement_live": [
       {
         "Joueur": "Nicola Zalewski",
