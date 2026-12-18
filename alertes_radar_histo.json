@@ -1,22 +1,4 @@
 {
-  "Internazionale - Torino|Lautaro Martínez|+++": {
-    "date": "13/12/2026",
-    "match": "Internazionale - Torino",
-    "joueur": "Lautaro Martínez",
-    "equipe": "Internazionale",
-    "tier": "+++",
-    "marche_initial": "🎯 BUTEUR",
-    "notifie_le": "2026-12-13 17:18:14"
-  },
-  "Crystal Palace - Manchester United|Bruno Fernandes|++": {
-    "date": "13/12/2026",
-    "match": "Crystal Palace - Manchester United",
-    "joueur": "Bruno Fernandes",
-    "equipe": "Manchester United",
-    "tier": "++",
-    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
-    "notifie_le": "2026-12-13 20:29:45"
-  },
   "17/12/2026|Braga - Egnatia|Ricardo Horta": {
     "sig": "17/12/2026|Braga - Egnatia|Ricardo Horta",
     "date": "17/12/2026",

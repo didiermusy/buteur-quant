@@ -1,0 +1,57 @@
+{
+  "Internazionale - Torino|Lautaro Martínez|+++": {
+    "date": "13/12/2026",
+    "match": "Internazionale - Torino",
+    "joueur": "Lautaro Martínez",
+    "equipe": "Internazionale",
+    "tier": "+++",
+    "marche_initial": "🎯 BUTEUR",
+    "notifie_le": "2026-12-13 17:18:14"
+  },
+  "Crystal Palace - Manchester United|Bruno Fernandes|++": {
+    "date": "13/12/2026",
+    "match": "Crystal Palace - Manchester United",
+    "joueur": "Bruno Fernandes",
+    "equipe": "Manchester United",
+    "tier": "++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "notifie_le": "2026-12-13 20:29:45"
+  },
+  "17/12/2026|Braga - Egnatia|Ricardo Horta": {
+    "sig": "17/12/2026|Braga - Egnatia|Ricardo Horta",
+    "date": "17/12/2026",
+    "competition": "Conference League",
+    "match": "Braga - Egnatia",
+    "joueur": "Ricardo Horta",
+    "equipe": "Braga",
+    "radar_tier": "+++",
+    "tier_initial": "+++",
+    "marche_initial": "🎯 BUTEUR",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 1 tir cadré / 1 tirs",
+      "🔥 Match Ouvert (Over)"
+    ],
+    "score_live_initial": 97.4,
+    "score_pm": 87.4,
+    "cote_alerte": 2.2,
+    "minute_alerte": 25,
+    "score_match_alerte": "1 - 0",
+    "ts_debut": 1797539100.0447907,
+    "heure_debut": "21:25",
+    "statut": "GAGNE",
+    "buts_finaux": 1,
+    "passes_finales": 1,
+    "remplace": true,
+    "heure_resolution": "22:27"
+  },
+  "Braga - Egnatia|Ricardo Horta|+++": {
+    "date": "17/12/2026",
+    "match": "Braga - Egnatia",
+    "joueur": "Ricardo Horta",
+    "equipe": "Braga",
+    "tier": "+++",
+    "marche_initial": "🎯 BUTEUR",
+    "notifie_le": "2026-12-17 20:25:00"
+  }
+}
