@@ -2087,6 +2087,89 @@ elif ong == "BILAN":
                 )
             st.text_area("Copie ce bloc et colle-le dans notre conversation le soir :", value="\n".join(resume_lignes), height=220)
 
+        # --- ANALYSE DU POURQUOI & OPTIMISATION ---
+        with st.expander("🔍 Analyse du pourquoi & Pistes d'optimisation", expanded=True):
+            if not termines:
+                st.info("Pas encore d'alertes terminées (GAGNÉ/PERDU) sur cette période pour dégager des tendances fiables.")
+            else:
+                def _stats_groupe(items_g):
+                    nb = len(items_g)
+                    g = sum(1 for x in items_g if x.get('statut') == 'GAGNE')
+                    p = sum(1 for x in items_g if x.get('statut') == 'PERDU')
+                    taux = round((g / nb) * 100.0, 1) if nb else 0.0
+                    net = round(sum(float(x.get('cote_alerte', 2.0)) - 1.0 for x in items_g if x.get('statut') == 'GAGNE') - float(p), 2)
+                    roi = round((net / nb) * 100.0, 1) if nb else 0.0
+                    return nb, g, p, taux, net, roi
+
+                # 1. Par tranche de cotes (incluant < 2.00)
+                st.markdown("**1. Performance par tranche de cotes**")
+                tranches_cotes = [
+                    ("< 1.80", lambda c: c < 1.80),
+                    ("1.80 – 2.00", lambda c: 1.80 <= c < 2.00),
+                    ("2.00 – 3.00", lambda c: 2.00 <= c < 3.00),
+                    ("> 3.00", lambda c: c >= 3.00),
+                ]
+                lignes_cotes = []
+                for lbl, fn in tranches_cotes:
+                    sub = [x for x in termines if fn(float(x.get('cote_alerte', 0.0) or 0.0))]
+                    if sub:
+                        nb, g, p, taux, net, roi = _stats_groupe(sub)
+                        lignes_cotes.append({"Tranche": lbl, "Nb": nb, "G/P": f"{g}/{p}", "Réussite": f"{taux:.1f}%", "Net": f"{net:+.2f}u", "ROI": f"{roi:+.1f}%"})
+                if lignes_cotes:
+                    st.dataframe(pd.DataFrame(lignes_cotes), use_container_width=True, hide_index=True)
+
+                # 2. Par créneau minute d'alerte
+                st.markdown("**2. Performance par créneau minute d'alerte**")
+                creneaux_min = [
+                    ("0' – 25' (Précoce)", lambda m: m < 25),
+                    ("25' – 45' (1re MT)", lambda m: 25 <= m < 45),
+                    ("45' – 65' (Début 2e MT)", lambda m: 45 <= m < 65),
+                    ("65'+ (Fin de match)", lambda m: m >= 65),
+                ]
+                lignes_min = []
+                for lbl, fn in creneaux_min:
+                    sub = [x for x in termines if fn(int(x.get('minute_alerte', 0) or 0))]
+                    if sub:
+                        nb, g, p, taux, net, roi = _stats_groupe(sub)
+                        lignes_min.append({"Créneau": lbl, "Nb": nb, "G/P": f"{g}/{p}", "Réussite": f"{taux:.1f}%", "Net": f"{net:+.2f}u", "ROI": f"{roi:+.1f}%"})
+                if lignes_min:
+                    st.dataframe(pd.DataFrame(lignes_min), use_container_width=True, hide_index=True)
+
+                # 3. Par compétition
+                st.markdown("**3. Performance par compétition**")
+                comps = sorted(set(x.get('competition', 'Inconnue') for x in termines))
+                lignes_comp = []
+                for comp in comps:
+                    sub = [x for x in termines if x.get('competition', 'Inconnue') == comp]
+                    nb, g, p, taux, net, roi = _stats_groupe(sub)
+                    lignes_comp.append({"Ligue": comp, "Nb": nb, "G/P": f"{g}/{p}", "Réussite": f"{taux:.1f}%", "Net": f"{net:+.2f}u", "ROI": f"{roi:+.1f}%"})
+                if lignes_comp:
+                    st.dataframe(pd.DataFrame(lignes_comp), use_container_width=True, hide_index=True)
+
+                # 4. Pistes d'ajustement automatiques
+                pistes = []
+                for row in lignes_cotes:
+                    if row["Nb"] >= 3:
+                        roi_val = float(row["ROI"].replace("%", ""))
+                        if roi_val > 5:
+                            pistes.append(f"✅ La tranche de cotes **{row['Tranche']}** performe bien ({row['ROI']} de ROI sur {row['Nb']} alertes).")
+                        elif roi_val < -10:
+                            pistes.append(f"⚠️ La tranche de cotes **{row['Tranche']}** est déficitaire ({row['ROI']} sur {row['Nb']} alertes) — vérifier les filtres sur ce profil.")
+                for row in lignes_min:
+                    if row["Nb"] >= 3:
+                        roi_val = float(row["ROI"].replace("%", ""))
+                        if roi_val < -10:
+                            pistes.append(f"⏱️ Le créneau **{row['Créneau']}** sous-performe ({row['ROI']} sur {row['Nb']} alertes) — à resserrer.")
+                        elif roi_val > 5:
+                            pistes.append(f"🔥 Le créneau **{row['Créneau']}** est rentable ({row['ROI']} sur {row['Nb']} alertes).")
+                if pistes:
+                    st.markdown("**4. Leçons & pistes concrètes**")
+                    for p in pistes:
+                        st.markdown(f"- {p}")
+                else:
+                    st.caption("Encore un peu de volume (≥ 3 alertes par tranche/créneau) avant de tirer des conclusions fiables sur les filtres.")
+
+
 
 # =====================================================================
 # 7. PILOTE AUTOMATIQUE 25s (MISSION 3 — SANS DOUBLE APPEL)
