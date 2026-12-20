@@ -124,6 +124,7 @@ def run_shadow(log_path: Path = Path("/home/ubuntu/radar/shadow_alerts.log")) ->
                     competition=str(entry_live.get("competition") or entry_ana.get("competition") or ""),
                     equipe=str(j.get("equipe") or ""),
                     joueur=str(j.get("nom") or ""),
+                    extras={"xg_90_note": notes.get("xg_90"), "creativite_xa_note": notes.get("creativite_xa")},
                 )
                 res = moteur.traiter_candidat(profil, s, shadow_mode=True)
                 raisons[res["raison"]] += 1
