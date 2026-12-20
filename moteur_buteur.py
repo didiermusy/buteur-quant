@@ -610,6 +610,44 @@ def _est_alerte_gagnee(marche_str: str, buts: int, passes: int) -> bool:
 # ==============================================================================
 # CYCLE CENTRALISÉ : ANTI-RAFALE 4 VERROUS + RELAIS PAR ÉQUIPE + BILAN AUTO
 # ==============================================================================
+def _envoyer_telegram_moteur(titre: str, message: str) -> None:
+    import html, urllib.parse
+    token = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("BOT_TOKEN") or "").strip()
+    chat_id = (os.getenv("TELEGRAM_CHAT_ID") or os.getenv("CHAT_ID") or "").strip()
+    if not token or not chat_id:
+        env_path = Path("/home/ubuntu/radar/.env")
+        if env_path.exists():
+            for line in env_path.read_text(encoding="utf-8").splitlines():
+                s = line.strip()
+                if not s or s.startswith("#") or "=" not in s:
+                    continue
+                k, v = s.split("=", 1)
+                k, v = k.strip(), v.strip().strip('"').strip("'")
+                os.environ.setdefault(k, v)
+            token = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("BOT_TOKEN") or "").strip()
+            chat_id = (os.getenv("TELEGRAM_CHAT_ID") or os.getenv("CHAT_ID") or "").strip()
+    if not token or not chat_id:
+        print("[TG_FAIL] moteur: missing token/chat_id", flush=True)
+        return
+    raw = f"<b>{html.escape(titre)}</b>\n{html.escape(message)}" if titre else html.escape(message)
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    data = urllib.parse.urlencode({
+        "chat_id": chat_id,
+        "text": raw,
+        "parse_mode": "HTML",
+        "disable_web_page_preview": "true",
+    }).encode("utf-8")
+    try:
+        req = urllib.request.Request(url, data=data, method="POST")
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            out = json.loads(resp.read().decode("utf-8"))
+        if out.get("ok"):
+            print(f"[TG_OK] moteur: {titre}", flush=True)
+        else:
+            print(f"[TG_FAIL] moteur: {out}", flush=True)
+    except Exception as e:
+        print(f"[TG_FAIL] moteur: {e}", flush=True)
+
 def synchroniser_radars_et_bilan(
     tous_live: dict,
     date_str: str,
@@ -721,6 +759,12 @@ def synchroniser_radars_et_bilan(
                             f"{marche_c} | Score {j['Score Live']}/100 | Cote ~{j['Cote Buteur Live']:.2f} (Min {m_cur}')",
                             priorite="urgent",
                         )
+                        if not cold_start_silencieux and not meta_ex.get("tg_upgrade_sent"):
+                            meta_ex["tg_upgrade_sent"] = True
+                            _envoyer_telegram_moteur(
+                                f"[UPGRADE +++ SIEGE] {j['Joueur']} - {lv['match']}",
+                                f"{marche_c} | Score {j['Score Live']}/100 | Cote ~{j['Cote Buteur Live']:.2f} (Min {n_cur})",
+                            )
                 continue
 
             candidats_nouveaux.append({
@@ -796,6 +840,8 @@ def synchroniser_radars_et_bilan(
                 msg_n,
                 priorite="urgent" if cand["tier"] == "+++" else "high",
             )
+            if not cold_start_silencieux:
+                _envoyer_telegram_moteur(titre_n, msg_n)
 
     alertes_vivantes = []
     for sig, meta in histo.items():
