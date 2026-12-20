@@ -1,3 +1,5 @@
+import re
+import unicodedata
 
 def _formater_minute_mt(minute_val, statut_val="", periode_val="", est_termine=False):
     st = str(statut_val or "").upper()
@@ -240,6 +242,79 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
         remplace_l = bool(j_stats.get("Remplacé", item.get("remplace", False)))
         if remplace_l or (tirs_tot + tirs_cad + delta_10m + buts_l + passes_l) == 0:
             continue
+        # === QC_STRICT_TELEGRAM_START ===
+        def _norm_nom(v):
+            s = unicodedata.normalize("NFKD", str(v or ""))
+            s = "".join(ch for ch in s if not unicodedata.combining(ch))
+            return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
+
+        def _to_float(v, d=0.0):
+            try:
+                return float(v)
+            except (TypeError, ValueError):
+                return d
+
+        _live_path = Path(bilan_path).parent / "live_buteur.json"
+        _tous_l = mb.charger_json_local(str(_live_path)) if _live_path.exists() else {}
+        live_match = _tous_l.get(sig) if isinstance(_tous_l, dict) else None
+
+        _nom_j = _norm_nom(item.get("joueur", ""))
+        j_stats = {}
+        if isinstance(live_match, dict):
+            for row in (live_match.get("classement_live") or []):
+                if isinstance(row, dict) and _norm_nom(row.get("Joueur", "")) == _nom_j:
+                    j_stats = row
+                    break
+            if not j_stats and _nom_j:
+                for row in (live_match.get("classement_live") or []):
+                    rn = _norm_nom(row.get("Joueur", "")) if isinstance(row, dict) else ""
+                    if rn and (_nom_j in rn or rn in _nom_j):
+                        j_stats = row
+                        break
+
+        tirs_tot = int(_to_float(j_stats.get("Tirs Totaux", item.get("tirs_totaux", 0))))
+        tirs_cad = int(_to_float(j_stats.get("Tirs Cadrés", item.get("tirs_cadres", 0))))
+        delta_10m = int(_to_float(j_stats.get("Delta Tirs 10m", item.get("delta_tirs_10m", 0))))
+        buts_l = int(_to_float(j_stats.get("Buts Live", item.get("buts_live", 0))))
+        passes_l = int(_to_float(j_stats.get("Passes D Live", item.get("passes_d_live", 0))))
+        remplace_l = bool(j_stats.get("Remplacé", item.get("remplace", False)))
+
+        # Contexte optionnel (si présent dans item ou live_match)
+        equipe_menee = bool(
+            item.get("equipe_menee")
+            or item.get("menee")
+            or (isinstance(live_match, dict) and live_match.get("equipe_menee"))
+        )
+        minute_al = int(_to_float(item.get("minute_alerte", 0)))
+        xg_val = _to_float(j_stats.get("xG", j_stats.get("Créativité xA", item.get("xg", 0.0))))
+
+        # 1) Blocage dur : remplacé ou 0 activité réelle
+        if remplace_l or (tirs_tot + tirs_cad + delta_10m + buts_l + passes_l) == 0:
+            continue
+
+        # 2) Fin de match (82e+): exiger fait fort
+        if minute_al >= 82 and not (buts_l >= 1 or passes_l >= 1 or (tirs_cad >= 2 and delta_10m >= 1)):
+            continue
+
+        # 3) Seuils par tier (avec allègement léger si équipe menée)
+        _tier_norm = str(tier or "").strip()
+        if _tier_norm == "+++":
+            ok_qc = (
+                buts_l >= 1
+                or passes_l >= 1
+                or tirs_cad >= 2
+                or (tirs_cad >= 1 and delta_10m >= 1 and (equipe_menee or xg_val >= 0.25))
+            )
+        else:
+            ok_qc = (
+                buts_l >= 1
+                or passes_l >= 1
+                or tirs_cad >= 1
+                or (tirs_tot >= 2 and (delta_10m >= 1 or equipe_menee))
+            )
+        if not ok_qc:
+            continue
+        # === QC_STRICT_TELEGRAM_END ===
         envoye_tg = _envoyer_telegram_rapide(titre, msg)
         if envoye_tg:
             alertes_deja_vues.add(cle_alerte)
