@@ -89,9 +89,10 @@
     "score_match_alerte": "0 - 3",
     "ts_debut": 1797789098.233593,
     "heure_debut": "18:51",
-    "statut": "SORTI_ATTENTE_FT",
+    "statut": "PERDU",
     "buts_finaux": 0,
     "passes_finales": 1,
-    "remplace": true
+    "remplace": true,
+    "heure_resolution": "19:23"
   }
 }
