@@ -611,6 +611,7 @@ def _est_alerte_gagnee(marche_str: str, buts: int, passes: int) -> bool:
 # CYCLE CENTRALISÉ : ANTI-RAFALE 4 VERROUS + RELAIS PAR ÉQUIPE + BILAN AUTO
 # ==============================================================================
 def _envoyer_telegram_moteur(titre: str, message: str) -> None:
+    from pathlib import Path
     import html, urllib.parse
     token = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("BOT_TOKEN") or "").strip()
     chat_id = (os.getenv("TELEGRAM_CHAT_ID") or os.getenv("CHAT_ID") or "").strip()
