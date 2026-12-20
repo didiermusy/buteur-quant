@@ -1279,7 +1279,7 @@
     ],
     "termine": true,
     "ts_termine": 1797782110.3782911,
-    "maj_live": "18:18:01",
+    "maj_live": "18:19:35",
     "classement_live": [
       {
         "Joueur": "Pascal Groß",
@@ -1373,16 +1373,38 @@
     "match": "Arsenal - Manchester United",
     "minute": 45,
     "score_dom": 2,
-    "score_ext": 0,
+    "score_ext": 1,
     "faits_match": "First Half",
     "buteurs_live": [
       "⚽ Christos Tzolis (7')",
-      "⚽ Piero Hincapié (32')"
+      "⚽ Piero Hincapié (32')",
+      "⚽ Bruno Fernandes (45'+4')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "18:18:01",
+    "maj_live": "18:19:35",
     "classement_live": [
+      {
+        "Joueur": "Bruno Fernandes",
+        "Équipe": "Manchester United",
+        "Poste": "MOC",
+        "Contexte": "🎯 PEN • 📐 CPA • 🔥 OVER — Créateur en chef et métronome malgré la mauvaise passe collective.",
+        "Score Pré-Match": 82.9,
+        "Score Live": 98.9,
+        "Cote Buteur": 4.5,
+        "Cote Buteur Live": 4.5,
+        "Buts Live": 1,
+        "Passes D Live": 0,
+        "Tirs Cadrés": 2,
+        "Tirs Totaux": 2,
+        "Cartons Jaunes": 0,
+        "Remplacé": false,
+        "Ts Dernier Tir": 1797787165.0947392,
+        "Delta Tirs 10m": 0,
+        "Match Ouvert": true,
+        "Penalty Taker": true,
+        "Conseil Live": ""
+      },
       {
         "Joueur": "Kai Havertz",
         "Équipe": "Arsenal",
@@ -1445,27 +1467,6 @@
         "Match Ouvert": true,
         "Penalty Taker": true,
         "Conseil Live": ""
-      },
-      {
-        "Joueur": "Bruno Fernandes",
-        "Équipe": "Manchester United",
-        "Poste": "MOC",
-        "Contexte": "🎯 PEN • 📐 CPA • 🔥 OVER — Créateur en chef et métronome malgré la mauvaise passe collective.",
-        "Score Pré-Match": 82.9,
-        "Score Live": 88.9,
-        "Cote Buteur": 4.5,
-        "Cote Buteur Live": 4.5,
-        "Buts Live": 0,
-        "Passes D Live": 0,
-        "Tirs Cadrés": 1,
-        "Tirs Totaux": 1,
-        "Cartons Jaunes": 0,
-        "Remplacé": false,
-        "Ts Dernier Tir": 1797786501.1311133,
-        "Delta Tirs 10m": 0,
-        "Match Ouvert": true,
-        "Penalty Taker": true,
-        "Conseil Live": "[++] ⚡ DÉCISIF (Buteur ou Passeur)"
       },
       {
         "Joueur": "Declan Rice",
@@ -1539,7 +1540,7 @@
     "minute": 45,
     "score_dom": 0,
     "score_ext": 3,
-    "faits_match": "First Half",
+    "faits_match": "Halftime",
     "buteurs_live": [
       "⚽ Adam Daghim (6')",
       "⚽ Adam Hlozek (14')",
@@ -1547,7 +1548,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "18:18:01",
+    "maj_live": "18:19:35",
     "classement_live": [
       {
         "Joueur": "Adam Hlozek",
