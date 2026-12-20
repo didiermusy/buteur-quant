@@ -520,15 +520,34 @@ def evaluer_2_radars_live(
     if buts >= 1 and (crea_xa < 8.8 or passes >= 1):
         return "", [], ""
 
-    marche_conseille = "🎯 BUTEUR"
-    if buts >= 1 and crea_xa >= 8.8:
-        marche_conseille = "🅰️ PASSEUR"
-    elif passes >= 1:
-        marche_conseille = "🎯 BUTEUR"
-    elif tirs_cad < 2 and cote_live >= 2.35:
-        marche_conseille = "⚡ DÉCISIF (Buteur ou Passeur)"
-    elif crea_xa >= 9.0 and tirs_cad == 0:
-        marche_conseille = "🅰️ PASSEUR"
+    def _choisir_marche_conseille(buts_v, passes_v, crea_xa_v, tirs_cad_v, cote_v, tir_12m, tir_8m):
+        b = int(buts_v or 0)
+        pa = int(passes_v or 0)
+        xa = float(crea_xa_v or 0.0)
+        sot = int(tirs_cad_v or 0)
+        cote = float(cote_v or 0.0)
+        recent_ok = bool(tir_12m) or bool(tir_8m)
+        # 1. Déjà passeur sans but : pas de relance BUTEUR incohérente avec _est_alerte_gagnee
+        if pa >= 1 and b == 0:
+            return "", "skip_assist_no_goal"
+        # 2. Déjà buteur sans passe : si xa très fort, on peut envisager PASSEUR ; sinon pas de doublon
+        if b >= 1 and pa == 0:
+            if xa >= 8.8:
+                return "🅰️ PASSEUR", "goal_high_xa_to_assist"
+            return "", "skip_goal_low_xa"
+        # 3. Profil créateur pur sans tir cadré ni passe D
+        if xa >= 9.0 and sot == 0 and pa == 0:
+            return "🅰️ PASSEUR", "creator_no_sot"
+        # 4. Compromis DÉCISIF : cote live >= 2.35, < 2 tirs cadrés, avec preuve de vie (xa ou tir récent)
+        if sot < 2 and cote >= 2.35 and (xa >= 5.0 or recent_ok):
+            return "⚡ DÉCISIF (Buteur ou Passeur)", "decisive_value_volume"
+        # 5. Repli standard
+        return "🎯 BUTEUR", "fallback_buteur"
+    marche_conseille, _motif_marche = _choisir_marche_conseille(
+        buts, passes, crea_xa, tirs_cad, cote_live, tir_recent_12m, tir_recent_8m
+    )
+    if not marche_conseille:
+        return "", [], ""
 
     parties = [p.strip() for p in re.split(r"\s+-\s+|\s+vs\s+", str(match_nom or ""), flags=re.I) if p.strip()]
     eq_j = norm_txt(j.get("Équipe", ""))
