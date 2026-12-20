@@ -222,7 +222,7 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
                 f"Min {item.get('minute_alerte', 0)}' ({item.get('score_match_alerte', '0 - 0')}) • {item.get('competition', '')}\n"
                 f"Preuves : {preuves}"
             )
-            _live_path = Path(bilan_path).parent / "live_buteur.json"
+        _live_path = Path(bilan_path).parent / "live_buteur.json"
         _tous_l = mb.charger_json_local(str(_live_path)) if _live_path.exists() else {}
         live_match = _tous_l.get(sig) if isinstance(_tous_l, dict) else None
         _nom_j = str(item.get("joueur", "")).strip().lower()
