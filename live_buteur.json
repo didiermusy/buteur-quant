@@ -1279,7 +1279,7 @@
     ],
     "termine": true,
     "ts_termine": 1797782110.3782911,
-    "maj_live": "16:55:09",
+    "maj_live": "16:56:42",
     "classement_live": [
       {
         "Joueur": "Pascal Groß",
@@ -1339,7 +1339,7 @@
         "Cartons Jaunes": 0,
         "Remplacé": false,
         "Ts Dernier Tir": 1797782110.3782911,
-        "Delta Tirs 10m": 1,
+        "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": false,
         "Conseil Live": ""
