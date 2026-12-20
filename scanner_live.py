@@ -222,7 +222,22 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
                 f"Min {item.get('minute_alerte', 0)}' ({item.get('score_match_alerte', '0 - 0')}) • {item.get('competition', '')}\n"
                 f"Preuves : {preuves}"
             )
-            envoye_tg = _envoyer_telegram_rapide(titre, msg)
+            live_match = tous_l.get(sig) if isinstance(locals().get("tous_l"), dict) else None
+        j_stats = {}
+        if isinstance(live_match, dict):
+            for row in (live_match.get("classement_live") or []):
+                if isinstance(row, dict) and str(row.get("Joueur", "")).strip().lower() == _j.lower():
+                    j_stats = row
+                    break
+        tirs_tot = int(j_stats.get("Tirs Totaux", item.get("tirs_totaux", 0)) or 0)
+        tirs_cad = int(j_stats.get("Tirs Cadrés", item.get("tirs_cadres", 0)) or 0)
+        delta_10m = int(j_stats.get("Delta Tirs 10m", item.get("delta_tirs_10m", 0)) or 0)
+        buts_l = int(j_stats.get("Buts Live", item.get("buts_live", 0)) or 0)
+        passes_l = int(j_stats.get("Passes D Live", item.get("passes_d_live", 0)) or 0)
+        remplace_l = bool(j_stats.get("Remplacé", item.get("remplace", False)))
+        if remplace_l or (tirs_tot + tirs_cad + delta_10m + buts_l + passes_l) == 0:
+            continue
+        envoye_tg = _envoyer_telegram_rapide(titre, msg)
             if envoye_tg:
                 alertes_deja_vues.add(cle_alerte)
                 _persister_alerte_histo(FICHIER_HISTO, cle_alerte, item)
