@@ -1267,7 +1267,7 @@
     "date": "20/12/2026",
     "competition": "Premier League",
     "match": "Brighton & Hove Albion - Ipswich Town",
-    "minute": 38,
+    "minute": 39,
     "score_dom": 1,
     "score_ext": 0,
     "faits_match": "First Half",
@@ -1276,7 +1276,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "15:38:27",
+    "maj_live": "15:40:00",
     "classement_live": [
       {
         "Joueur": "Pascal Groß",
