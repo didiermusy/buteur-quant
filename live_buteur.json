@@ -1267,14 +1267,16 @@
     "date": "20/12/2026",
     "competition": "Premier League",
     "match": "Brighton & Hove Albion - Ipswich Town",
-    "minute": 36,
-    "score_dom": 0,
+    "minute": 38,
+    "score_dom": 1,
     "score_ext": 0,
     "faits_match": "First Half",
-    "buteurs_live": [],
+    "buteurs_live": [
+      "⚽ Diego Gómez (36')"
+    ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "15:36:54",
+    "maj_live": "15:38:27",
     "classement_live": [
       {
         "Joueur": "Pascal Groß",
