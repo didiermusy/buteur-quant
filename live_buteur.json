@@ -1279,7 +1279,7 @@
     ],
     "termine": true,
     "ts_termine": 1797782110.3782911,
-    "maj_live": "18:38:16",
+    "maj_live": "18:39:50",
     "classement_live": [
       {
         "Joueur": "Pascal Groß",
@@ -1371,19 +1371,41 @@
     "date": "20/12/2026",
     "competition": "Premier League",
     "match": "Arsenal - Manchester United",
-    "minute": 48,
-    "score_dom": 2,
+    "minute": 50,
+    "score_dom": 3,
     "score_ext": 1,
     "faits_match": "Second Half",
     "buteurs_live": [
       "⚽ Christos Tzolis (7')",
       "⚽ Piero Hincapié (32')",
-      "⚽ Bruno Fernandes (45'+4')"
+      "⚽ Bruno Fernandes (45'+4')",
+      "⚽ Kai Havertz (49')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "18:38:16",
+    "maj_live": "18:39:50",
     "classement_live": [
+      {
+        "Joueur": "Kai Havertz",
+        "Équipe": "Arsenal",
+        "Poste": "BU",
+        "Contexte": "🔥 OVER — Point d'ancrage redoutable à domicile face à la pire défense extérieure de PL.",
+        "Score Pré-Match": 93.7,
+        "Score Live": 99.5,
+        "Cote Buteur": 2.1,
+        "Cote Buteur Live": 2.1,
+        "Buts Live": 1,
+        "Passes D Live": 0,
+        "Tirs Cadrés": 1,
+        "Tirs Totaux": 1,
+        "Cartons Jaunes": 0,
+        "Remplacé": false,
+        "Ts Dernier Tir": 1797788369.87917,
+        "Delta Tirs 10m": 0,
+        "Match Ouvert": true,
+        "Penalty Taker": false,
+        "Conseil Live": ""
+      },
       {
         "Joueur": "Bruno Fernandes",
         "Équipe": "Manchester United",
@@ -1403,27 +1425,6 @@
         "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": true,
-        "Conseil Live": ""
-      },
-      {
-        "Joueur": "Kai Havertz",
-        "Équipe": "Arsenal",
-        "Poste": "BU",
-        "Contexte": "🔥 OVER — Point d'ancrage redoutable à domicile face à la pire défense extérieure de PL.",
-        "Score Pré-Match": 93.7,
-        "Score Live": 93.7,
-        "Cote Buteur": 2.1,
-        "Cote Buteur Live": 2.1,
-        "Buts Live": 0,
-        "Passes D Live": 0,
-        "Tirs Cadrés": 0,
-        "Tirs Totaux": 0,
-        "Cartons Jaunes": 0,
-        "Remplacé": false,
-        "Ts Dernier Tir": 0.0,
-        "Delta Tirs 10m": 0,
-        "Match Ouvert": true,
-        "Penalty Taker": false,
         "Conseil Live": ""
       },
       {
@@ -1537,7 +1538,7 @@
     "date": "20/12/2026",
     "competition": "Bundesliga",
     "match": "1. FC Union Berlin - TSG Hoffenheim",
-    "minute": 49,
+    "minute": 50,
     "score_dom": 0,
     "score_ext": 3,
     "faits_match": "Second Half",
@@ -1548,7 +1549,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "18:38:16",
+    "maj_live": "18:39:50",
     "classement_live": [
       {
         "Joueur": "Adam Hlozek",
