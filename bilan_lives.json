@@ -549,5 +549,34 @@
     "delai_min": 93.0,
     "minute_resolution": 90,
     "score_resolution": "3 - 0"
+  },
+  "20/12/2026|Arsenal - Manchester United|Bruno Fernandes": {
+    "sig": "20/12/2026|Arsenal - Manchester United|Bruno Fernandes",
+    "date": "20/12/2026",
+    "competition": "Premier League",
+    "match": "Arsenal - Manchester United",
+    "joueur": "Bruno Fernandes",
+    "equipe": "Manchester United",
+    "radar_tier": "++",
+    "tier_initial": "++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 1 tir cadré / 1 tirs",
+      "🔥 Favori mené au score (2-0) — Cote remontée",
+      "🔥 Match Ouvert (Over)",
+      "🎯 Tireur Penalty N°1"
+    ],
+    "score_live_initial": 92.9,
+    "score_pm": 82.9,
+    "cote_alerte": 4.5,
+    "minute_alerte": 38,
+    "score_match_alerte": "2 - 0",
+    "ts_debut": 1797786501.134479,
+    "heure_debut": "18:08",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": false
   }
 }
