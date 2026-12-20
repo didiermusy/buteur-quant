@@ -28,15 +28,6 @@
     "heure_resolution": "22:27",
     "validation_remplacant": true
   },
-  "Braga - Egnatia|Ricardo Horta|+++": {
-    "date": "17/12/2026",
-    "match": "Braga - Egnatia",
-    "joueur": "Ricardo Horta",
-    "equipe": "Braga",
-    "tier": "+++",
-    "marche_initial": "🎯 BUTEUR",
-    "notifie_le": "2026-12-17 20:25:00"
-  },
   "20/12/2026|Arsenal - Manchester United|Bruno Fernandes": {
     "sig": "20/12/2026|Arsenal - Manchester United|Bruno Fernandes",
     "date": "20/12/2026",
