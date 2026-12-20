@@ -315,7 +315,14 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
         if not ok_qc:
             continue
         # === QC_STRICT_TELEGRAM_END ===
-        envoye_tg = _envoyer_telegram_rapide(titre, msg)
+        _tg_txt = ("<b>" + str(titre or "") + "</b>\n\n" + str(msg or "")) if titre else str(msg or "")
+        _tg_res = _envoyer_telegram_rapide(_tg_txt)
+        if isinstance(_tg_res, tuple):
+            envoye_tg, _tg_raison = bool(_tg_res[0]), _tg_res[1]
+        else:
+            envoye_tg, _tg_raison = bool(_tg_res), ""
+        if not envoye_tg:
+            print(f"[TG_FAIL] {cle_alerte}: {_tg_raison}", flush=True)
         if envoye_tg:
             alertes_deja_vues.add(cle_alerte)
             _persister_alerte_histo(FICHIER_HISTO, cle_alerte, item)
