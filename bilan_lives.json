@@ -584,5 +584,32 @@
     "delai_min": 10.9,
     "minute_resolution": 45,
     "score_resolution": "2 - 1"
+  },
+  "20/12/2026|1. FC Union Berlin - TSG Hoffenheim|Fisnik Asllani": {
+    "sig": "20/12/2026|1. FC Union Berlin - TSG Hoffenheim|Fisnik Asllani",
+    "date": "20/12/2026",
+    "competition": "Bundesliga",
+    "match": "1. FC Union Berlin - TSG Hoffenheim",
+    "joueur": "Fisnik Asllani",
+    "equipe": "TSG Hoffenheim",
+    "radar_tier": "+++",
+    "tier_initial": "+++",
+    "marche_initial": "🎯 BUTEUR",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 2 tirs cadrés / 3 tirs",
+      "🔥 Match Ouvert (Over)"
+    ],
+    "score_live_initial": 99.5,
+    "score_pm": 84.0,
+    "cote_alerte": 2.6,
+    "minute_alerte": 62,
+    "score_match_alerte": "0 - 3",
+    "ts_debut": 1797789098.233593,
+    "heure_debut": "18:51",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 1,
+    "remplace": false
   }
 }
