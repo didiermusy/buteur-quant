@@ -634,7 +634,10 @@ def synchroniser_radars_et_bilan(
         est_termine = bool((lv or {}).get("termine", False))
         ts_fin = float((lv or {}).get("ts_termine") or 0.0)
 
-        gagne = _est_alerte_gagnee(meta.get("marche_initial", "🎯 BUTEUR"), buts, passes)
+        _marche_eff = (str(meta.get("marche_initial") or "").strip() or str(meta.get("marche_conseille") or "").strip() or "🎯 BUTEUR")
+        if not str(meta.get("marche_initial") or "").strip():
+            meta["marche_initial"] = _marche_eff
+        gagne = _est_alerte_gagnee(_marche_eff, buts, passes)
         meta["buts_finaux"] = buts
         meta["passes_finales"] = passes
         meta["remplace"] = remplace
@@ -740,7 +743,7 @@ def synchroniser_radars_et_bilan(
             "equipe": j.get("Équipe", ""),
             "radar_tier": cand["tier"],
             "tier_initial": cand["tier"],
-            "marche_initial": cand["marche_c"],
+            "marche_initial": (str(cand.get("marche_c") or "").strip() or ("⚡ DÉCISIF" if "DÉCISIF" in str(j.get("Conseil Live") or "").upper() else ("🅰️ PASSEUR" if "PASSEUR" in str(j.get("Conseil Live") or "").upper() else "🎯 BUTEUR"))),
             "preuves_initiales": cand["preuves"],
             "score_live_initial": float(j.get("Score Live", 0.0)),
             "score_pm": float(j.get("Score Pré-Match", 0.0)),
@@ -806,7 +809,7 @@ def synchroniser_radars_et_bilan(
             "minute": int(lv.get("minute") or meta.get("minute_alerte", 0)),
             "score_match": f"{lv.get('score_dom', 0)} - {lv.get('score_ext', 0)}" if lv else meta.get("score_match_alerte", "0 - 0"),
             "preuves_ultra": meta.get("preuves_initiales") or [],
-            "marche_conseille": meta.get("marche_initial", "🎯 BUTEUR"),
+            "marche_conseille": (str(meta.get("marche_initial") or "").strip() or "🎯 BUTEUR"),
             "Match Ouvert": bool(j_stat.get("Match Ouvert", False)),
             "Penalty Taker": bool(j_stat.get("Penalty Taker", False)),
         })
