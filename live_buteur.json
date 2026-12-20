@@ -1279,7 +1279,7 @@
     ],
     "termine": true,
     "ts_termine": 1797782110.3782911,
-    "maj_live": "19:17:15",
+    "maj_live": "19:18:49",
     "classement_live": [
       {
         "Joueur": "Pascal Groß",
@@ -1371,7 +1371,7 @@
     "date": "20/12/2026",
     "competition": "Premier League",
     "match": "Arsenal - Manchester United",
-    "minute": 87,
+    "minute": 89,
     "score_dom": 3,
     "score_ext": 2,
     "faits_match": "Second Half",
@@ -1384,7 +1384,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "19:17:15",
+    "maj_live": "19:18:49",
     "classement_live": [
       {
         "Joueur": "Kai Havertz",
@@ -1539,7 +1539,7 @@
     "date": "20/12/2026",
     "competition": "Bundesliga",
     "match": "1. FC Union Berlin - TSG Hoffenheim",
-    "minute": 88,
+    "minute": 90,
     "score_dom": 1,
     "score_ext": 4,
     "faits_match": "Second Half",
@@ -1552,7 +1552,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "19:17:15",
+    "maj_live": "19:18:49",
     "classement_live": [
       {
         "Joueur": "Adam Hlozek",
