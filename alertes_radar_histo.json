@@ -109,9 +109,10 @@
     "score_match_alerte": "0 - 1",
     "ts_debut": 1797798293.602673,
     "heure_debut": "21:24",
-    "statut": "EN_COURS",
+    "statut": "PERDU",
     "buts_finaux": 0,
     "passes_finales": 0,
-    "remplace": false
+    "remplace": false,
+    "heure_resolution": "22:52"
   }
 }
