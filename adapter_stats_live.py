@@ -12,6 +12,7 @@ from alertes_unifiees import MoteurAlertesUnifie, ProfilAlerte, StatsFenetre
 
 def _norm_match(txt: str) -> str:
     s = unicodedata.normalize("NFKD", txt or "").encode("ascii", "ignore").decode("ascii").lower()
+    s = re.sub(r"\b\d{1,2}[/-]\d{1,2}[/-]\d{2,4}\b|\b\d{1,2}\s+\d{1,2}\s+\d{2,4}\b", " ", s)
     s = re.sub(r"\b(fc|cf|sc|ac|afc|sv|rb|sk|tsg)\b", " ", s)
     s = re.sub(r"[^a-z0-9]+", " ", s)
     return " ".join(s.split())
