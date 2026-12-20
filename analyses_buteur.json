@@ -671,7 +671,7 @@
       "source_compo": "ESPN Live",
       "heure": "15:00"
     },
-    "maj": "16:37"
+    "maj": "16:39"
   },
   "20/12/2026|Arsenal - Manchester United": {
     "match": "Arsenal - Manchester United",
@@ -1026,7 +1026,7 @@
       "source_compo": "ESPN Live",
       "heure": "17:30"
     },
-    "maj": "16:37"
+    "maj": "16:39"
   },
   "20/12/2026|1. FC Union Berlin - TSG Hoffenheim": {
     "match": "1. FC Union Berlin - TSG Hoffenheim",
@@ -1038,7 +1038,7 @@
         "nom": "Adam Hlozek",
         "equipe": "TSG Hoffenheim",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 2.25,
         "cote_decisif": 1.55,
         "cote_passeur": 3.8,
@@ -1072,7 +1072,7 @@
         "nom": "Fisnik Asllani",
         "equipe": "TSG Hoffenheim",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 2.6,
         "cote_decisif": 1.85,
         "cote_passeur": 4.2,
@@ -1106,7 +1106,7 @@
         "nom": "Andrej Kramaric",
         "equipe": "TSG Hoffenheim",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.75,
         "cote_decisif": 1.7,
         "cote_passeur": 3.1,
@@ -1140,7 +1140,7 @@
         "nom": "Tom Rothe",
         "equipe": "1. FC Union Berlin",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 4.5,
         "cote_decisif": 3.1,
         "cote_passeur": 5.5,
@@ -1169,108 +1169,6 @@
           "retour_blessure": false
         },
         "justification_courte": "Buteur lors du dernier match, danger constant sur les phases arrêtées et son couloir gauche."
-      },
-      {
-        "nom": "Benedict Hollerbach",
-        "equipe": "1. FC Union Berlin",
-        "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.4,
-        "cote_decisif": 2.4,
-        "cote_passeur": 4.8,
-        "notes": {
-          "tirs_surface": 7.4,
-          "xg_90": 7.2,
-          "duel_defensif": 6.8,
-          "minutes_attendues": 8.5,
-          "forme_recente": 6.8,
-          "tirs_cadres_90": 7.0,
-          "creativite_xa": 6.5,
-          "passes_cles": 6.2,
-          "qualite_service": 6.8,
-          "importance_match": 8.5,
-          "historique_adversaire": 7.2,
-          "momentum_equipe": 6.5
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Principal point d'attaque de l'Union, appelé à porter le danger malgré la mauvaise dynamique collective."
-      },
-      {
-        "nom": "Vincenzo Grifo",
-        "equipe": "TSG Hoffenheim",
-        "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.0,
-        "cote_decisif": 1.95,
-        "cote_passeur": 2.8,
-        "notes": {
-          "tirs_surface": 7.0,
-          "xg_90": 6.8,
-          "duel_defensif": 6.5,
-          "minutes_attendues": 8.5,
-          "forme_recente": 8.0,
-          "tirs_cadres_90": 7.2,
-          "creativite_xa": 9.1,
-          "passes_cles": 8.9,
-          "qualite_service": 9.5,
-          "importance_match": 8.0,
-          "historique_adversaire": 7.8,
-          "momentum_equipe": 8.2
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": true,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Redoutable pourvoyeur de caviars sur coups de pied arrêtés et dans le jeu ouvert."
-      },
-      {
-        "nom": "Kevin Vogt",
-        "equipe": "1. FC Union Berlin",
-        "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 5.0,
-        "cote_decisif": 3.5,
-        "cote_passeur": 4.5,
-        "notes": {
-          "tirs_surface": 5.5,
-          "xg_90": 5.0,
-          "duel_defensif": 7.5,
-          "minutes_attendues": 9.0,
-          "forme_recente": 7.0,
-          "tirs_cadres_90": 5.2,
-          "creativite_xa": 7.0,
-          "passes_cles": 7.1,
-          "qualite_service": 7.5,
-          "importance_match": 8.0,
-          "historique_adversaire": 7.5,
-          "momentum_equipe": 6.5
-        },
-        "flags": {
-          "penalty_taker": true,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Relayeur ou tireur de penalties potentiel pour l'Union en l'absence de cadres."
       }
     ],
     "contexte_match": {
@@ -1284,104 +1182,65 @@
       "match": "1. FC Union Berlin - TSG Hoffenheim",
       "competition": "Bundesliga",
       "date": "20/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Adam Hlozek",
           "Équipe": "TSG Hoffenheim",
           "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 92.5,
-          "Score Décisif": 87.4,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 94.0,
+          "Score Décisif": 88.9,
           "Cote Buteur": 2.25,
           "Cote Décisif": 1.55,
           "Contexte": "🎯 PEN • 🔥 OVER — Homme en forme, auteur d'un doublé récent face au Bayern, principal point d'ancrage offensif.",
           "Rang": 1
         },
         {
-          "Joueur": "Andrej Kramaric",
-          "Équipe": "TSG Hoffenheim",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 84.0,
-          "Score Décisif": 93.7,
-          "Cote Buteur": 2.75,
-          "Cote Décisif": 1.7,
-          "Contexte": "🎯 PEN • 📐 CPA • 🔥 OVER",
-          "Rang": 2
-        },
-        {
           "Joueur": "Fisnik Asllani",
           "Équipe": "TSG Hoffenheim",
           "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 82.5,
-          "Score Décisif": 79.0,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 84.0,
+          "Score Décisif": 80.5,
           "Cote Buteur": 2.6,
           "Cote Décisif": 1.85,
           "Contexte": "🔥 OVER — Actif et décisif en soutien ou en pointe, profite d'une défense de l'Union perméable.",
-          "Rang": 3
-        },
-        {
-          "Joueur": "Vincenzo Grifo",
-          "Équipe": "TSG Hoffenheim",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 77.3,
-          "Score Décisif": 90.7,
-          "Cote Buteur": 3.0,
-          "Cote Décisif": 1.95,
-          "Contexte": "📐 CPA • 🔥 OVER — Redoutable pourvoyeur de caviars sur coups de pied arrêtés et dans le jeu ouvert.",
-          "Rang": 4
-        },
-        {
-          "Joueur": "Benedict Hollerbach",
-          "Équipe": "1. FC Union Berlin",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 75.0,
-          "Score Décisif": 72.9,
-          "Cote Buteur": 3.4,
-          "Cote Décisif": 2.4,
-          "Contexte": "🔥 OVER — Principal point d'attaque de l'Union, appelé à porter le danger malgré la mauvaise dynamique collective.",
-          "Rang": 5
+          "Rang": 2
         },
         {
           "Joueur": "Tom Rothe",
           "Équipe": "1. FC Union Berlin",
           "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 72.9,
-          "Score Décisif": 79.8,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 74.4,
+          "Score Décisif": 81.3,
           "Cote Buteur": 4.5,
           "Cote Décisif": 3.1,
           "Contexte": "📐 CPA • 🔥 OVER — Buteur lors du dernier match, danger constant sur les phases arrêtées et son couloir gauche.",
-          "Rang": 6
+          "Rang": 3
         },
         {
-          "Joueur": "Kevin Vogt",
-          "Équipe": "1. FC Union Berlin",
+          "Joueur": "Andrej Kramaric",
+          "Équipe": "TSG Hoffenheim",
           "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 69.6,
-          "Score Décisif": 76.1,
-          "Cote Buteur": 5.0,
-          "Cote Décisif": 3.5,
-          "Contexte": "🎯 PEN • 🔥 OVER — Relayeur ou tireur de penalties potentiel pour l'Union en l'absence de cadres.",
-          "Rang": 7
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 70.0,
+          "Score Décisif": 81.7,
+          "Cote Buteur": 2.75,
+          "Cote Décisif": 1.7,
+          "Contexte": "🎯 PEN • 📐 CPA • 🔥 OVER",
+          "Rang": 4
         }
       ],
-      "source_compo": "Winamax / Bundesliga Probable Lineups",
+      "source_compo": "ESPN Live",
       "heure": "17:30"
     },
-    "maj": "12:16"
+    "maj": "16:39"
   },
   "20/12/2026|Atalanta - Napoli": {
     "match": "Atalanta - Napoli",
