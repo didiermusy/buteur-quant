@@ -32,16 +32,8 @@ def _age_hhmmss(maj_live: str | None, now: datetime) -> int:
     return max(0, diff)
 
 
-def _profil_et_roles(role_txt: str) -> tuple[ProfilAlerte, bool, bool]:
-    r = (role_txt or "").lower()
-    is_decisif = "décisif" in r or "decisif" in r or ("passeur" in r and "buteur" in r)
-    is_passeur = "passeur" in r or "créateur" in r or "createur" in r or "milieu" in r
-    is_buteur = any(k in r for k in ("buteur", "penalty", "attaquant", "titulaire", "contre-attaque"))
-    if is_decisif:
-        return "DECISIF", True, True
-    if is_passeur and not is_buteur:
-        return "PASSEUR", False, True
-    return "BUTEUR", True, False
+def _num_or_none(v: Any) -> float | None:
+    return float(v) if isinstance(v, (int, float)) else None
 
 
 def run_shadow(log_path: Path = Path("/home/ubuntu/radar/shadow_alerts.log")) -> None:
@@ -71,38 +63,71 @@ def run_shadow(log_path: Path = Path("/home/ubuntu/radar/shadow_alerts.log")) ->
         score_dom = int(entry_live.get("score_dom") or 0)
         score_ext = int(entry_live.get("score_ext") or 0)
         minute = int(entry_live.get("minute") or 0)
+        ctx = entry_ana.get("contexte_match") or {}
+        siege = bool(ctx.get("match_ouvert_over"))
 
-        for j in entry_ana.get("joueurs") or []:
+        raw_j = entry_ana.get("joueurs") or entry_ana.get("joueurs_bruts") or []
+        joueurs_iter = list(raw_j.values()) if isinstance(raw_j, dict) else (raw_j if isinstance(raw_j, list) else [])
+
+        for j in joueurs_iter:
             if not isinstance(j, dict):
                 continue
-            role_txt = str(j.get("role") or "")
-            profil, role_buteur, role_passeur = _profil_et_roles(role_txt)
-            cote = j.get("cote")
-            cote_val = float(cote) if isinstance(cote, (int, float)) else None
+            poste = str(j.get("poste") or "").upper()
+            statut_compo = str(j.get("statut_compo") or "").upper()
+            notes = j.get("notes") or {}
+            flags = j.get("flags") or {}
 
-            s = StatsFenetre(
-                minute=minute,
-                score_dom=score_dom,
-                score_ext=score_ext,
-                statut=statut,
-                age_secondes=age_sec,
-                source_score=str(entry_ana.get("slug_esp") or entry_ana.get("id_esp") or "live"),
-                joueur_sur_terrain=not termine,
-                role_buteur=role_buteur,
-                role_passeur=role_passeur,
-                tireur_penalty="penalty" in role_txt.lower(),
-                cote_indicative=cote_val,
-                cote_reelle=cote_val,
-                marche_disponible=cote_val is not None,
-                date_str=date_str,
-                match=match,
-                competition=str(entry_live.get("competition") or entry_ana.get("competition") or ""),
-                equipe=str(j.get("equipe") or ""),
-                joueur=str(j.get("nom") or ""),
-            )
-            res = moteur.traiter_candidat(profil, s, shadow_mode=True)
-            raisons[res["raison"]] += 1
-            lines.append(f"{now.isoformat(timespec='seconds')} | {match} | {j.get('nom')} | {profil} | {res}")
+            sur_terrain = (not termine) and ("TITULAIRE" in statut_compo or bool(flags.get("super_sub")))
+            penalty_ok = bool(flags.get("penalty_taker"))
+            cpa_ok = bool(flags.get("cpa_taker"))
+
+            tirs_surf = 1 if float(notes.get("tirs_surface") or 0) >= 7.0 else 0
+            tirs_cadres = 1 if float(notes.get("tirs_cadres_90") or 0) >= 7.0 else 0
+            passes_cles = 2 if float(notes.get("passes_cles") or 0) >= 6.0 else 0
+            centres_dang = 1 if float(notes.get("creativite_xa") or 0) >= 6.0 else 0
+            cibles_tete = 1 if bool(flags.get("jeu_aerien_fort")) else 0
+
+            profils_cotes: list[tuple[ProfilAlerte, float | None, bool, bool]] = [
+                ("BUTEUR", _num_or_none(j.get("cote_winamax") or j.get("cote")), True, False),
+                ("PASSEUR", _num_or_none(j.get("cote_passeur")), False, True),
+                ("DECISIF", _num_or_none(j.get("cote_decisif")), True, True),
+            ]
+            if poste in ("MIL", "MOD", "MOG", "MOC"):
+                profils_cotes = [profils_cotes[1], profils_cotes[2], profils_cotes[0]]
+
+            for profil, cote_val, rb, rp in profils_cotes:
+                if cote_val is None:
+                    continue
+                s = StatsFenetre(
+                    minute=minute,
+                    score_dom=score_dom,
+                    score_ext=score_ext,
+                    statut=statut,
+                    age_secondes=age_sec,
+                    source_score=str(entry_ana.get("maj") or "joueurs_bruts"),
+                    joueur_sur_terrain=sur_terrain,
+                    role_buteur=rb,
+                    role_passeur=rp,
+                    tireur_penalty=penalty_ok,
+                    tireur_cpa=cpa_ok,
+                    tirs_surface=tirs_surf,
+                    tirs_cadres=tirs_cadres,
+                    passes_cles=passes_cles,
+                    centres_dangereux=centres_dang,
+                    cibles_tete_dans_surface=cibles_tete,
+                    siege_equipe=siege,
+                    cote_indicative=cote_val,
+                    cote_reelle=cote_val,
+                    marche_disponible=True,
+                    date_str=date_str,
+                    match=match,
+                    competition=str(entry_live.get("competition") or entry_ana.get("competition") or ""),
+                    equipe=str(j.get("equipe") or ""),
+                    joueur=str(j.get("nom") or ""),
+                )
+                res = moteur.traiter_candidat(profil, s, shadow_mode=True)
+                raisons[res["raison"]] += 1
+                lines.append(f"{now.isoformat(timespec='seconds')} | {match} | {j.get('nom')} | {profil} | {res}")
 
     log_path.write_text("\n".join(lines) + ("\n" if lines else ""), encoding="utf-8")
     print(f"MATCH_HITS={hits}/{len(live)} | RAISONS={dict(raisons)}", flush=True)
