@@ -241,17 +241,17 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
         if remplace_l or (tirs_tot + tirs_cad + delta_10m + buts_l + passes_l) == 0:
             continue
         envoye_tg = _envoyer_telegram_rapide(titre, msg)
-            if envoye_tg:
-                alertes_deja_vues.add(cle_alerte)
-                _persister_alerte_histo(FICHIER_HISTO, cle_alerte, item)
-                nouvelle_alerte = True
-            if not envoye_tg and NTFY_TOPIC:
-                mb.envoyer_notification_android_ntfy(
-                    NTFY_TOPIC,
-                    titre,
-                    msg,
-                    priorite="urgent" if tier == "+++" else "high",
-                )
+        if envoye_tg:
+            alertes_deja_vues.add(cle_alerte)
+            _persister_alerte_histo(FICHIER_HISTO, cle_alerte, item)
+            nouvelle_alerte = True
+        if not envoye_tg and NTFY_TOPIC:
+            mb.envoyer_notification_android_ntfy(
+                NTFY_TOPIC,
+                titre,
+                msg,
+                priorite="urgent" if tier == "+++" else "high",
+            )
     return nouvelle_alerte
 
 
