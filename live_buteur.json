@@ -708,7 +708,7 @@
     ],
     "termine": true,
     "ts_termine": 1797885448.322825,
-    "maj_live": "22:59:40",
+    "maj_live": "23:01:15",
     "classement_live": []
   },
   "21/12/2026|Chelsea - Aston Villa": {
@@ -725,29 +725,8 @@
     ],
     "termine": true,
     "ts_termine": 1797890349.6221166,
-    "maj_live": "22:59:40",
+    "maj_live": "23:01:15",
     "classement_live": [
-      {
-        "Joueur": "Danny Welbeck",
-        "Équipe": "Chelsea",
-        "Poste": "BU",
-        "Contexte": "🎯 PEN • 🔥 OVER — Pointe axiale titulaire et référent offensif des Blues à domicile.",
-        "Score Pré-Match": 90.1,
-        "Score Live": 99.5,
-        "Cote Buteur": 2.65,
-        "Cote Buteur Live": 2.65,
-        "Buts Live": 0,
-        "Passes D Live": 0,
-        "Tirs Cadrés": 1,
-        "Tirs Totaux": 1,
-        "Cartons Jaunes": 0,
-        "Remplacé": false,
-        "Ts Dernier Tir": 1797889915.7544966,
-        "Delta Tirs 10m": 0,
-        "Match Ouvert": true,
-        "Penalty Taker": true,
-        "Conseil Live": ""
-      },
       {
         "Joueur": "Estevao",
         "Équipe": "Chelsea",
@@ -788,6 +767,27 @@
         "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": false,
+        "Conseil Live": ""
+      },
+      {
+        "Joueur": "Danny Welbeck",
+        "Équipe": "Chelsea",
+        "Poste": "BU",
+        "Contexte": "🎯 PEN • 🔥 OVER — Pointe axiale titulaire et référent offensif des Blues à domicile.",
+        "Score Pré-Match": 90.1,
+        "Score Live": 96.1,
+        "Cote Buteur": 2.65,
+        "Cote Buteur Live": 2.65,
+        "Buts Live": 0,
+        "Passes D Live": 0,
+        "Tirs Cadrés": 1,
+        "Tirs Totaux": 1,
+        "Cartons Jaunes": 0,
+        "Remplacé": false,
+        "Ts Dernier Tir": 1797889915.7544966,
+        "Delta Tirs 10m": 0,
+        "Match Ouvert": true,
+        "Penalty Taker": true,
         "Conseil Live": ""
       },
       {
@@ -838,7 +838,7 @@
         "Poste": "AG",
         "Contexte": "📐 CPA • 🔥 OVER — Percutant sur l'aile gauche, gros volume de courses et danger constant dans la surface.",
         "Score Pré-Match": 80.7,
-        "Score Live": 87.7,
+        "Score Live": 83.7,
         "Cote Buteur": 3.4,
         "Cote Buteur Live": 3.4,
         "Buts Live": 0,
@@ -912,7 +912,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:59:40",
+    "maj_live": "23:01:15",
     "classement_live": [
       {
         "Joueur": "Oihan Sancet",
