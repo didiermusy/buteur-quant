@@ -708,7 +708,7 @@
     ],
     "termine": true,
     "ts_termine": 1797885448.322825,
-    "maj_live": "21:46:26",
+    "maj_live": "21:48:02",
     "classement_live": []
   },
   "21/12/2026|Chelsea - Aston Villa": {
@@ -725,7 +725,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:46:26",
+    "maj_live": "21:48:02",
     "classement_live": [
       {
         "Joueur": "Estevao",
@@ -901,7 +901,7 @@
     "date": "21/12/2026",
     "competition": "La Liga",
     "match": "Athletic Club - Real Betis",
-    "minute": 44,
+    "minute": 45,
     "score_dom": 0,
     "score_ext": 1,
     "faits_match": "First Half",
@@ -910,7 +910,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:46:26",
+    "maj_live": "21:48:02",
     "classement_live": [
       {
         "Joueur": "Oihan Sancet",
@@ -946,7 +946,7 @@
         "Passes D Live": 0,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 1,
-        "Cartons Jaunes": 1,
+        "Cartons Jaunes": 0,
         "Remplacé": false,
         "Ts Dernier Tir": 1797885284.8875222,
         "Delta Tirs 10m": 0,
