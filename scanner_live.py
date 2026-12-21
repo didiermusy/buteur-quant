@@ -191,6 +191,8 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
     if not isinstance(bilan, dict):
         return False
     nouvelle_alerte = False
+    titre = ""
+    msg = ""
     for sig, item in bilan.items():
         if not isinstance(item, dict) or not sig.startswith(f"{date_str}|"):
             continue
