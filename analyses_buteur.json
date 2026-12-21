@@ -1911,7 +1911,18 @@
     "date": "21/12/2026",
     "heure": "19:45",
     "statut_audit": "fallback_sans_ia",
-    "erreur_ia": "400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}"
+    "erreur_ia": "400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}",
+    "joueurs_bruts": [],
+    "resultat": {
+      "match": "Rio Ave - Benfica",
+      "competition": "Liga Portugal",
+      "date": "21/12/2026",
+      "mode_h60": true,
+      "classement_complet": [],
+      "source_compo": "ESPN Live",
+      "heure": "19:45"
+    },
+    "maj": "18:51"
   },
   "21/12/2026|Athletic Club - Real Betis": {
     "match": "Athletic Club - Real Betis",
