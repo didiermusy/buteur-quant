@@ -693,7 +693,7 @@
     "date": "21/12/2026",
     "competition": "Liga Portugal",
     "match": "Rio Ave - Benfica",
-    "minute": 52,
+    "minute": 53,
     "score_dom": 1,
     "score_ext": 2,
     "faits_match": "In Progress",
@@ -704,7 +704,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "20:56:43",
+    "maj_live": "20:58:22",
     "classement_live": []
   }
 }
