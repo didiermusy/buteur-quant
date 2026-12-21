@@ -114,5 +114,33 @@
     "passes_finales": 0,
     "remplace": false,
     "heure_resolution": "22:52"
+  },
+  "21/12/2026|Chelsea - Aston Villa|Estevao": {
+    "sig": "21/12/2026|Chelsea - Aston Villa|Estevao",
+    "date": "21/12/2026",
+    "competition": "Premier League",
+    "match": "Chelsea - Aston Villa",
+    "joueur": "Estevao",
+    "equipe": "Chelsea",
+    "radar_tier": "++",
+    "tier_initial": "++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 1 tir cadré / 2 tirs",
+      "🔥 Favori mené au score (0-2) — Cote remontée",
+      "🔥 Match Ouvert (Over)"
+    ],
+    "score_live_initial": 94.5,
+    "score_pm": 83.0,
+    "cote_alerte": 3.1,
+    "minute_alerte": 42,
+    "score_match_alerte": "0 - 2",
+    "ts_debut": 1797885700.7194235,
+    "heure_debut": "21:41",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": false
   }
 }
