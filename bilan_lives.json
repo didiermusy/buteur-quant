@@ -679,5 +679,34 @@
     "buts_finaux": 0,
     "passes_finales": 0,
     "remplace": false
+  },
+  "21/12/2026|Athletic Club - Real Betis|Oihan Sancet": {
+    "sig": "21/12/2026|Athletic Club - Real Betis|Oihan Sancet",
+    "date": "21/12/2026",
+    "competition": "La Liga",
+    "match": "Athletic Club - Real Betis",
+    "joueur": "Oihan Sancet",
+    "equipe": "Athletic Club",
+    "radar_tier": "+++",
+    "tier_initial": "+++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 1 tir cadré / 2 tirs",
+      "🔥 Favori mené au score (0-1) — Cote remontée",
+      "🔥 Match Ouvert (Over)",
+      "🎯 Tireur Penalty N°1"
+    ],
+    "score_live_initial": 99.5,
+    "score_pm": 90.0,
+    "cote_alerte": 3.1,
+    "minute_alerte": 43,
+    "score_match_alerte": "0 - 1",
+    "ts_debut": 1797885924.0120726,
+    "heure_debut": "21:45",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": false
   }
 }
