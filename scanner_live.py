@@ -383,7 +383,7 @@ def executer_cycle_autonome(
         if _hp.exists():
             _hdata = json.loads(_hp.read_text(encoding="utf-8"))
             if isinstance(_hdata, dict):
-                alertes_vues.update(_hdata.keys())
+                pass  # ne pas bloquer Telegram sur alertes_radar_histo.json
     except Exception:
         pass
 
