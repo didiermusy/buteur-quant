@@ -696,7 +696,7 @@
     "minute": 90,
     "score_dom": 2,
     "score_ext": 5,
-    "faits_match": "Second Half",
+    "faits_match": "Full Time",
     "buteurs_live": [
       "⚽ Tamble (11')",
       "⚽ Alexander Bah (19')",
@@ -706,26 +706,48 @@
       "⚽ Malik Sellouki (84')",
       "⚽ Georgiy Sudakov (86')"
     ],
-    "termine": false,
-    "ts_termine": 0.0,
-    "maj_live": "21:36:54",
+    "termine": true,
+    "ts_termine": 1797885448.322825,
+    "maj_live": "21:38:30",
     "classement_live": []
   },
   "21/12/2026|Chelsea - Aston Villa": {
     "date": "21/12/2026",
     "competition": "Premier League",
     "match": "Chelsea - Aston Villa",
-    "minute": 37,
+    "minute": 39,
     "score_dom": 0,
-    "score_ext": 1,
+    "score_ext": 2,
     "faits_match": "First Half",
     "buteurs_live": [
-      "⚽ Alysson (9')"
+      "⚽ Alysson (9')",
+      "⚽ Alysson (37')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:36:54",
+    "maj_live": "21:38:30",
     "classement_live": [
+      {
+        "Joueur": "Alysson",
+        "Équipe": "Aston Villa",
+        "Poste": "AD",
+        "Contexte": "🔥 OVER — Dynamiteur de couloir aligné d'entrée pour étirer le bloc londonien.",
+        "Score Pré-Match": 79.8,
+        "Score Live": 95.8,
+        "Cote Buteur": 3.8,
+        "Cote Buteur Live": 3.8,
+        "Buts Live": 2,
+        "Passes D Live": 0,
+        "Tirs Cadrés": 2,
+        "Tirs Totaux": 2,
+        "Cartons Jaunes": 0,
+        "Remplacé": false,
+        "Ts Dernier Tir": 1797885458.5749753,
+        "Delta Tirs 10m": 0,
+        "Match Ouvert": true,
+        "Penalty Taker": false,
+        "Conseil Live": ""
+      },
       {
         "Joueur": "Nicolas Jackson",
         "Équipe": "Aston Villa",
@@ -811,27 +833,6 @@
         "Conseil Live": ""
       },
       {
-        "Joueur": "Alysson",
-        "Équipe": "Aston Villa",
-        "Poste": "AD",
-        "Contexte": "🔥 OVER — Dynamiteur de couloir aligné d'entrée pour étirer le bloc londonien.",
-        "Score Pré-Match": 79.8,
-        "Score Live": 85.8,
-        "Cote Buteur": 3.8,
-        "Cote Buteur Live": 3.8,
-        "Buts Live": 1,
-        "Passes D Live": 0,
-        "Tirs Cadrés": 1,
-        "Tirs Totaux": 1,
-        "Cartons Jaunes": 0,
-        "Remplacé": false,
-        "Ts Dernier Tir": 1797883805.8009214,
-        "Delta Tirs 10m": 0,
-        "Match Ouvert": true,
-        "Penalty Taker": false,
-        "Conseil Live": ""
-      },
-      {
         "Joueur": "Pedro Neto",
         "Équipe": "Chelsea",
         "Poste": "AG",
@@ -900,7 +901,7 @@
     "date": "21/12/2026",
     "competition": "La Liga",
     "match": "Athletic Club - Real Betis",
-    "minute": 35,
+    "minute": 36,
     "score_dom": 0,
     "score_ext": 1,
     "faits_match": "First Half",
@@ -909,7 +910,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:36:54",
+    "maj_live": "21:38:30",
     "classement_live": [
       {
         "Joueur": "Inaki Williams",
