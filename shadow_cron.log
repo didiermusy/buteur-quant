@@ -1578,3 +1578,4 @@ MATCH_HITS=8/8 | RAISONS={'match_non_en_cours': 84, 'ecart_verrouille_fin_match'
 [SHADOW_OK] 21/12/2026|Athletic Club - Real Betis|Abde Ezzalzouli|PASSEUR | La Liga • Athletic Club - Real Betis | ⏱️ 90' • SCORE 2 - 1 (source: 22:59) | 💶 Cote réelle: 4.50 (indicative: ~4.50) | 📊 Data: DEGRADE_FALLBACK • Fenêtre: 15 min | ✅ Preuves: 2 passes clés / 1 centres • siège collectif
 [SHADOW_OK] 21/12/2026|Athletic Club - Real Betis|Abde Ezzalzouli|DECISIF | La Liga • Athletic Club - Real Betis | ⏱️ 90' • SCORE 2 - 1 (source: 22:59) | 💶 Cote réelle: 2.45 (indicative: ~2.45) | 📊 Data: DEGRADE_FALLBACK • Fenêtre: 15 min | ✅ Preuves: finition 1/1 • création 2PC/1CD • rythme/siège serré
 MATCH_HITS=8/8 | RAISONS={'match_non_en_cours': 108, 'joueur_absent_ou_non_confirme': 3, 'shadow_mode': 13, 'criteres_profil_non_atteints': 2}
+MATCH_HITS=8/8 | RAISONS={'match_non_en_cours': 126}
