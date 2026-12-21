@@ -1922,7 +1922,7 @@
       "source_compo": "ESPN Live",
       "heure": "19:45"
     },
-    "maj": "20:30"
+    "maj": "20:32"
   },
   "21/12/2026|Athletic Club - Real Betis": {
     "match": "Athletic Club - Real Betis",
@@ -2230,6 +2230,408 @@
       "source_compo": "ESPN Live",
       "heure": "21:00"
     },
-    "maj": "20:30"
+    "maj": "20:32"
+  },
+  "21/12/2026|Chelsea - Aston Villa": {
+    "match": "Chelsea - Aston Villa",
+    "competition": "Premier League",
+    "date": "21/12/2026",
+    "heure": "21:00",
+    "joueurs_bruts": [
+      {
+        "nom": "Danny Welbeck",
+        "equipe": "Chelsea",
+        "poste": "BU",
+        "statut_compo": "TITULAIRE",
+        "cote_winamax": 2.65,
+        "cote_decisif": 1.85,
+        "cote_passeur": 3.8,
+        "notes": {
+          "tirs_surface": 7.8,
+          "xg_90": 8.0,
+          "duel_defensif": 6.5,
+          "minutes_attendues": 8.5,
+          "forme_recente": 8.2,
+          "tirs_cadres_90": 7.9,
+          "creativite_xa": 7.1,
+          "passes_cles": 7.0,
+          "qualite_service": 7.5,
+          "importance_match": 8.5,
+          "historique_adversaire": 7.8,
+          "momentum_equipe": 8.6
+        },
+        "flags": {
+          "penalty_taker": true,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": true,
+          "jeu_aerien_fort": true,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Pointe axiale titulaire et référent offensif des Blues à domicile."
+      },
+      {
+        "nom": "Estevao",
+        "equipe": "Chelsea",
+        "poste": "AD",
+        "statut_compo": "TITULAIRE",
+        "cote_winamax": 3.1,
+        "cote_decisif": 2.1,
+        "cote_passeur": 3.2,
+        "notes": {
+          "tirs_surface": 7.5,
+          "xg_90": 7.4,
+          "duel_defensif": 6.8,
+          "minutes_attendues": 8.5,
+          "forme_recente": 8.5,
+          "tirs_cadres_90": 7.6,
+          "creativite_xa": 8.4,
+          "passes_cles": 8.2,
+          "qualite_service": 8.3,
+          "importance_match": 8.4,
+          "historique_adversaire": 7.0,
+          "momentum_equipe": 8.6
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": true,
+          "super_sub": false,
+          "domicile_favori": true,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Créateur excentré clé, fort potentiel sur passes décisives et phases arrêtées."
+      },
+      {
+        "nom": "Pedro Neto",
+        "equipe": "Chelsea",
+        "poste": "AG",
+        "statut_compo": "TITULAIRE",
+        "cote_winamax": 3.4,
+        "cote_decisif": 2.25,
+        "cote_passeur": 3.4,
+        "notes": {
+          "tirs_surface": 7.2,
+          "xg_90": 7.1,
+          "duel_defensif": 7.2,
+          "minutes_attendues": 8.2,
+          "forme_recente": 8.0,
+          "tirs_cadres_90": 7.3,
+          "creativite_xa": 8.1,
+          "passes_cles": 7.9,
+          "qualite_service": 8.2,
+          "importance_match": 8.3,
+          "historique_adversaire": 7.2,
+          "momentum_equipe": 8.6
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": true,
+          "super_sub": false,
+          "domicile_favori": true,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Percutant sur l'aile gauche, gros volume de courses et danger constant dans la surface."
+      },
+      {
+        "nom": "Morgan Rogers",
+        "equipe": "Chelsea",
+        "poste": "MOC",
+        "statut_compo": "TITULAIRE",
+        "cote_winamax": 3.6,
+        "cote_decisif": 2.4,
+        "cote_passeur": 3.5,
+        "notes": {
+          "tirs_surface": 7.0,
+          "xg_90": 7.0,
+          "duel_defensif": 7.5,
+          "minutes_attendues": 8.8,
+          "forme_recente": 8.3,
+          "tirs_cadres_90": 7.1,
+          "creativite_xa": 8.2,
+          "passes_cles": 8.1,
+          "qualite_service": 8.0,
+          "importance_match": 8.5,
+          "historique_adversaire": 7.4,
+          "momentum_equipe": 8.6
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": true,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Plaque tournante offensive axiale, excellent pour alimenter les attaquants."
+      },
+      {
+        "nom": "Nicolas Jackson",
+        "equipe": "Aston Villa",
+        "poste": "BU",
+        "statut_compo": "TITULAIRE",
+        "cote_winamax": 2.9,
+        "cote_decisif": 2.0,
+        "cote_passeur": 4.1,
+        "notes": {
+          "tirs_surface": 8.1,
+          "xg_90": 8.3,
+          "duel_defensif": 6.2,
+          "minutes_attendues": 8.8,
+          "forme_recente": 8.7,
+          "tirs_cadres_90": 8.0,
+          "creativite_xa": 6.9,
+          "passes_cles": 6.8,
+          "qualite_service": 7.2,
+          "importance_match": 8.8,
+          "historique_adversaire": 8.5,
+          "momentum_equipe": 8.8
+        },
+        "flags": {
+          "penalty_taker": true,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Menace offensive principale de Villa face à son ancienne équipe."
+      },
+      {
+        "nom": "John McGinn",
+        "equipe": "Aston Villa",
+        "poste": "MOC",
+        "statut_compo": "TITULAIRE",
+        "cote_winamax": 4.5,
+        "cote_decisif": 2.8,
+        "cote_passeur": 4.0,
+        "notes": {
+          "tirs_surface": 6.5,
+          "xg_90": 6.4,
+          "duel_defensif": 8.5,
+          "minutes_attendues": 9.0,
+          "forme_recente": 8.4,
+          "tirs_cadres_90": 6.6,
+          "creativite_xa": 7.8,
+          "passes_cles": 7.7,
+          "qualite_service": 7.9,
+          "importance_match": 8.9,
+          "historique_adversaire": 8.0,
+          "momentum_equipe": 8.8
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": true,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Moteur infatigable, danger sur frappes de loin et transmissions clés."
+      },
+      {
+        "nom": "Alysson",
+        "equipe": "Aston Villa",
+        "poste": "AD",
+        "statut_compo": "TITULAIRE",
+        "cote_winamax": 3.8,
+        "cote_decisif": 2.5,
+        "cote_passeur": 3.9,
+        "notes": {
+          "tirs_surface": 7.1,
+          "xg_90": 7.0,
+          "duel_defensif": 6.9,
+          "minutes_attendues": 8.0,
+          "forme_recente": 8.2,
+          "tirs_cadres_90": 7.0,
+          "creativite_xa": 7.5,
+          "passes_cles": 7.3,
+          "qualite_service": 7.6,
+          "importance_match": 8.2,
+          "historique_adversaire": 7.1,
+          "momentum_equipe": 8.8
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": false,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Dynamiteur de couloir aligné d'entrée pour étirer le bloc londonien."
+      },
+      {
+        "nom": "Ian Maatsen",
+        "equipe": "Aston Villa",
+        "poste": "AG",
+        "statut_compo": "TITULAIRE",
+        "cote_winamax": 5.0,
+        "cote_decisif": 3.1,
+        "cote_passeur": 4.2,
+        "notes": {
+          "tirs_surface": 6.0,
+          "xg_90": 5.9,
+          "duel_defensif": 7.4,
+          "minutes_attendues": 8.8,
+          "forme_recente": 8.3,
+          "tirs_cadres_90": 6.1,
+          "creativite_xa": 7.7,
+          "passes_cles": 7.5,
+          "qualite_service": 8.1,
+          "importance_match": 8.4,
+          "historique_adversaire": 8.2,
+          "momentum_equipe": 8.8
+        },
+        "flags": {
+          "penalty_taker": false,
+          "cpa_taker": true,
+          "super_sub": false,
+          "domicile_favori": false,
+          "jeu_aerien_fort": false,
+          "gardien_adverse_fragile": false,
+          "fatigue_europe": false,
+          "retour_blessure": false
+        },
+        "justification_courte": "Apporte le danger par ses montées tranchantes et sa qualité de centre."
+      }
+    ],
+    "contexte_match": {
+      "match_ouvert_over": true,
+      "match_ferme_under": false,
+      "domicile_favori": true,
+      "arbitre_strict_penalties": false,
+      "meteo_difficile": false
+    },
+    "resultat": {
+      "match": "Chelsea - Aston Villa",
+      "competition": "Premier League",
+      "date": "21/12/2026",
+      "mode_h60": true,
+      "classement_complet": [
+        {
+          "Joueur": "Nicolas Jackson",
+          "Équipe": "Aston Villa",
+          "Poste": "BU",
+          "Statut Compo": "TITULAIRE",
+          "Couverture %": 85.0,
+          "Score Buteur": 89.7,
+          "Score Décisif": 86.6,
+          "Cote Buteur": 2.9,
+          "Cote Décisif": 2.0,
+          "Contexte": "🎯 PEN • 🔥 OVER — Menace offensive principale de Villa face à son ancienne équipe.",
+          "Rang": 1
+        },
+        {
+          "Joueur": "Danny Welbeck",
+          "Équipe": "Chelsea",
+          "Poste": "BU",
+          "Statut Compo": "TITULAIRE",
+          "Couverture %": 85.0,
+          "Score Buteur": 88.6,
+          "Score Décisif": 85.8,
+          "Cote Buteur": 2.65,
+          "Cote Décisif": 1.85,
+          "Contexte": "🎯 PEN • 🔥 OVER — Pointe axiale titulaire et référent offensif des Blues à domicile.",
+          "Rang": 2
+        },
+        {
+          "Joueur": "Estevao",
+          "Équipe": "Chelsea",
+          "Poste": "AD",
+          "Statut Compo": "TITULAIRE",
+          "Couverture %": 85.0,
+          "Score Buteur": 81.5,
+          "Score Décisif": 89.5,
+          "Cote Buteur": 3.1,
+          "Cote Décisif": 2.1,
+          "Contexte": "📐 CPA • 🔥 OVER — Créateur excentré clé, fort potentiel sur passes décisives et phases arrêtées.",
+          "Rang": 3
+        },
+        {
+          "Joueur": "Morgan Rogers",
+          "Équipe": "Chelsea",
+          "Poste": "MOC",
+          "Statut Compo": "TITULAIRE",
+          "Couverture %": 85.0,
+          "Score Buteur": 79.8,
+          "Score Décisif": 85.1,
+          "Cote Buteur": 3.6,
+          "Cote Décisif": 2.4,
+          "Contexte": "🔥 OVER — Plaque tournante offensive axiale, excellent pour alimenter les attaquants.",
+          "Rang": 4
+        },
+        {
+          "Joueur": "Pedro Neto",
+          "Équipe": "Chelsea",
+          "Poste": "AG",
+          "Statut Compo": "TITULAIRE",
+          "Couverture %": 85.0,
+          "Score Buteur": 79.2,
+          "Score Décisif": 86.8,
+          "Cote Buteur": 3.4,
+          "Cote Décisif": 2.25,
+          "Contexte": "📐 CPA • 🔥 OVER — Percutant sur l'aile gauche, gros volume de courses et danger constant dans la surface.",
+          "Rang": 5
+        },
+        {
+          "Joueur": "John McGinn",
+          "Équipe": "Aston Villa",
+          "Poste": "MOC",
+          "Statut Compo": "TITULAIRE",
+          "Couverture %": 85.0,
+          "Score Buteur": 78.4,
+          "Score Décisif": 86.4,
+          "Cote Buteur": 4.5,
+          "Cote Décisif": 2.8,
+          "Contexte": "📐 CPA • 🔥 OVER — Moteur infatigable, danger sur frappes de loin et transmissions clés.",
+          "Rang": 6
+        },
+        {
+          "Joueur": "Alysson",
+          "Équipe": "Aston Villa",
+          "Poste": "AD",
+          "Statut Compo": "TITULAIRE",
+          "Couverture %": 85.0,
+          "Score Buteur": 78.3,
+          "Score Décisif": 81.1,
+          "Cote Buteur": 3.8,
+          "Cote Décisif": 2.5,
+          "Contexte": "🔥 OVER — Dynamiteur de couloir aligné d'entrée pour étirer le bloc londonien.",
+          "Rang": 7
+        },
+        {
+          "Joueur": "Ian Maatsen",
+          "Équipe": "Aston Villa",
+          "Poste": "AG",
+          "Statut Compo": "TITULAIRE",
+          "Couverture %": 85.0,
+          "Score Buteur": 74.0,
+          "Score Décisif": 84.6,
+          "Cote Buteur": 5.0,
+          "Cote Décisif": 3.1,
+          "Contexte": "📐 CPA • 🔥 OVER — Apporte le danger par ses montées tranchantes et sa qualité de centre.",
+          "Rang": 8
+        }
+      ],
+      "source_compo": "Premier League / The Guardian (Officiel)",
+      "heure": "21:00"
+    },
+    "maj": "20:32"
   }
 }
