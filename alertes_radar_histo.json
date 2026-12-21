@@ -138,10 +138,11 @@
     "score_match_alerte": "0 - 2",
     "ts_debut": 1797885700.7194235,
     "heure_debut": "21:41",
-    "statut": "VERIF_FINALE",
+    "statut": "PERDU",
     "buts_finaux": 0,
     "passes_finales": 0,
-    "remplace": false
+    "remplace": false,
+    "heure_resolution": "23:09"
   },
   "21/12/2026|Athletic Club - Real Betis|Oihan Sancet": {
     "sig": "21/12/2026|Athletic Club - Real Betis|Oihan Sancet",
