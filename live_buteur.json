@@ -708,14 +708,14 @@
     ],
     "termine": true,
     "ts_termine": 1797885448.322825,
-    "maj_live": "22:05:55",
+    "maj_live": "22:06:53",
     "classement_live": []
   },
   "21/12/2026|Chelsea - Aston Villa": {
     "date": "21/12/2026",
     "competition": "Premier League",
     "match": "Chelsea - Aston Villa",
-    "minute": 47,
+    "minute": 48,
     "score_dom": 0,
     "score_ext": 2,
     "faits_match": "Second Half",
@@ -725,7 +725,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:05:55",
+    "maj_live": "22:06:53",
     "classement_live": [
       {
         "Joueur": "Alysson",
@@ -910,7 +910,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:05:55",
+    "maj_live": "22:06:53",
     "classement_live": [
       {
         "Joueur": "Oihan Sancet",

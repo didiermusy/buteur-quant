@@ -320,6 +320,8 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
         msg = locals().get("msg", "")
         titre = locals().get("titre", "")
         msg = locals().get("msg", "")
+        if not (str(locals().get("titre", "") or "").strip() or str(locals().get("msg", "") or "").strip()):
+            continue
         _tg_txt = ("<b>" + str(titre or "") + "</b>\n\n" + str(msg or "")) if (titre and msg) else (str(msg or titre or "").strip())
         _tg_res = _envoyer_telegram_rapide(_tg_txt)
         if isinstance(_tg_res, tuple):
