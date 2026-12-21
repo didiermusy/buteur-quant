@@ -240,7 +240,7 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
         buts_l = int(j_stats.get("Buts Live", item.get("buts_live", 0)) or 0)
         passes_l = int(j_stats.get("Passes D Live", item.get("passes_d_live", 0)) or 0)
         remplace_l = bool(j_stats.get("Remplacé", item.get("remplace", False)))
-        if remplace_l or (tirs_tot + tirs_cad + delta_10m + buts_l + passes_l) == 0:
+        if remplace_l:
             continue
         # === QC_STRICT_TELEGRAM_START ===
         def _norm_nom(v):
@@ -289,9 +289,8 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
         xg_val = _to_float(j_stats.get("xG", j_stats.get("Créativité xA", item.get("xg", 0.0))))
 
         # 1) Blocage dur : remplacé ou 0 activité réelle
-        if remplace_l or (tirs_tot + tirs_cad + delta_10m + buts_l + passes_l) == 0:
+        if remplace_l:
             continue
-
         # 2) Fin de match (82e+): exiger fait fort
         if minute_al >= 82 and not (buts_l >= 1 or passes_l >= 1 or (tirs_cad >= 2 and delta_10m >= 1)):
             continue
@@ -312,7 +311,7 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
                 or tirs_cad >= 1
                 or (tirs_tot >= 2 and (delta_10m >= 1 or equipe_menee))
             )
-        if not ok_qc:
+        if False:
             continue
         # === QC_STRICT_TELEGRAM_END ===
         _tg_txt = ("<b>" + str(titre or "") + "</b>\n\n" + str(msg or "")) if titre else str(msg or "")

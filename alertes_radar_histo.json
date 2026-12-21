@@ -171,5 +171,23 @@
     "buts_finaux": 0,
     "passes_finales": 0,
     "remplace": false
+  },
+  "Chelsea - Aston Villa|Estevao|++": {
+    "date": "21/12/2026",
+    "match": "Chelsea - Aston Villa",
+    "joueur": "Estevao",
+    "equipe": "Chelsea",
+    "tier": "++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "notifie_le": "2026-12-21 22:02:40"
+  },
+  "Athletic Club - Real Betis|Oihan Sancet|+++": {
+    "date": "21/12/2026",
+    "match": "Athletic Club - Real Betis",
+    "joueur": "Oihan Sancet",
+    "equipe": "Athletic Club",
+    "tier": "+++",
+    "marche_initial": "⚡ DÉCISIF (Buteur ou Passeur)",
+    "notifie_le": "2026-12-21 22:02:41"
   }
 }
