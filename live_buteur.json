@@ -693,7 +693,7 @@
     "date": "21/12/2026",
     "competition": "Liga Portugal",
     "match": "Rio Ave - Benfica",
-    "minute": 71,
+    "minute": 72,
     "score_dom": 1,
     "score_ext": 4,
     "faits_match": "Second Half",
@@ -706,14 +706,14 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:15:54",
+    "maj_live": "21:17:29",
     "classement_live": []
   },
   "21/12/2026|Chelsea - Aston Villa": {
     "date": "21/12/2026",
     "competition": "Premier League",
     "match": "Chelsea - Aston Villa",
-    "minute": 16,
+    "minute": 17,
     "score_dom": 0,
     "score_ext": 1,
     "faits_match": "First Half",
@@ -722,7 +722,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:15:54",
+    "maj_live": "21:17:29",
     "classement_live": [
       {
         "Joueur": "Nicolas Jackson",
@@ -898,7 +898,7 @@
     "date": "21/12/2026",
     "competition": "La Liga",
     "match": "Athletic Club - Real Betis",
-    "minute": 14,
+    "minute": 15,
     "score_dom": 0,
     "score_ext": 1,
     "faits_match": "First Half",
@@ -907,7 +907,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:15:54",
+    "maj_live": "21:17:29",
     "classement_live": [
       {
         "Joueur": "Oihan Sancet",
