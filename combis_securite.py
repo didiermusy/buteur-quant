@@ -195,7 +195,24 @@ def basculer_jeu_joue(jeu_id: str, actif: bool, payload: dict = None):
     _sync_gh(FICHIER_JEUX_JOUES, "jeux_joues_buteur.json", "update jeux joues")
 
 def get_gemini_client(key: str):
-    return genai.Client(api_key=key.strip()) if (key and key.strip()) else None
+    k = (key or "").strip()
+    if not k:
+        return None
+    proxy = (os.environ.get("GEMINI_PROXY_URL") or "").strip()
+    base_url = (os.environ.get("GEMINI_BASE_URL") or "").strip()
+    if proxy or base_url:
+        try:
+            from google.genai import types
+            client_args = {}
+            if base_url:
+                client_args["base_url"] = base_url
+            if proxy:
+                client_args["client_args"] = {"proxy": proxy}
+            http_opts = types.HttpOptions(**client_args) if client_args else None
+            return genai.Client(api_key=k, http_options=http_opts) if http_opts else genai.Client(api_key=k)
+        except Exception:
+            pass
+    return genai.Client(api_key=k)
 
 def extraire_json_propre(texte: str) -> dict:
     m = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", texte, re.DOTALL)
