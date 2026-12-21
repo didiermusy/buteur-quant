@@ -376,7 +376,7 @@ def executer_cycle_autonome(
     alertes_vues: set = None,
 ) -> tuple[bool, bool]:
     if alertes_vues is None:
-        alertes_vues = set()
+        alertes_vues = _charger_cles_alertes_existantes(FICHIER_HISTO)
     try:
         _hp = Path(BASE_DIR) / "alertes_radar_histo.json"
         if _hp.exists():
