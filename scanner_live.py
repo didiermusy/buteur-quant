@@ -316,7 +316,11 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
         if False:
             continue
         # === QC_STRICT_TELEGRAM_END ===
-        _tg_txt = ("<b>" + str(titre or "") + "</b>\n\n" + str(msg or "")) if titre else str(msg or "")
+        titre = locals().get("titre", "")
+        msg = locals().get("msg", "")
+        titre = locals().get("titre", "")
+        msg = locals().get("msg", "")
+        _tg_txt = ("<b>" + str(titre or "") + "</b>\n\n" + str(msg or "")) if (titre and msg) else (str(msg or titre or "").strip())
         _tg_res = _envoyer_telegram_rapide(_tg_txt)
         if isinstance(_tg_res, tuple):
             envoye_tg, _tg_raison = bool(_tg_res[0]), _tg_res[1]
