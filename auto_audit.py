@@ -71,6 +71,21 @@ def main():
                 )
         except Exception as e:
             print(f"[AUTO-AUDIT] Erreur {af['match']} : {e}", flush=True)
+            tous_a[cle_m] = {
+                        "match": af["match"],
+                        "competition": af.get("competition", ""),
+                        "date": date_str,
+                        "heure": af.get("heure", ""),
+                        "statut_audit": "fallback_sans_ia",
+                        "erreur_ia": str(e)[:200],
+            }
+            mb.sauver_json_local(FICHIER_ANALYSES, tous_a)
+            nb += 1
+            if gh_tok and gh_repo:
+                        mb.sync_fichier_vers_github(
+                                    FICHIER_ANALYSES, "analyses_buteur.json", gh_tok, gh_repo,
+                                    message_commit=f"audit fallback: {cle_m}"
+                        )
 
     print(f"[AUTO-AUDIT] Terminé : {nb} nouveau(x) match(s).", flush=True)
 
