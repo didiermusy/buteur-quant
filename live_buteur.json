@@ -708,7 +708,7 @@
     ],
     "termine": true,
     "ts_termine": 1797885448.322825,
-    "maj_live": "21:57:40",
+    "maj_live": "21:59:10",
     "classement_live": []
   },
   "21/12/2026|Chelsea - Aston Villa": {
@@ -725,7 +725,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:57:40",
+    "maj_live": "21:59:10",
     "classement_live": [
       {
         "Joueur": "Alysson",
@@ -910,7 +910,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:57:40",
+    "maj_live": "21:59:10",
     "classement_live": [
       {
         "Joueur": "Oihan Sancet",
@@ -997,27 +997,6 @@
         "Conseil Live": ""
       },
       {
-        "Joueur": "Aymeric Laporte",
-        "Équipe": "Athletic Club",
-        "Poste": "DC",
-        "Contexte": "🔥 OVER — Principal danger sur phases arrêtées offensives et patron de la relance.",
-        "Score Pré-Match": 69.4,
-        "Score Live": 74.9,
-        "Cote Buteur": 7.5,
-        "Cote Buteur Live": 7.5,
-        "Buts Live": 0,
-        "Passes D Live": 0,
-        "Tirs Cadrés": 0,
-        "Tirs Totaux": 1,
-        "Cartons Jaunes": 1,
-        "Remplacé": false,
-        "Ts Dernier Tir": 1797886210.7055316,
-        "Delta Tirs 10m": 0,
-        "Match Ouvert": true,
-        "Penalty Taker": false,
-        "Conseil Live": ""
-      },
-      {
         "Joueur": "Alex Berenguer",
         "Équipe": "Athletic Club",
         "Poste": "AD",
@@ -1033,6 +1012,27 @@
         "Cartons Jaunes": 0,
         "Remplacé": false,
         "Ts Dernier Tir": 0.0,
+        "Delta Tirs 10m": 0,
+        "Match Ouvert": true,
+        "Penalty Taker": false,
+        "Conseil Live": ""
+      },
+      {
+        "Joueur": "Aymeric Laporte",
+        "Équipe": "Athletic Club",
+        "Poste": "DC",
+        "Contexte": "🔥 OVER — Principal danger sur phases arrêtées offensives et patron de la relance.",
+        "Score Pré-Match": 69.4,
+        "Score Live": 70.9,
+        "Cote Buteur": 7.5,
+        "Cote Buteur Live": 7.5,
+        "Buts Live": 0,
+        "Passes D Live": 0,
+        "Tirs Cadrés": 0,
+        "Tirs Totaux": 1,
+        "Cartons Jaunes": 1,
+        "Remplacé": false,
+        "Ts Dernier Tir": 1797886210.7055316,
         "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": false,

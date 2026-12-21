@@ -549,7 +549,7 @@ def executer_cycle_autonome(
 
 
 if __name__ == "__main__":
-    vues = _charger_cles_alertes_existantes(FICHIER_HISTO)
+    vues = set()
     mode_daemon = "--daemon" in sys.argv
 
     if mode_daemon:
