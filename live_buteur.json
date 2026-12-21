@@ -693,17 +693,18 @@
     "date": "21/12/2026",
     "competition": "Liga Portugal",
     "match": "Rio Ave - Benfica",
-    "minute": 31,
+    "minute": 32,
     "score_dom": 1,
-    "score_ext": 1,
-    "faits_match": "In Progress",
+    "score_ext": 2,
+    "faits_match": "First Half",
     "buteurs_live": [
       "⚽ Tamble (11')",
-      "⚽ Alexander Bah (19')"
+      "⚽ Alexander Bah (19')",
+      "⚽ Vangelis Pavlidis (32')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "20:18:24",
+    "maj_live": "20:20:00",
     "classement_live": []
   }
 }
