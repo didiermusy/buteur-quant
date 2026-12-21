@@ -704,9 +704,15 @@
     "score_match_alerte": "0 - 1",
     "ts_debut": 1797885924.0120726,
     "heure_debut": "21:45",
-    "statut": "EN_COURS",
+    "statut": "GAGNE",
     "buts_finaux": 0,
-    "passes_finales": 0,
-    "remplace": false
+    "passes_finales": 1,
+    "remplace": false,
+    "heure_resolution": "22:12",
+    "ts_resolution": 1797887570.9716454,
+    "delai_sec": 1646,
+    "delai_min": 27.4,
+    "minute_resolution": 49,
+    "score_resolution": "0 - 1"
   }
 }

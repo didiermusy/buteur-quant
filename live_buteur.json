@@ -708,14 +708,14 @@
     ],
     "termine": true,
     "ts_termine": 1797885448.322825,
-    "maj_live": "22:11:45",
+    "maj_live": "22:13:22",
     "classement_live": []
   },
   "21/12/2026|Chelsea - Aston Villa": {
     "date": "21/12/2026",
     "competition": "Premier League",
     "match": "Chelsea - Aston Villa",
-    "minute": 53,
+    "minute": 55,
     "score_dom": 0,
     "score_ext": 2,
     "faits_match": "Second Half",
@@ -725,7 +725,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:11:45",
+    "maj_live": "22:13:22",
     "classement_live": [
       {
         "Joueur": "Nicolas Jackson",
@@ -901,16 +901,17 @@
     "date": "21/12/2026",
     "competition": "La Liga",
     "match": "Athletic Club - Real Betis",
-    "minute": 48,
-    "score_dom": 0,
+    "minute": 50,
+    "score_dom": 1,
     "score_ext": 1,
     "faits_match": "Second Half",
     "buteurs_live": [
-      "⚽ Nelson Deossa (10')"
+      "⚽ Nelson Deossa (10')",
+      "⚽ Robert Navarro (49')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:11:45",
+    "maj_live": "22:13:22",
     "classement_live": [
       {
         "Joueur": "Oihan Sancet",
@@ -918,11 +919,11 @@
         "Poste": "MOC",
         "Contexte": "🎯 PEN • 🔥 OVER — Milieu offensif axial prolifique et tireur potentiel de penalties à San Mamés.",
         "Score Pré-Match": 90.0,
-        "Score Live": 97.5,
+        "Score Live": 99.5,
         "Cote Buteur": 3.1,
         "Cote Buteur Live": 3.1,
         "Buts Live": 0,
-        "Passes D Live": 0,
+        "Passes D Live": 1,
         "Tirs Cadrés": 1,
         "Tirs Totaux": 2,
         "Cartons Jaunes": 0,
@@ -931,7 +932,7 @@
         "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": true,
-        "Conseil Live": "[++] ⚡ DÉCISIF (Buteur ou Passeur)"
+        "Conseil Live": ""
       },
       {
         "Joueur": "Inaki Williams",

@@ -167,10 +167,11 @@
     "score_match_alerte": "0 - 1",
     "ts_debut": 1797885924.0120726,
     "heure_debut": "21:45",
-    "statut": "EN_COURS",
+    "statut": "GAGNE",
     "buts_finaux": 0,
-    "passes_finales": 0,
-    "remplace": false
+    "passes_finales": 1,
+    "remplace": false,
+    "heure_resolution": "22:12"
   },
   "Chelsea - Aston Villa|Estevao|++": {
     "date": "21/12/2026",
