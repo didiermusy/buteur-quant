@@ -708,7 +708,7 @@
     ],
     "termine": true,
     "ts_termine": 1797885448.322825,
-    "maj_live": "22:53:18",
+    "maj_live": "22:54:54",
     "classement_live": []
   },
   "21/12/2026|Chelsea - Aston Villa": {
@@ -725,7 +725,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:53:18",
+    "maj_live": "22:54:54",
     "classement_live": [
       {
         "Joueur": "Danny Welbeck",
@@ -764,6 +764,27 @@
         "Cartons Jaunes": 0,
         "Remplacé": false,
         "Ts Dernier Tir": 1797889807.9730177,
+        "Delta Tirs 10m": 0,
+        "Match Ouvert": true,
+        "Penalty Taker": false,
+        "Conseil Live": ""
+      },
+      {
+        "Joueur": "Morgan Rogers",
+        "Équipe": "Chelsea",
+        "Poste": "MOC",
+        "Contexte": "🔥 OVER — Plaque tournante offensive axiale, excellent pour alimenter les attaquants.",
+        "Score Pré-Match": 81.3,
+        "Score Live": 97.3,
+        "Cote Buteur": 3.6,
+        "Cote Buteur Live": 3.6,
+        "Buts Live": 0,
+        "Passes D Live": 0,
+        "Tirs Cadrés": 2,
+        "Tirs Totaux": 2,
+        "Cartons Jaunes": 0,
+        "Remplacé": false,
+        "Ts Dernier Tir": 1797890031.912387,
         "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": false,
@@ -833,27 +854,6 @@
         "Conseil Live": ""
       },
       {
-        "Joueur": "Morgan Rogers",
-        "Équipe": "Chelsea",
-        "Poste": "MOC",
-        "Contexte": "🔥 OVER — Plaque tournante offensive axiale, excellent pour alimenter les attaquants.",
-        "Score Pré-Match": 81.3,
-        "Score Live": 87.3,
-        "Cote Buteur": 3.6,
-        "Cote Buteur Live": 3.6,
-        "Buts Live": 0,
-        "Passes D Live": 0,
-        "Tirs Cadrés": 1,
-        "Tirs Totaux": 1,
-        "Cartons Jaunes": 0,
-        "Remplacé": false,
-        "Ts Dernier Tir": 1797885035.953957,
-        "Delta Tirs 10m": 0,
-        "Match Ouvert": true,
-        "Penalty Taker": false,
-        "Conseil Live": ""
-      },
-      {
         "Joueur": "Ian Maatsen",
         "Équipe": "Aston Villa",
         "Poste": "AG",
@@ -912,7 +912,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:53:18",
+    "maj_live": "22:54:54",
     "classement_live": [
       {
         "Joueur": "Oihan Sancet",
