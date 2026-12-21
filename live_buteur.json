@@ -693,9 +693,9 @@
     "date": "21/12/2026",
     "competition": "Liga Portugal",
     "match": "Rio Ave - Benfica",
-    "minute": 20,
+    "minute": 25,
     "score_dom": 1,
-    "score_ext": 0,
+    "score_ext": 1,
     "faits_match": "First Half",
     "buteurs_live": [
       "⚽ Tamble (11')",
@@ -703,7 +703,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "20:07:14",
+    "maj_live": "20:12:06",
     "classement_live": []
   }
 }
