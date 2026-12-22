@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1564324,
-  "maj_ts": 1797975121,
-  "maj_iso": "2026-12-22T21:32:01.879102+00:00",
+  "maj_ts": 1797975242,
+  "maj_iso": "2026-12-22T21:34:02.016490+00:00",
   "joueurs": {
     "J. Kabia": {
       "equipe": "Leyton Orient",
@@ -30,7 +30,7 @@
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
@@ -237,7 +237,7 @@
     "N. Moriah-Welsh": {
       "equipe": "Mansfield Town",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
