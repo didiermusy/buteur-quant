@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1575580,
-  "maj_ts": 1797977281,
-  "maj_iso": "2026-12-22T22:08:01.923496+00:00",
+  "maj_ts": 1797977401,
+  "maj_iso": "2026-12-22T22:10:01.918721+00:00",
   "joueurs": {
     "Iván Fresneda": {
       "equipe": "Sporting CP",
@@ -136,8 +136,8 @@
     },
     "L. Suárez": {
       "equipe": "Sporting CP",
-      "tirs_cadres": 1,
-      "tirs_totaux": 2,
+      "tirs_cadres": 2,
+      "tirs_totaux": 3,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
