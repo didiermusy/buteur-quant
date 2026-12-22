@@ -2633,5 +2633,13 @@
       "heure": "21:00"
     },
     "maj": "23:57"
+  },
+  "22/12/2026|Sporting CP - Estoril": {
+    "match": "Sporting CP - Estoril",
+    "competition": "Liga Portugal",
+    "date": "22/12/2026",
+    "heure": "21:45",
+    "statut_audit": "fallback_sans_ia",
+    "erreur_ia": "400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}"
   }
 }
