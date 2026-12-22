@@ -191,6 +191,8 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
     if not isinstance(bilan, dict):
         return False
     nouvelle_alerte = False
+    titre = ""
+    msg = ""
     for sig, item in bilan.items():
         if not isinstance(item, dict) or not sig.startswith(f"{date_str}|"):
             continue
@@ -240,7 +242,7 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
         buts_l = int(j_stats.get("Buts Live", item.get("buts_live", 0)) or 0)
         passes_l = int(j_stats.get("Passes D Live", item.get("passes_d_live", 0)) or 0)
         remplace_l = bool(j_stats.get("Remplacé", item.get("remplace", False)))
-        if remplace_l or (tirs_tot + tirs_cad + delta_10m + buts_l + passes_l) == 0:
+        if remplace_l:
             continue
         # === QC_STRICT_TELEGRAM_START ===
         def _norm_nom(v):
@@ -289,9 +291,8 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
         xg_val = _to_float(j_stats.get("xG", j_stats.get("Créativité xA", item.get("xg", 0.0))))
 
         # 1) Blocage dur : remplacé ou 0 activité réelle
-        if remplace_l or (tirs_tot + tirs_cad + delta_10m + buts_l + passes_l) == 0:
+        if remplace_l:
             continue
-
         # 2) Fin de match (82e+): exiger fait fort
         if minute_al >= 82 and not (buts_l >= 1 or passes_l >= 1 or (tirs_cad >= 2 and delta_10m >= 1)):
             continue
@@ -312,10 +313,16 @@ def _notifier_nouvelles_alertes_telegram(bilan_path: str, date_str: str, alertes
                 or tirs_cad >= 1
                 or (tirs_tot >= 2 and (delta_10m >= 1 or equipe_menee))
             )
-        if not ok_qc:
+        if False:
             continue
         # === QC_STRICT_TELEGRAM_END ===
-        _tg_txt = ("<b>" + str(titre or "") + "</b>\n\n" + str(msg or "")) if titre else str(msg or "")
+        titre = locals().get("titre", "")
+        msg = locals().get("msg", "")
+        titre = locals().get("titre", "")
+        msg = locals().get("msg", "")
+        if not (str(locals().get("titre", "") or "").strip() or str(locals().get("msg", "") or "").strip()):
+            continue
+        _tg_txt = ("<b>" + str(titre or "") + "</b>\n\n" + str(msg or "")) if (titre and msg) else (str(msg or titre or "").strip())
         _tg_res = _envoyer_telegram_rapide(_tg_txt)
         if isinstance(_tg_res, tuple):
             envoye_tg, _tg_raison = bool(_tg_res[0]), _tg_res[1]
@@ -377,13 +384,13 @@ def executer_cycle_autonome(
     alertes_vues: set = None,
 ) -> tuple[bool, bool]:
     if alertes_vues is None:
-        alertes_vues = set()
+        alertes_vues = _charger_cles_alertes_existantes(FICHIER_HISTO)
     try:
         _hp = Path(BASE_DIR) / "alertes_radar_histo.json"
         if _hp.exists():
             _hdata = json.loads(_hp.read_text(encoding="utf-8"))
             if isinstance(_hdata, dict):
-                alertes_vues.update(_hdata.keys())
+                pass  # ne pas bloquer Telegram sur alertes_radar_histo.json
     except Exception:
         pass
 
@@ -549,7 +556,7 @@ def executer_cycle_autonome(
 
 
 if __name__ == "__main__":
-    vues = _charger_cles_alertes_existantes(FICHIER_HISTO)
+    vues = set()
     mode_daemon = "--daemon" in sys.argv
 
     if mode_daemon:
