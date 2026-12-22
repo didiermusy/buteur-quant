@@ -507,7 +507,24 @@ def basculer_jeu_joue(jeu_id: str, actif: bool, payload: dict = None):
 
 
 def get_gemini_client(key: str):
-    return genai.Client(api_key=key.strip()) if (key and key.strip()) else None
+    k = (key or "").strip()
+    if not k:
+        return None
+    proxy = (os.environ.get("GEMINI_PROXY_URL") or "").strip()
+    base_url = (os.environ.get("GEMINI_BASE_URL") or "").strip()
+    if proxy or base_url:
+        try:
+            from google.genai import types
+            client_args = {}
+            if base_url:
+                client_args["base_url"] = base_url
+            if proxy:
+                client_args["client_args"] = {"proxy": proxy}
+            http_opts = types.HttpOptions(**client_args) if client_args else None
+            return genai.Client(api_key=k, http_options=http_opts) if http_opts else genai.Client(api_key=k)
+        except Exception:
+            pass
+    return genai.Client(api_key=k)
 
 
 def extraire_json_propre(texte: str) -> dict:
@@ -1975,18 +1992,19 @@ elif ong == "PREMATCH":
 
         cb1, cb2 = st.columns(2)
         with cb1:
-            if st.button("🔄 Actualiser la compo officielle H-60 (IA Web)", key="btn_h60_one", use_container_width=True):
-                cli = get_gemini_client(api_key)
-                if cli:
-                    with st.spinner("Vérification compo officielle..."):
-                        verd = verifier_compos_web_gemini(cli, modele_ia, v_cur["match"], v_cur["competition"], v_cur["date"], v_cur.get("heure", ""))
-                        if verd.get("compos_publiees"):
-                            v_maj = mb.appliquer_verdict_compos_sur_analyse(v_cur, verd)
-                            sauvegarder_analyse(cle_sel, v_maj)
-                            st.success("Compo officielle appliquée !")
-                            st.rerun()
-                        else:
-                            st.info("Compo officielle pas encore publiée.")
+            if st.button("🔄 Actualiser la compo officielle H-60 (ESPN)", key="btn_h60_one", use_container_width=True):
+                with st.spinner("Vérification compo officielle ESPN..."):
+                    d_str = str(v_cur.get("date", "")).strip()
+                    fmt = "%d/%m/%Y" if "/" in d_str else "%Y-%m-%d"
+                    dt_m = datetime.strptime(d_str, fmt).date()
+                    verd = mb.recuperer_compos_espn_auto(v_cur["match"], dt_m, v_cur.get("competition", ""))
+                    if verd and verd.get("compos_publiees"):
+                        v_maj = mb.appliquer_verdict_compos_sur_analyse(v_cur, verd)
+                        sauvegarder_analyse(cle_sel, v_maj)
+                        st.success("Compo officielle ESPN appliquée !")
+                        st.rerun()
+                    else:
+                        st.info("Compo officielle ESPN pas encore publiée.")
         with cb2:
             if st.button("📡 Envoyer ce match vers le Direct Live", key="btn_send_live", type="primary", use_container_width=True):
                 lv_new = recalculer_live_complet(v_cur, live_jour.get(cle_sel), odds_api_key=odds_api_key)
@@ -2085,6 +2103,89 @@ elif ong == "BILAN":
                     f"- [{r['Radar']}] {r['Date']} {r['Heure']} ({r['Min']}) | {r['Match']} | {r['Joueur']} | {r['Marché']} @{r['Cote']:.2f} | Score {r['Score Live']} -> {r['Statut']} ({r['Stats Finales']})"
                 )
             st.text_area("Copie ce bloc et colle-le dans notre conversation le soir :", value="\n".join(resume_lignes), height=220)
+
+        # --- ANALYSE DU POURQUOI & OPTIMISATION ---
+        with st.expander("🔍 Analyse du pourquoi & Pistes d'optimisation", expanded=True):
+            if not termines:
+                st.info("Pas encore d'alertes terminées (GAGNÉ/PERDU) sur cette période pour dégager des tendances fiables.")
+            else:
+                def _stats_groupe(items_g):
+                    nb = len(items_g)
+                    g = sum(1 for x in items_g if x.get('statut') == 'GAGNE')
+                    p = sum(1 for x in items_g if x.get('statut') == 'PERDU')
+                    taux = round((g / nb) * 100.0, 1) if nb else 0.0
+                    net = round(sum(float(x.get('cote_alerte', 2.0)) - 1.0 for x in items_g if x.get('statut') == 'GAGNE') - float(p), 2)
+                    roi = round((net / nb) * 100.0, 1) if nb else 0.0
+                    return nb, g, p, taux, net, roi
+
+                # 1. Par tranche de cotes (incluant < 2.00)
+                st.markdown("**1. Performance par tranche de cotes**")
+                tranches_cotes = [
+                    ("< 1.80", lambda c: c < 1.80),
+                    ("1.80 – 2.00", lambda c: 1.80 <= c < 2.00),
+                    ("2.00 – 3.00", lambda c: 2.00 <= c < 3.00),
+                    ("> 3.00", lambda c: c >= 3.00),
+                ]
+                lignes_cotes = []
+                for lbl, fn in tranches_cotes:
+                    sub = [x for x in termines if fn(float(x.get('cote_alerte', 0.0) or 0.0))]
+                    if sub:
+                        nb, g, p, taux, net, roi = _stats_groupe(sub)
+                        lignes_cotes.append({"Tranche": lbl, "Nb": nb, "G/P": f"{g}/{p}", "Réussite": f"{taux:.1f}%", "Net": f"{net:+.2f}u", "ROI": f"{roi:+.1f}%"})
+                if lignes_cotes:
+                    st.dataframe(pd.DataFrame(lignes_cotes), use_container_width=True, hide_index=True)
+
+                # 2. Par créneau minute d'alerte
+                st.markdown("**2. Performance par créneau minute d'alerte**")
+                creneaux_min = [
+                    ("0' – 25' (Précoce)", lambda m: m < 25),
+                    ("25' – 45' (1re MT)", lambda m: 25 <= m < 45),
+                    ("45' – 65' (Début 2e MT)", lambda m: 45 <= m < 65),
+                    ("65'+ (Fin de match)", lambda m: m >= 65),
+                ]
+                lignes_min = []
+                for lbl, fn in creneaux_min:
+                    sub = [x for x in termines if fn(int(x.get('minute_alerte', 0) or 0))]
+                    if sub:
+                        nb, g, p, taux, net, roi = _stats_groupe(sub)
+                        lignes_min.append({"Créneau": lbl, "Nb": nb, "G/P": f"{g}/{p}", "Réussite": f"{taux:.1f}%", "Net": f"{net:+.2f}u", "ROI": f"{roi:+.1f}%"})
+                if lignes_min:
+                    st.dataframe(pd.DataFrame(lignes_min), use_container_width=True, hide_index=True)
+
+                # 3. Par compétition
+                st.markdown("**3. Performance par compétition**")
+                comps = sorted(set(x.get('competition', 'Inconnue') for x in termines))
+                lignes_comp = []
+                for comp in comps:
+                    sub = [x for x in termines if x.get('competition', 'Inconnue') == comp]
+                    nb, g, p, taux, net, roi = _stats_groupe(sub)
+                    lignes_comp.append({"Ligue": comp, "Nb": nb, "G/P": f"{g}/{p}", "Réussite": f"{taux:.1f}%", "Net": f"{net:+.2f}u", "ROI": f"{roi:+.1f}%"})
+                if lignes_comp:
+                    st.dataframe(pd.DataFrame(lignes_comp), use_container_width=True, hide_index=True)
+
+                # 4. Pistes d'ajustement automatiques
+                pistes = []
+                for row in lignes_cotes:
+                    if row["Nb"] >= 3:
+                        roi_val = float(row["ROI"].replace("%", ""))
+                        if roi_val > 5:
+                            pistes.append(f"✅ La tranche de cotes **{row['Tranche']}** performe bien ({row['ROI']} de ROI sur {row['Nb']} alertes).")
+                        elif roi_val < -10:
+                            pistes.append(f"⚠️ La tranche de cotes **{row['Tranche']}** est déficitaire ({row['ROI']} sur {row['Nb']} alertes) — vérifier les filtres sur ce profil.")
+                for row in lignes_min:
+                    if row["Nb"] >= 3:
+                        roi_val = float(row["ROI"].replace("%", ""))
+                        if roi_val < -10:
+                            pistes.append(f"⏱️ Le créneau **{row['Créneau']}** sous-performe ({row['ROI']} sur {row['Nb']} alertes) — à resserrer.")
+                        elif roi_val > 5:
+                            pistes.append(f"🔥 Le créneau **{row['Créneau']}** est rentable ({row['ROI']} sur {row['Nb']} alertes).")
+                if pistes:
+                    st.markdown("**4. Leçons & pistes concrètes**")
+                    for p in pistes:
+                        st.markdown(f"- {p}")
+                else:
+                    st.caption("Encore un peu de volume (≥ 3 alertes par tranche/créneau) avant de tirer des conclusions fiables sur les filtres.")
+
 
 
 # =====================================================================

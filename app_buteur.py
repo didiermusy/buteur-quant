@@ -2053,6 +2053,13 @@ elif ong == "BILAN":
     couleur_roi = "#34d399" if profit_unites >= 0 else "#f87171"
     k4.markdown(f'<div class="kpi-mini"><div class="kpi-mini-lbl">Bilan Net (1u / alerte)</div><div class="kpi-mini-val" style="color:{couleur_roi};">{profit_unites:+.2f}u ({roi_pct:+.1f}%)</div></div>', unsafe_allow_html=True)
 
+    # Audit complet du moteur prédictif (local, sans appel API)
+    try:
+        from audit_moteur import afficher_audit_moteur_predictif
+        afficher_audit_moteur_predictif()
+    except Exception as _e_audit:
+        st.warning(f"Audit moteur indisponible : {_e_audit}")
+
     # Ventilation comparative +++ Siège vs ++ Contre-Pied
     c_v1, c_v2 = st.columns(2)
     for col_v, tier_code, titre_t in [(c_v1, "+++", "🌲 Radar +++ (Siège & Bombardement)"), (c_v2, "++", "🌿 Radar ++ (Favori Mené / Contre-Pied)")]:
