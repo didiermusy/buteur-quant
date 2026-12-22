@@ -356,14 +356,14 @@
     "date": "22/12/2026",
     "competition": "Liga Portugal",
     "match": "Sporting CP - Estoril",
-    "minute": 4,
+    "minute": 6,
     "score_dom": 0,
     "score_ext": 0,
     "faits_match": "First Half",
     "buteurs_live": [],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "21:54:32",
+    "maj_live": "21:56:08",
     "classement_live": []
   }
 }
