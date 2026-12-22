@@ -226,6 +226,27 @@ def afficher_audit_moteur_predictif(chemin_bilan: str = "/home/ubuntu/radar/bila
     )
     st.dataframe(g_routes, use_container_width=True)
 
+    st.markdown(
+        """
+        <div style="background:#0f172a;border:1px solid #334155;border-radius:10px;padding:14px 18px;margin:12px 0 18px 0;color:#e2e8f0;font-size:13.5px;line-height:1.55;">
+          <div style="font-size:15px;font-weight:700;color:#f8fafc;margin-bottom:6px;">L'intérêt de notre Appli Buteurs</div>
+          <ul style="margin:0 0 10px 18px;padding:0;">
+            <li><strong>Ne pas passer à côté d'un grand buteur</strong> simplement parce qu'il est discret depuis le début du match.</li>
+            <li><strong>Ne pas passer à côté d'un joueur moins réputé</strong> qui multiplie les occasions en live.</li>
+            <li><strong>Ne pas dépendre uniquement du LIVE ou de l'historique</strong> : on croise le potentiel du joueur et la dynamique du match.</li>
+          </ul>
+          <div style="font-size:15px;font-weight:700;color:#fbbf24;margin:10px 0 6px 0;">Ce qu'il faut corriger / surveiller (priorités)</div>
+          <ul style="margin:0 0 6px 18px;padding:0;">
+            <li><strong>Remplacements :</strong> 15/21 joueurs sortis avant la fin — impact négatif à suivre de près dans les stats.</li>
+            <li><strong>xG en live :</strong> <code>scanner_live.py</code> sait déjà les lire, mais <code>poll_pont_live.py</code> ne les enregistre pas encore depuis API-Football.</li>
+            <li><strong>Clés JSON :</strong> 2 clés au format différent entre <code>alertes_radar_histo.json</code> et <code>bilan_lives.json</code> à normaliser.</li>
+            <li><strong>Discipline statistique :</strong> mesurer chaque route sans modifier les seuils tant que l'échantillon est &lt; 100 signaux.</li>
+          </ul>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
     with st.expander("📋 Bilan complet d'audit en 6 points (lecture seule)", expanded=True):
         # 1. Architecture
         st.markdown("### 1. Architecture prédictive & séparation des rôles")
