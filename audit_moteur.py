@@ -121,20 +121,40 @@ def afficher_audit_moteur_predictif(chemin_bilan: str = "/home/ubuntu/radar/bila
           <div style="font-size:18px;font-weight:700;color:#f8fafc;margin-bottom:12px;">Architecture prédictive & flux réel</div>
           <div style="display:flex;flex-direction:column;gap:8px;align-items:center;font-size:13px;color:#e2e8f0;">
             <div style="background:#1e293b;border:1px solid #475569;border-radius:8px;padding:8px 18px;width:92%;text-align:center;">
-              <strong style="color:#4ade80;">poll_pont_live.py</strong> (cron <code>*/2</code> + verrou <code>flock</code>) — Collecte LIVE
+              <strong style="color:#4ade80;">poll_pont_live.py</strong><br>
+              <span style="color:#94a3b8;">Statistiques LIVE et historiques (cron <code>*/2</code>)</span>
             </div>
             <div style="color:#94a3b8;">↓</div>
             <div style="display:flex;gap:10px;width:92%;">
               <div style="flex:1;background:#1e293b;border:1px solid #475569;border-radius:8px;padding:8px;text-align:center;">
-                <strong>Analyse historique</strong><br><span style="color:#94a3b8;">analyses_buteur.json ({n_analyses})</span>
+                <strong>Analyse historique</strong><br>
+                <span style="color:#94a3b8;">analyses_buteur.json ({n_analyses})</span>
               </div>
               <div style="flex:1;background:#1e293b;border:1px solid #475569;border-radius:8px;padding:8px;text-align:center;">
-                <strong>Analyse LIVE</strong><br><span style="color:#94a3b8;">live_buteur.json ({n_live_b})</span>
+                <strong>Analyse LIVE</strong><br>
+                <span style="color:#94a3b8;">live_buteur.json ({n_live_b})</span>
               </div>
             </div>
             <div style="color:#94a3b8;">↓</div>
             <div style="background:#1e293b;border:1px solid #475569;border-radius:8px;padding:8px 18px;width:92%;text-align:center;">
-              <strong>scanner_live.py</strong> — Règles de déclenchement (<code>+++</code> / <code>++</code>) &rarr; <strong>bilan_lives.json</strong>
+              <strong>Contexte du match</strong><br>
+              <span style="color:#94a3b8;">Score, minute, équipe menée, fin de match</span>
+            </div>
+            <div style="color:#94a3b8;">↓</div>
+            <div style="background:#1e293b;border:1px solid #475569;border-radius:8px;padding:8px 18px;width:92%;text-align:center;">
+              <strong style="color:#4ade80;">Sécurité &amp; mémoire anti-coupure</strong><br>
+              <span style="color:#94a3b8;">Verrou <code>flock</code>, anti-doublons, horodatage, clés JSON</span>
+            </div>
+            <div style="color:#94a3b8;">↓</div>
+            <div style="background:#1e293b;border:1px solid #60a5fa;border-radius:8px;padding:12px 18px;width:92%;text-align:center;">
+              <div style="font-size:17px;font-weight:800;color:#f8fafc;">scanner_live.py</div>
+              <span style="color:#94a3b8;">Estimation et sélection des opportunités</span>
+            </div>
+            <div style="color:#94a3b8;">↓</div>
+            <div style="display:flex;gap:10px;width:92%;">
+              <div style="flex:1;background:#1e293b;border:1px solid #22c55e;border-radius:8px;padding:8px;text-align:center;font-weight:700;color:#4ade80;">Tier +++ (Siège)</div>
+              <div style="flex:1;background:#1e293b;border:1px solid #60a5fa;border-radius:8px;padding:8px;text-align:center;font-weight:700;color:#93c5fd;">Tier ++ (Contre-pied)</div>
+              <div style="flex:1;background:#1e293b;border:1px solid #fbbf24;border-radius:8px;padding:8px;text-align:center;font-weight:700;color:#fde68a;">bilan_lives.json ({n})</div>
             </div>
           </div>
 
