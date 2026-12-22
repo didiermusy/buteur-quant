@@ -79,6 +79,104 @@ def afficher_audit_moteur_predictif(chemin_bilan: str = "/home/ubuntu/radar/bila
     c4.markdown(_kpi_card("ROI / Yield", f"{roi:+.1f}%", "", col_roi), unsafe_allow_html=True)
     c5.markdown(_kpi_card("Max Drawdown", f"{drawdown:.2f} u", f"Cote moy. {cote_moy:.2f}", "#f87171"), unsafe_allow_html=True)
 
+    # --- BLOC VISUEL : ARCHITECTURE & JAUGES (style tableau de bord) ---
+    n_analyses = 0
+    n_histo = 0
+    n_live_b = 0
+    try:
+        ap = Path("/home/ubuntu/radar/analyses_buteur.json")
+        if ap.exists():
+            n_analyses = len(json.load(open(ap, encoding="utf-8")))
+        hp = Path("/home/ubuntu/radar/alertes_radar_histo.json")
+        if hp.exists():
+            n_histo = len(json.load(open(hp, encoding="utf-8")))
+        lp = Path("/home/ubuntu/radar/live_buteur.json")
+        if lp.exists():
+            n_live_b = len(json.load(open(lp, encoding="utf-8")))
+    except Exception:
+        pass
+
+    nb_remp_v = int(df_clos["remplace"].sum())
+    nb_comp_v = n - nb_remp_v
+    wr_t3 = float(df_clos.loc[df_clos["tier"] == "+++", "is_win"].mean() * 100) if (df_clos["tier"] == "+++").any() else 0.0
+    wr_t2 = float(df_clos.loc[df_clos["tier"] == "++", "is_win"].mean() * 100) if (df_clos["tier"] == "++").any() else 0.0
+    wr_comp = float(df_clos.loc[~df_clos["remplace"], "is_win"].mean() * 100) if nb_comp_v > 0 else 0.0
+    wr_remp = float(df_clos.loc[df_clos["remplace"], "is_win"].mean() * 100) if nb_remp_v > 0 else 0.0
+    pct_obj100 = min(100.0, n / 100.0 * 100.0)
+
+    def _bar(label, pct, color="#6ea8fe"):
+        p_w = max(0.0, min(100.0, pct))
+        return (
+            f'<div style="display:flex;align-items:center;gap:12px;margin:8px 0;">'
+            f'<div style="width:170px;font-size:13px;color:#e2e8f0;">{label}</div>'
+            f'<div style="flex:1;background:#1e293b;border-radius:6px;height:14px;overflow:hidden;">'
+            f'<div style="width:{p_w:.1f}%;background:{color};height:100%;border-radius:6px;"></div></div>'
+            f'<div style="width:58px;text-align:right;font-size:13px;font-weight:700;color:#f8fafc;">{pct:.1f}%</div>'
+            f'</div>'
+        )
+
+    st.markdown(
+        f"""
+        <div style="background:#0f172a;border:1px solid #334155;border-radius:12px;padding:18px;margin:12px 0 18px 0;">
+          <div style="font-size:18px;font-weight:700;color:#f8fafc;margin-bottom:12px;">Architecture prédictive & flux réel</div>
+          <div style="display:flex;flex-direction:column;gap:8px;align-items:center;font-size:13px;color:#e2e8f0;">
+            <div style="background:#1e293b;border:1px solid #475569;border-radius:8px;padding:8px 18px;width:92%;text-align:center;">
+              <strong style="color:#4ade80;">poll_pont_live.py</strong> (cron <code>*/2</code> + verrou <code>flock</code>) — Collecte LIVE
+            </div>
+            <div style="color:#94a3b8;">↓</div>
+            <div style="display:flex;gap:10px;width:92%;">
+              <div style="flex:1;background:#1e293b;border:1px solid #475569;border-radius:8px;padding:8px;text-align:center;">
+                <strong>Analyse historique</strong><br><span style="color:#94a3b8;">analyses_buteur.json ({n_analyses})</span>
+              </div>
+              <div style="flex:1;background:#1e293b;border:1px solid #475569;border-radius:8px;padding:8px;text-align:center;">
+                <strong>Analyse LIVE</strong><br><span style="color:#94a3b8;">live_buteur.json ({n_live_b})</span>
+              </div>
+            </div>
+            <div style="color:#94a3b8;">↓</div>
+            <div style="background:#1e293b;border:1px solid #475569;border-radius:8px;padding:8px 18px;width:92%;text-align:center;">
+              <strong>scanner_live.py</strong> — Règles de déclenchement (<code>+++</code> / <code>++</code>) &rarr; <strong>bilan_lives.json</strong>
+            </div>
+          </div>
+
+          <div style="font-size:18px;font-weight:700;color:#f8fafc;margin:20px 0 10px 0;">Inventaire & base d'apprentissage</div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;">
+            <div style="background:#1e293b;border:1px solid #334155;border-radius:10px;padding:12px;">
+              <div style="font-size:12px;color:#94a3b8;">Signaux clôturés</div>
+              <div style="font-size:26px;font-weight:800;color:#f8fafc;">{n}</div>
+            </div>
+            <div style="background:#1e293b;border:1px solid #334155;border-radius:10px;padding:12px;">
+              <div style="font-size:12px;color:#94a3b8;">Analyses buteur</div>
+              <div style="font-size:26px;font-weight:800;color:#f8fafc;">{n_analyses}</div>
+            </div>
+            <div style="background:#1e293b;border:1px solid #334155;border-radius:10px;padding:12px;">
+              <div style="font-size:12px;color:#94a3b8;">Alertes histo</div>
+              <div style="font-size:26px;font-weight:800;color:#f8fafc;">{n_histo}</div>
+            </div>
+            <div style="background:#1e293b;border:1px solid #334155;border-radius:10px;padding:12px;">
+              <div style="font-size:12px;color:#94a3b8;">Joueurs suivis live</div>
+              <div style="font-size:26px;font-weight:800;color:#f8fafc;">{n_live_b}</div>
+            </div>
+            <div style="background:#1e293b;border:1px solid #334155;border-radius:10px;padding:12px;">
+              <div style="font-size:12px;color:#94a3b8;">Joueurs remplacés</div>
+              <div style="font-size:26px;font-weight:800;color:#fbbf24;">{nb_remp_v}/{n}</div>
+            </div>
+            <div style="background:#1e293b;border:1px solid #334155;border-radius:10px;padding:12px;">
+              <div style="font-size:12px;color:#94a3b8;">Objectif fiabilité (100)</div>
+              <div style="font-size:26px;font-weight:800;color:#60a5fa;">{pct_obj100:.0f}%</div>
+            </div>
+          </div>
+
+          <div style="font-size:15px;font-weight:700;color:#f8fafc;margin:18px 0 6px 0;">Taux de réussite & confiance de l'échantillon</div>
+          {_bar("Match complet (non remplacé)", wr_comp, "#4ade80")}
+          {_bar("Tier +++ (Siège)", wr_t3, "#60a5fa")}
+          {_bar("Tier ++ (Contre-pied)", wr_t2, "#93c5fd")}
+          {_bar("Joueur remplacé (sorti)", wr_remp, "#f87171")}
+          {_bar("Avancement vers n=100", pct_obj100, "#a78bfa")}
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
     with st.expander("📋 Bilan complet d'audit en 6 points (lecture seule)", expanded=True):
         # 1. Architecture
         st.markdown("### 1. Architecture prédictive & séparation des rôles")
