@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1575580,
-  "maj_ts": 1797978002,
-  "maj_iso": "2026-12-22T22:20:02.022241+00:00",
+  "maj_ts": 1797978121,
+  "maj_iso": "2026-12-22T22:22:01.881365+00:00",
   "joueurs": {
     "Iván Fresneda": {
       "equipe": "Sporting CP",
@@ -150,7 +150,7 @@
       "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
@@ -400,7 +400,7 @@
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
