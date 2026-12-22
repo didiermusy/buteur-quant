@@ -447,6 +447,32 @@ def executer_cycle_autonome(
         ancien_lv = tous_l.get(m_key, {})
         anciens_j = {j.get("Joueur"): j for j in ancien_lv.get("classement_live", []) if isinstance(j, dict)}
         stats_espn = verdict.get("stats_joueurs_live") or {}
+        # --- Pont API-Football (prioritaire si dispo) ---
+        try:
+            _m_live_path = Path(BASE_DIR) / "matchs_live_du_jour.json"
+            _fix_dir = Path(BASE_DIR) / "stats_live_fixtures"
+            if _m_live_path.exists() and _fix_dir.exists():
+                _m_live = json.loads(_m_live_path.read_text(encoding="utf-8"))
+                _fid = None
+                if isinstance(_m_live, dict):
+                    for _k, _v in _m_live.items():
+                        if isinstance(_v, dict) and str(_v.get("match", "")).lower() == str(match_nom).lower():
+                            _fid = _v.get("fixture_id") or _k
+                            break
+                elif isinstance(_m_live, list):
+                    for _v in _m_live:
+                        if isinstance(_v, dict) and str(_v.get("match", "")).lower() == str(match_nom).lower():
+                            _fid = _v.get("fixture_id")
+                            break
+                if _fid:
+                    _fp = _fix_dir / f"{_fid}.json"
+                    if _fp.exists():
+                        _data_af = json.loads(_fp.read_text(encoding="utf-8"))
+                        _j_af = _data_af.get("joueurs") or {}
+                        if isinstance(_j_af, dict) and _j_af:
+                            stats_espn = {**stats_espn, **_j_af}
+        except Exception as _e_af:
+            print(f"[PONT_AF_WARN] {match_nom}: {_e_af}", flush=True)
         min_live = int(verdict.get("minute_live") or 0)
         sd = int(verdict.get("score_dom") or 0)
         se = int(verdict.get("score_ext") or 0)
