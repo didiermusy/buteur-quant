@@ -359,13 +359,13 @@
     "minute": 45,
     "score_dom": 0,
     "score_ext": 1,
-    "faits_match": "First Half",
+    "faits_match": "Halftime",
     "buteurs_live": [
       "⚽ Yanis Begraoui (36')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:43:59",
+    "maj_live": "22:45:34",
     "classement_live": []
   }
 }
