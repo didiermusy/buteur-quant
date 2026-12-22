@@ -357,16 +357,15 @@
     "competition": "Liga Portugal",
     "match": "Sporting CP - Estoril",
     "minute": 45,
-    "score_dom": 1,
+    "score_dom": 0,
     "score_ext": 1,
     "faits_match": "First Half",
     "buteurs_live": [
-      "⚽ Yanis Begraoui (36')",
-      "⚽ Gonçalo Inácio (45'+3')"
+      "⚽ Yanis Begraoui (36')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:42:24",
+    "maj_live": "22:43:59",
     "classement_live": []
   }
 }
