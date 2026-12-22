@@ -1,0 +1,368 @@
+{
+  "source": "api-football",
+  "fixture_id": 1557521,
+  "maj_ts": 1797940322,
+  "maj_iso": "2026-12-22T11:52:02.015488+00:00",
+  "joueurs": {
+    "M. Gusto": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "J. Henderson": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "Geovany Tcherno Quenda": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "M. Palestra": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "C. Palmer": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "M. Lacroix": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "W. Fofana": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "M. Penders": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "V. Barco": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 1,
+      "remplace": true
+    },
+    "João Pedro": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "E. Martínez": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "D. Welbeck": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "Joshua Kofi Acheampong": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "L. Colwill": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 1,
+      "remplace": false
+    },
+    "Pep Chavarría": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "M. Caicedo": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "R. Lavia": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "Estêvão": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 1,
+      "tirs_totaux": 2,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "M. Rogers": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 2,
+      "tirs_totaux": 2,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "Pedro Neto": {
+      "equipe": "Chelsea",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "I. Mbaye": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "M. Bizot": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "T. Mings": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "M. Cissé": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "M. Ruggeri": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "A. Wan-Bissaka": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "R. Barkley": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "E. Buendía": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "Brian Madjo": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true
+    },
+    "N. Jackson": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 2,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "J. Manzambi": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 2,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "J.  McGinn": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 1,
+      "remplace": false
+    },
+    "Alysson Edward": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 2,
+      "tirs_totaux": 2,
+      "passes_d": 0,
+      "buts": 2,
+      "cartons_jaunes": 1,
+      "remplace": false
+    },
+    "João Gomes": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "B. Kamara": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "I. Maatsen": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "Pau Torres": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "T. Harwood-Bellis": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "M. Cash": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false
+    },
+    "Z. Suzuki": {
+      "equipe": "Aston Villa",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 1,
+      "remplace": false
+    }
+  }
+}

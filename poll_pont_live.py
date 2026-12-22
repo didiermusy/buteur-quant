@@ -61,6 +61,18 @@ def main():
         )
         out = (proc.stdout or proc.stderr or "").strip()
         log(f"fixture={fid} status={status} rc={proc.returncode} {out}")
+        if proc.returncode == 0:
+            src_json = "/home/ubuntu/radar/stats_joueurs_live_pont.json"
+            dst_dir = "/home/ubuntu/radar/stats_live_fixtures"
+            dst_json = os.path.join(dst_dir, f"{fid}.json")
+            tmp_json = os.path.join(dst_dir, f".{fid}.json.tmp")
+            try:
+                os.makedirs(dst_dir, exist_ok=True)
+                with open(src_json, "rb") as rf, open(tmp_json, "wb") as wf:
+                    wf.write(rf.read())
+                os.replace(tmp_json, dst_json)
+            except Exception as e:
+                log(f"WARN: archivage {fid} impossible: {e}")
         if proc.returncode == 4:
             log("STOP: garde-fou quota declenche, cycle interrompu")
             break
