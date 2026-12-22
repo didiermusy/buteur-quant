@@ -1582,12 +1582,12 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-if st.session_state.get("onglet_actif") not in ("LIVE", "TICKETS", "PREMATCH", "BILAN"):
+if st.session_state.get("onglet_actif") not in ("LIVE", "TICKETS", "PREMATCH", "BILAN", "AUDIT"):
     st.session_state["onglet_actif"] = "LIVE"
 ong = st.session_state["onglet_actif"]
 
 st.markdown('<div class="nav-marker"></div>', unsafe_allow_html=True)
-n1, n2, n3, n4 = st.columns(4)
+n1, n2, n3, n4, n5 = st.columns(5)
 if n1.button(f"①  DIRECT RADAR\n🌲+++ ({nb_ppp_top}) • 🌿++ ({nb_pp_top}) vivantes", key="nav_lv", type="primary" if ong == "LIVE" else "secondary", use_container_width=True):
     st.session_state["onglet_actif"] = "LIVE"; st.rerun()
 if n2.button("②  TICKETS COMBINÉS\n🎟️ Paliers >5 • >10 • >20 • >50", key="nav_tk", type="primary" if ong == "TICKETS" else "secondary", use_container_width=True):
@@ -1596,6 +1596,8 @@ if n3.button(f"③  PROGRAMME & AUDITS\n📋 {len(analyses_jour)}/{len(affiches_
     st.session_state["onglet_actif"] = "PREMATCH"; st.rerun()
 if n4.button(f"④  BILAN & STATS LIVES\n🏆 {nb_bilan_g}✅ • ❌ {nb_bilan_p} ({len(bilan_jour_list)} total)", key="nav_bl", type="primary" if ong == "BILAN" else "secondary", use_container_width=True):
     st.session_state["onglet_actif"] = "BILAN"; st.rerun()
+if n5.button("⑤ AUDIT COMPLET\n🔍 Moteur & 6 points", key="nav_au", type="primary" if ong == "AUDIT" else "secondary", use_container_width=True):
+    st.session_state["onglet_actif"] = "AUDIT"; st.rerun()
 
 
 # =====================================================================
@@ -2212,3 +2214,13 @@ if pilote_auto_actif and hasattr(st, "fragment"):
         if bouge or nb_new > 0:
             st.rerun()
     _frag_pilote_auto_global()
+
+# =============================================
+# ONGLET 5 : AUDIT COMPLET DU MOTEUR PRÉDICTIF
+# =============================================
+if ong == "AUDIT":
+    try:
+        from audit_moteur import afficher_audit_moteur_predictif
+        afficher_audit_moteur_predictif()
+    except Exception as _e_audit:
+        st.warning(f"Audit moteur indisponible : {_e_audit}")

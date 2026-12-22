@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1575580,
-  "maj_ts": 1797975481,
-  "maj_iso": "2026-12-22T21:38:01.873482+00:00",
+  "maj_ts": 1797975601,
+  "maj_iso": "2026-12-22T21:40:01.886255+00:00",
   "joueurs": {
     "Iván Fresneda": {
       "equipe": "Sporting CP",
@@ -216,10 +216,10 @@
     },
     "Gonçalo Inácio": {
       "equipe": "Sporting CP",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
-      "buts": 0,
+      "buts": 1,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0

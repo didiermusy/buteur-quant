@@ -2224,3 +2224,46 @@ if ong == "AUDIT":
         afficher_audit_moteur_predictif()
     except Exception as _e_audit:
         st.warning(f"Audit moteur indisponible : {_e_audit}")
+
+# --- Bloc lecture seule : Stats Live API-Football (pont) ---
+import json as _json
+from pathlib import Path as _Path
+import pandas as _pd
+import streamlit as _st
+
+_BASE_PONT = _Path("/home/ubuntu/radar")
+_MATCHS_PONT = _BASE_PONT / "matchs_live_du_jour.json"
+_FIXTURES_DIR = _BASE_PONT / "stats_live_fixtures"
+
+with _st.expander("⚽ Stats Live API-Football (pont 2 min)", expanded=False):
+    if _MATCHS_PONT.exists() and _FIXTURES_DIR.exists():
+        try:
+            _matchs = _json.loads(_MATCHS_PONT.read_text(encoding="utf-8"))
+        except Exception:
+            _matchs = []
+        _dispos = [
+            m for m in _matchs
+            if (_FIXTURES_DIR / f"{m.get('fixture_id')}.json").exists()
+        ]
+        if not _dispos:
+            _st.info("Aucun match en 1H/2H avec stats joueurs disponibles pour l'instant.")
+        else:
+            _labels = {
+                f"{m.get('match')} ({m.get('status')}) [{m.get('fixture_id')}]": str(m.get("fixture_id"))
+                for m in _dispos
+            }
+            _choix = _st.selectbox("Match en cours", list(_labels.keys()), key="pont_live_select")
+            _fid = _labels[_choix]
+            _data = _json.loads((_FIXTURES_DIR / f"{_fid}.json").read_text(encoding="utf-8"))
+            _st.caption(f"Dernière MAJ : {_data.get('maj_iso', 'n/a')} | {len(_data.get('joueurs', {}))} joueurs")
+            _rows = []
+            for _nom, _stats in _data.get("joueurs", {}).items():
+                _rows.append({"Joueur": _nom, **_stats})
+            if _rows:
+                _df = _pd.DataFrame(_rows).sort_values(
+                    by=["buts", "tirs_cadres", "tirs_totaux", "xG"],
+                    ascending=False,
+                )
+                _st.dataframe(_df, use_container_width=True, hide_index=True)
+    else:
+        _st.info("Fichiers du pont API-Football non trouvés.")
