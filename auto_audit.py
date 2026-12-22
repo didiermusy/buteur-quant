@@ -62,6 +62,10 @@ def main():
             res_a = ab.executer_audit_ia_match(
                 cli, modele_ia, af["match"], af["competition"], date_str, af.get("heure", "")
             )
+            ctx = res_a.get("contexte_match") or {}
+            if not bool(ctx.get("match_ouvert_over", False)):
+                print(f"[AUTO-AUDIT] Ignoré (non ouvert/over) : {af['match']}", flush=True)
+                continue
             tous_a[cle_m] = res_a
             mb.sauver_json_local(FICHIER_ANALYSES, tous_a)
             nb += 1
