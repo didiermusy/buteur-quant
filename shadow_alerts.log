@@ -1,126 +1,126 @@
-2026-12-22T06:42:02 | Brighton & Hove Albion - Ipswich Town | Georginio Rutter | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Brighton & Hove Albion - Ipswich Town | Georginio Rutter | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Brighton & Hove Albion - Ipswich Town | Georginio Rutter | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Brighton & Hove Albion - Ipswich Town | Yankuba Minteh | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Brighton & Hove Albion - Ipswich Town | Yankuba Minteh | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Brighton & Hove Albion - Ipswich Town | Yankuba Minteh | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Brighton & Hove Albion - Ipswich Town | Pascal Groß | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Brighton & Hove Albion - Ipswich Town | Pascal Groß | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Brighton & Hove Albion - Ipswich Town | Pascal Groß | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Brighton & Hove Albion - Ipswich Town | Jack Clarke | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Brighton & Hove Albion - Ipswich Town | Jack Clarke | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Brighton & Hove Albion - Ipswich Town | Jack Clarke | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Kai Havertz | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Kai Havertz | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Kai Havertz | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Martin Ødegaard | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Martin Ødegaard | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Martin Ødegaard | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Declan Rice | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Declan Rice | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Declan Rice | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Bryan Mbeumo | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Bryan Mbeumo | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Bryan Mbeumo | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Matheus Cunha | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Matheus Cunha | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Matheus Cunha | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Bruno Fernandes | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Bruno Fernandes | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Bruno Fernandes | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Marcus Rashford | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Marcus Rashford | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Arsenal - Manchester United | Marcus Rashford | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | 1. FC Union Berlin - TSG Hoffenheim | Adam Hlozek | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | 1. FC Union Berlin - TSG Hoffenheim | Adam Hlozek | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | 1. FC Union Berlin - TSG Hoffenheim | Adam Hlozek | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | 1. FC Union Berlin - TSG Hoffenheim | Fisnik Asllani | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | 1. FC Union Berlin - TSG Hoffenheim | Fisnik Asllani | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | 1. FC Union Berlin - TSG Hoffenheim | Fisnik Asllani | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | 1. FC Union Berlin - TSG Hoffenheim | Andrej Kramaric | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | 1. FC Union Berlin - TSG Hoffenheim | Andrej Kramaric | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | 1. FC Union Berlin - TSG Hoffenheim | Andrej Kramaric | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | 1. FC Union Berlin - TSG Hoffenheim | Tom Rothe | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | 1. FC Union Berlin - TSG Hoffenheim | Tom Rothe | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | 1. FC Union Berlin - TSG Hoffenheim | Tom Rothe | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Nikola Krstović | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Nikola Krstović | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Nikola Krstović | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Gianluca Scamacca | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Gianluca Scamacca | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Gianluca Scamacca | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Charles De Ketelaere | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Charles De Ketelaere | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Charles De Ketelaere | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Scott McTominay | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Scott McTominay | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Scott McTominay | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Matteo Politano | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Matteo Politano | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Atalanta - Napoli | Matteo Politano | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Kylian Mbappé | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Kylian Mbappé | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Kylian Mbappé | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Vinicius Junior | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Vinicius Junior | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Vinicius Junior | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Arda Güler | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Arda Güler | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Arda Güler | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Pierre-Emerick Aubameyang | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Pierre-Emerick Aubameyang | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Pierre-Emerick Aubameyang | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Mario Soriano | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Mario Soriano | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Mario Soriano | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Bil Nsongo | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Bil Nsongo | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Bil Nsongo | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Yan Diomande | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Yan Diomande | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Yan Diomande | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Luismi Cruz | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Luismi Cruz | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Deportivo - Real Madrid | Luismi Cruz | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Danny Welbeck | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Danny Welbeck | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Danny Welbeck | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Estevao | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Estevao | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Estevao | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Pedro Neto | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Pedro Neto | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Pedro Neto | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Morgan Rogers | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Morgan Rogers | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Morgan Rogers | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Nicolas Jackson | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Nicolas Jackson | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Nicolas Jackson | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | John McGinn | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | John McGinn | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | John McGinn | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Alysson | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Alysson | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Alysson | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Ian Maatsen | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Ian Maatsen | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Chelsea - Aston Villa | Ian Maatsen | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Alex Berenguer | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Alex Berenguer | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Alex Berenguer | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Oihan Sancet | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Oihan Sancet | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Oihan Sancet | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Inaki Williams | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Inaki Williams | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Inaki Williams | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Aymeric Laporte | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Aymeric Laporte | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Aymeric Laporte | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Isco | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Isco | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Isco | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Abde Ezzalzouli | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Abde Ezzalzouli | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-22T06:42:02 | Athletic Club - Real Betis | Abde Ezzalzouli | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Brighton & Hove Albion - Ipswich Town | Georginio Rutter | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Brighton & Hove Albion - Ipswich Town | Georginio Rutter | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Brighton & Hove Albion - Ipswich Town | Georginio Rutter | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Brighton & Hove Albion - Ipswich Town | Yankuba Minteh | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Brighton & Hove Albion - Ipswich Town | Yankuba Minteh | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Brighton & Hove Albion - Ipswich Town | Yankuba Minteh | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Brighton & Hove Albion - Ipswich Town | Pascal Groß | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Brighton & Hove Albion - Ipswich Town | Pascal Groß | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Brighton & Hove Albion - Ipswich Town | Pascal Groß | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Brighton & Hove Albion - Ipswich Town | Jack Clarke | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Brighton & Hove Albion - Ipswich Town | Jack Clarke | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Brighton & Hove Albion - Ipswich Town | Jack Clarke | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Kai Havertz | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Kai Havertz | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Kai Havertz | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Martin Ødegaard | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Martin Ødegaard | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Martin Ødegaard | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Declan Rice | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Declan Rice | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Declan Rice | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Bryan Mbeumo | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Bryan Mbeumo | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Bryan Mbeumo | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Matheus Cunha | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Matheus Cunha | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Matheus Cunha | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Bruno Fernandes | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Bruno Fernandes | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Bruno Fernandes | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Marcus Rashford | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Marcus Rashford | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Arsenal - Manchester United | Marcus Rashford | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | 1. FC Union Berlin - TSG Hoffenheim | Adam Hlozek | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | 1. FC Union Berlin - TSG Hoffenheim | Adam Hlozek | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | 1. FC Union Berlin - TSG Hoffenheim | Adam Hlozek | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | 1. FC Union Berlin - TSG Hoffenheim | Fisnik Asllani | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | 1. FC Union Berlin - TSG Hoffenheim | Fisnik Asllani | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | 1. FC Union Berlin - TSG Hoffenheim | Fisnik Asllani | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | 1. FC Union Berlin - TSG Hoffenheim | Andrej Kramaric | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | 1. FC Union Berlin - TSG Hoffenheim | Andrej Kramaric | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | 1. FC Union Berlin - TSG Hoffenheim | Andrej Kramaric | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | 1. FC Union Berlin - TSG Hoffenheim | Tom Rothe | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | 1. FC Union Berlin - TSG Hoffenheim | Tom Rothe | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | 1. FC Union Berlin - TSG Hoffenheim | Tom Rothe | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Nikola Krstović | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Nikola Krstović | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Nikola Krstović | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Gianluca Scamacca | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Gianluca Scamacca | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Gianluca Scamacca | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Charles De Ketelaere | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Charles De Ketelaere | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Charles De Ketelaere | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Scott McTominay | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Scott McTominay | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Scott McTominay | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Matteo Politano | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Matteo Politano | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Atalanta - Napoli | Matteo Politano | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Kylian Mbappé | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Kylian Mbappé | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Kylian Mbappé | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Vinicius Junior | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Vinicius Junior | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Vinicius Junior | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Arda Güler | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Arda Güler | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Arda Güler | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Pierre-Emerick Aubameyang | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Pierre-Emerick Aubameyang | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Pierre-Emerick Aubameyang | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Mario Soriano | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Mario Soriano | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Mario Soriano | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Bil Nsongo | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Bil Nsongo | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Bil Nsongo | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Yan Diomande | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Yan Diomande | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Yan Diomande | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Luismi Cruz | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Luismi Cruz | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Deportivo - Real Madrid | Luismi Cruz | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Danny Welbeck | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Danny Welbeck | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Danny Welbeck | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Estevao | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Estevao | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Estevao | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Pedro Neto | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Pedro Neto | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Pedro Neto | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Morgan Rogers | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Morgan Rogers | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Morgan Rogers | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Nicolas Jackson | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Nicolas Jackson | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Nicolas Jackson | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | John McGinn | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | John McGinn | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | John McGinn | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Alysson | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Alysson | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Alysson | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Ian Maatsen | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Ian Maatsen | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Chelsea - Aston Villa | Ian Maatsen | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Alex Berenguer | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Alex Berenguer | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Alex Berenguer | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Oihan Sancet | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Oihan Sancet | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Oihan Sancet | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Inaki Williams | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Inaki Williams | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Inaki Williams | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Aymeric Laporte | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Aymeric Laporte | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Aymeric Laporte | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Isco | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Isco | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Isco | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Abde Ezzalzouli | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Abde Ezzalzouli | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-22T06:45:01 | Athletic Club - Real Betis | Abde Ezzalzouli | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
