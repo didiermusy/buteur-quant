@@ -1,0 +1,468 @@
+{
+  "source": "api-football",
+  "fixture_id": 1575580,
+  "maj_ts": 1797975121,
+  "maj_iso": "2026-12-22T21:32:01.581929+00:00",
+  "joueurs": {
+    "Iván Fresneda": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Kaique": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "G. Vagiannidis": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "João Simões": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Rui Silva": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Eduardo Quaresma": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Pedro Lima": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "N. Irankunda": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "F. Ioannidis": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "I. Doumbia": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "J. Derry": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Z. Debast": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Ibrahima Ba": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "L. Suárez": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Flávio Gonçalves": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "R. Zalazar": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Luis Guilherme": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Sergi Altimira": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Andersen": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Salvador Blopa": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Eduardo Felicíssimo": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Gonçalo Inácio": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Geny Catamo": {
+      "equipe": "Sporting CP",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Tiago Brito": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Pedro Carvalho": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Luís Maria Viegas Abreu Campos Gomes": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Fernando Medrano": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Jan Montes": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "N. Omerović": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Tiago Parreira Parente": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Peixinho": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "M. Robin": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Joel Robles": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Xavi Sintes": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "R. Guitane": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Y. Begraoui": {
+      "equipe": "Estoril",
+      "tirs_cadres": 2,
+      "tirs_totaux": 3,
+      "passes_d": 0,
+      "buts": 1,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Camblan": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Tsoungui": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 1,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "João Carvalho": {
+      "equipe": "Estoril",
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
+      "passes_d": 1,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "J. Holsgrove": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Ricard Sánchez": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Amissah": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Ferro": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 1,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Andreou": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "M. Turk": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Kelian Baruti": {
+      "equipe": "Estoril",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    }
+  }
+}

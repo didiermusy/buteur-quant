@@ -1,368 +1,508 @@
 {
   "source": "api-football",
-  "fixture_id": 1557521,
-  "maj_ts": 1797940441,
-  "maj_iso": "2026-12-22T11:54:01.487915+00:00",
+  "fixture_id": 1643514,
+  "maj_ts": 1797975122,
+  "maj_iso": "2026-12-22T21:32:02.805746+00:00",
   "joueurs": {
-    "M. Gusto": {
-      "equipe": "Chelsea",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false
-    },
-    "J. Henderson": {
-      "equipe": "Chelsea",
+    "Ivan Provedel": {
+      "equipe": "Inter",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": true
+      "remplace": false,
+      "xG": 0.0
     },
-    "Geovany Tcherno Quenda": {
-      "equipe": "Chelsea",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "M. Palestra": {
-      "equipe": "Chelsea",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "C. Palmer": {
-      "equipe": "Chelsea",
+    "Benjamin Pavard": {
+      "equipe": "Inter",
       "tirs_cadres": 1,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "M. Lacroix": {
-      "equipe": "Chelsea",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "W. Fofana": {
-      "equipe": "Chelsea",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "M. Penders": {
-      "equipe": "Chelsea",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "V. Barco": {
-      "equipe": "Chelsea",
-      "tirs_cadres": 0,
       "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 1,
-      "remplace": true
+      "remplace": false,
+      "xG": 0.0
     },
-    "João Pedro": {
-      "equipe": "Chelsea",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "E. Martínez": {
-      "equipe": "Chelsea",
+    "Manuel Akanji": {
+      "equipe": "Inter",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false
+      "remplace": false,
+      "xG": 0.0
     },
-    "D. Welbeck": {
-      "equipe": "Chelsea",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false
-    },
-    "Joshua Kofi Acheampong": {
-      "equipe": "Chelsea",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false
-    },
-    "L. Colwill": {
-      "equipe": "Chelsea",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false
-    },
-    "Pep Chavarría": {
-      "equipe": "Chelsea",
+    "Alessandro Bastoni": {
+      "equipe": "Inter",
       "tirs_cadres": 0,
       "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false
+      "remplace": false,
+      "xG": 0.0
     },
-    "M. Caicedo": {
-      "equipe": "Chelsea",
+    "Djed Spence": {
+      "equipe": "Inter",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false
+      "remplace": false,
+      "xG": 0.0
     },
-    "R. Lavia": {
-      "equipe": "Chelsea",
+    "Nicolò Barella": {
+      "equipe": "Inter",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false
+      "remplace": false,
+      "xG": 0.0
     },
-    "Estêvão": {
-      "equipe": "Chelsea",
-      "tirs_cadres": 1,
+    "Piotr Zieliński": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Petar Sučić": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Federico Dimarco": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Marcus Thuram": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Lautaro Martínez": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Andy Diouf": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Francesco Pio Esposito": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Ange-Yoan Bonny": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Josep Martínez": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Raffaele Di Gennaro": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Leonardo Bovio": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "John Stones": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Yann Bisseck": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Aleksandar Stanković": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Henrikh Mkhitaryan": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Luís Henrique": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Curtis Jones": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Hakan Çalhanoğlu": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Christos Mandas": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Romano Floriani Mussolini": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Diogo Leite": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Oliver Provstgaard": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Nuno Tavares": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
       "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false
+      "remplace": false,
+      "xG": 0.0
     },
-    "M. Rogers": {
-      "equipe": "Chelsea",
+    "Davide Frattesi": {
+      "equipe": "Lazio",
       "tirs_cadres": 2,
       "tirs_totaux": 2,
-      "passes_d": 0,
+      "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false
+      "remplace": false,
+      "xG": 0.0
     },
-    "Pedro Neto": {
-      "equipe": "Chelsea",
-      "tirs_cadres": 0,
+    "Reda Belahyane": {
+      "equipe": "Lazio",
+      "tirs_cadres": 1,
       "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false
+      "remplace": false,
+      "xG": 0.0
     },
-    "I. Mbaye": {
-      "equipe": "Aston Villa",
+    "Kenneth Taylor": {
+      "equipe": "Lazio",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": true
+      "remplace": false,
+      "xG": 0.0
     },
-    "M. Bizot": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "T. Mings": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "M. Cissé": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "M. Ruggeri": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "A. Wan-Bissaka": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "R. Barkley": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "E. Buendía": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "Brian Madjo": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true
-    },
-    "N. Jackson": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 0,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false
-    },
-    "J. Manzambi": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 2,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false
-    },
-    "J.  McGinn": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false
-    },
-    "Alysson Edward": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 2,
-      "tirs_totaux": 2,
+    "Gustav Isaksen": {
+      "equipe": "Lazio",
+      "tirs_cadres": 3,
+      "tirs_totaux": 4,
       "passes_d": 0,
       "buts": 2,
-      "cartons_jaunes": 1,
-      "remplace": false
-    },
-    "João Gomes": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false
+      "remplace": false,
+      "xG": 0.0
     },
-    "B. Kamara": {
-      "equipe": "Aston Villa",
+    "Tijjani Noslin": {
+      "equipe": "Lazio",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false
-    },
-    "I. Maatsen": {
-      "equipe": "Aston Villa",
-      "tirs_cadres": 1,
       "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false
+      "remplace": false,
+      "xG": 0.0
     },
-    "Pau Torres": {
-      "equipe": "Aston Villa",
+    "Mattia Zaccagni": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 1,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Davide Renzetti": {
+      "equipe": "Lazio",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false
+      "remplace": true,
+      "xG": 0.0
     },
-    "T. Harwood-Bellis": {
-      "equipe": "Aston Villa",
+    "Edoardo Motta": {
+      "equipe": "Lazio",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false
+      "remplace": true,
+      "xG": 0.0
     },
-    "M. Cash": {
-      "equipe": "Aston Villa",
+    "Ricardo Bordon": {
+      "equipe": "Lazio",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false
+      "remplace": true,
+      "xG": 0.0
     },
-    "Z. Suzuki": {
-      "equipe": "Aston Villa",
+    "Luca Pellegrini": {
+      "equipe": "Lazio",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Alfonso Pedraza": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Adam Marušić": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Manuel Lazzari": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Valerio Farcomeni": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Danilo Cataldi": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Fisayo Dele-Bashiru": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Nicolò Rovella": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Federico Serra": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Matteo Cancellieri": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Andrea Pinamonti": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Albert Guðmundsson": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
     }
   }
 }
