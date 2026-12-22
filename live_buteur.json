@@ -356,16 +356,17 @@
     "date": "22/12/2026",
     "competition": "Liga Portugal",
     "match": "Sporting CP - Estoril",
-    "minute": 50,
-    "score_dom": 0,
+    "minute": 52,
+    "score_dom": 1,
     "score_ext": 1,
     "faits_match": "Second Half",
     "buteurs_live": [
-      "⚽ Yanis Begraoui (36')"
+      "⚽ Yanis Begraoui (36')",
+      "⚽ Rodrigo Zalazar (49')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "23:06:33",
+    "maj_live": "23:08:09",
     "classement_live": []
   }
 }
