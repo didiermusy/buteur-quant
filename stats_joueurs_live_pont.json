@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1575580,
-  "maj_ts": 1797977882,
-  "maj_iso": "2026-12-22T22:18:02.152945+00:00",
+  "maj_ts": 1797978002,
+  "maj_iso": "2026-12-22T22:20:02.022241+00:00",
   "joueurs": {
     "Iván Fresneda": {
       "equipe": "Sporting CP",
@@ -138,7 +138,7 @@
       "equipe": "Sporting CP",
       "tirs_cadres": 2,
       "tirs_totaux": 4,
-      "passes_d": 0,
+      "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
@@ -166,10 +166,10 @@
     },
     "Luis Guilherme": {
       "equipe": "Sporting CP",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 1,
-      "buts": 0,
+      "buts": 1,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
