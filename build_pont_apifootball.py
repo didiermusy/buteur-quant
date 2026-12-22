@@ -152,6 +152,7 @@ def main():
                 "buts": to_int(goals.get("total")),
                 "cartons_jaunes": to_int(cards.get("yellow")),
                 "remplace": bool(games.get("substitute", False)),
+                "xG": round(float(stats.get("xg") or stats.get("expected_goals") or goals.get("xg") or 0.0), 2),
             }
 
     if not joueurs:
