@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643514,
-  "maj_ts": 1797975962,
-  "maj_iso": "2026-12-22T21:46:02.136141+00:00",
+  "maj_ts": 1797976081,
+  "maj_iso": "2026-12-22T21:48:01.952888+00:00",
   "joueurs": {
     "Ivan Provedel": {
       "equipe": "Inter",
@@ -46,10 +46,10 @@
     },
     "Djed Spence": {
       "equipe": "Inter",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
-      "buts": 0,
+      "buts": 1,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
@@ -68,7 +68,7 @@
       "equipe": "Inter",
       "tirs_cadres": 0,
       "tirs_totaux": 2,
-      "passes_d": 0,
+      "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
@@ -126,6 +126,16 @@
     },
     "Francesco Pio Esposito": {
       "equipe": "Inter",
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Ange-Yoan Bonny": {
+      "equipe": "Inter",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -134,7 +144,17 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Ange-Yoan Bonny": {
+    "Hakan Çalhanoğlu": {
+      "equipe": "Inter",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Curtis Jones": {
       "equipe": "Inter",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
@@ -224,26 +244,6 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Curtis Jones": {
-      "equipe": "Inter",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Hakan Çalhanoğlu": {
-      "equipe": "Inter",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
     "Christos Mandas": {
       "equipe": "Lazio",
       "tirs_cadres": 0,
@@ -276,8 +276,8 @@
     },
     "Oliver Provstgaard": {
       "equipe": "Lazio",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -337,7 +337,7 @@
     "Tijjani Noslin": {
       "equipe": "Lazio",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -346,8 +346,8 @@
     },
     "Mattia Zaccagni": {
       "equipe": "Lazio",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -371,6 +371,16 @@
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 1,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Albert Guðmundsson": {
+      "equipe": "Lazio",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
       "remplace": true,
       "xG": 0.0
     },
@@ -485,16 +495,6 @@
       "xG": 0.0
     },
     "Andrea Pinamonti": {
-      "equipe": "Lazio",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Albert Guðmundsson": {
       "equipe": "Lazio",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
