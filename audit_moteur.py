@@ -126,6 +126,17 @@ def afficher_audit_moteur_predictif(chemin_bilan: str = "/home/ubuntu/radar/bila
         st.markdown("**Calibration par `score_live_initial`**")
         st.dataframe(g_sc, use_container_width=True)
 
+        df_clos["statut_remplace"] = df_clos["remplace"].map({True: "Remplacé (sorti)", False: "Match complet"})
+        g_remp = df_clos.groupby("statut_remplace").agg(
+            n=("is_win", "count"),
+            winrate=("is_win", lambda s: round(s.mean() * 100, 1)),
+            cote_moy=("cote", lambda s: round(s.mean(), 2)),
+            profit_u=("profit_u", lambda s: round(s.sum(), 2)),
+            roi=("profit_u", lambda s: round((s.sum() / len(s)) * 100, 1)),
+        ).sort_values("profit_u", ascending=False)
+        st.markdown("**Impact des remplacements (`remplace`)**")
+        st.dataframe(g_remp, use_container_width=True)
+
     with t3:
         p_rows = []
         for _, r in df_clos.iterrows():
