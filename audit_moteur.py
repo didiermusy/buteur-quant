@@ -79,6 +79,67 @@ def afficher_audit_moteur_predictif(chemin_bilan: str = "/home/ubuntu/radar/bila
     c4.markdown(_kpi_card("ROI / Yield", f"{roi:+.1f}%", "", col_roi), unsafe_allow_html=True)
     c5.markdown(_kpi_card("Max Drawdown", f"{drawdown:.2f} u", f"Cote moy. {cote_moy:.2f}", "#f87171"), unsafe_allow_html=True)
 
+    with st.expander("📋 Bilan complet d'audit en 6 points (lecture seule)", expanded=True):
+        # 1. Architecture
+        st.markdown("### 1. Architecture prédictive & séparation des rôles")
+        st.markdown(
+            "- **`poll_pont_live.py`** (cron `*/2` avec verrou `flock`) : collecte des flux live.\n"
+            "- **`scanner_live.py`** : règles de déclenchement et formatage des alertes.\n"
+            "- **`app_buteur.py`** : interface Streamlit principale (`http://158.69.62.36:8501/`).\n"
+            "- **`audit_moteur.py`** : module d'audit local en lecture seule (aucun appel API)."
+        )
+
+        # 2. Fiabilité des données LIVE
+        st.markdown("### 2. Fiabilité des données LIVE")
+        sans_cote = int((df_clos["cote"] <= 0).sum())
+        sans_score = int((df_clos["score_live"] <= 0).sum())
+        st.markdown(
+            f"- **Signaux clôturés dans `bilan_lives.json`** : **{n}**\n"
+            f"- **Données manquantes** : `{sans_cote}` sans cote, `{sans_score}` sans `score_live_initial`."
+        )
+
+        # 3. Conditions de déclenchement
+        st.markdown("### 3. Conditions de déclenchement")
+        nb_t3 = int((df_clos["tier"] == "+++").sum())
+        nb_t2 = int((df_clos["tier"] == "++").sum())
+        st.markdown(
+            "- **Filtre de cote minimum** : aucun filtre dur `cote > 2.0` (la cote sert à l'affichage).\n"
+            f"- **Répartition des tiers** : **{nb_t3}** alertes `+++` / **{nb_t2}** alertes `++`."
+        )
+
+        # 4. Cohérence & intégrité des clés
+        st.markdown("### 4. Apprentissage, cohérence & intégrité des clés")
+        histo_path = Path("/home/ubuntu/radar/alertes_radar_histo.json")
+        if histo_path.exists():
+            try:
+                histo = json.load(open(histo_path, encoding="utf-8"))
+                manquants = [k for k in histo.keys() if k not in raw]
+                st.markdown(
+                    f"- **Écart `alertes_radar_histo.json` vs `bilan_lives.json`** : **{len(manquants)}** clé(s) au format différent (`Match|Joueur|Tier` au lieu de `DATE|Match|Joueur`)."
+                )
+            except Exception:
+                st.markdown("- Impossible de lire `alertes_radar_histo.json`.")
+        else:
+            st.markdown("- `alertes_radar_histo.json` introuvable.")
+
+        # 5. Performances statistiques démontrées
+        st.markdown("### 5. Performances statistiques réellement démontrées")
+        nb_remp = int(df_clos["remplace"].sum())
+        pct_remp = (nb_remp / n * 100) if n else 0
+        st.markdown(
+            f"- **Bilan brut** : **{wins} GAGNÉ / {n - wins} PERDU** (**{winrate:.1f} %**)\n"
+            f"- **Profit net (1u/alerte)** : **{profit_net:+.2f} u** | **ROI** : **{roi:+.1f} %** | **Max Drawdown** : **{drawdown:.2f} u**\n"
+            f"- **Remplacements** : **{nb_remp}/{n}** joueurs sortis avant la fin ({pct_remp:.1f} %)."
+        )
+
+        # 6. Marges de progression
+        st.markdown("### 6. Marges de progression (priorités)")
+        st.markdown(
+            "1. **Normaliser la clé de rapprochement** (`sig` unique) entre `alertes_radar_histo.json` et `bilan_lives.json`.\n"
+            "2. **Surveiller l'impact des remplacements** dans l'onglet *Tiers & Scores* (`Remplacé` vs `Match complet`).\n"
+            "3. **Ne toucher à aucun seuil tant que `n < 100`** afin d'accumuler un échantillon statistiquement représentatif."
+        )
+
     t1, t2, t3, t4, t5 = st.tabs([
         "Courbe & Calibration",
         "Tiers & Scores",
