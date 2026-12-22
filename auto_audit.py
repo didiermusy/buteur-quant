@@ -52,11 +52,21 @@ def main():
         print("[AUTO-AUDIT] Erreur client Gemini", flush=True)
         return
 
+    import prefiltre_ouvert as po
+    fixtures_af, af_key, af_quota = po.charger_fixtures_jour(dt_cible)
+    print(f"[AUTO-AUDIT] Pré-filtre API-Football : {len(fixtures_af)} fixture(s) du jour", flush=True)
+
     nb = 0
     for af in affiches:
         cle_m = f"{date_str}|{af['match']}"
         if cle_m in tous_a:
             continue
+        if af_key and fixtures_af:
+            ok_ouvert, raison = po.est_match_ouvert_api(af['match'], fixtures_af, af_key, af_quota)
+            if not ok_ouvert:
+                print(f"[AUTO-AUDIT] Pré-filtre rejeté ({raison}) : {af['match']}", flush=True)
+                continue
+            print(f"[AUTO-AUDIT] Pré-filtre OK ({raison}) : {af['match']}", flush=True)
         try:
             print(f"[AUTO-AUDIT] Audit : {af['match']}", flush=True)
             res_a = ab.executer_audit_ia_match(
