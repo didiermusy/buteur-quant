@@ -361,3 +361,4 @@ urllib.error.HTTPError: HTTP Error 403: Forbidden
 [2026-12-22T22:20:02.047265+00:00] fixture=1575580 status=2H rc=0 OK: 46 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=58/7500, api_rem=7417)
 [2026-12-22T22:22:01.896971+00:00] fixture=1575580 status=2H rc=0 OK: 46 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=59/7500, api_rem=7415)
 [2026-12-22T22:24:02.653745+00:00] fixture=1575580 status=2H rc=0 OK: 46 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=60/7500, api_rem=7413)
+[2026-12-22T22:26:02.352643+00:00] fixture=1575580 status=2H rc=0 OK: 46 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=61/7500, api_rem=7411)
