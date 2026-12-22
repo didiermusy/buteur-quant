@@ -238,8 +238,8 @@ def afficher_audit_moteur_predictif(chemin_bilan: str = "/home/ubuntu/radar/bila
           <div style="font-size:15px;font-weight:700;color:#fbbf24;margin:10px 0 6px 0;">Ce qu'il faut corriger / surveiller (priorités)</div>
           <ul style="margin:0 0 6px 18px;padding:0;">
             <li><strong>Remplacements :</strong> 15/21 joueurs sortis avant la fin — impact négatif à suivre de près dans les stats.</li>
-            <li><strong>xG en live :</strong> <code>scanner_live.py</code> sait déjà les lire, mais <code>poll_pont_live.py</code> ne les enregistre pas encore depuis API-Football.</li>
-            <li><strong>Clés JSON :</strong> 2 clés au format différent entre <code>alertes_radar_histo.json</code> et <code>bilan_lives.json</code> à normaliser.</li>
+            <li><strong>xG en live (corrigé) :</strong> capture <code>xG</code> ajoutée dans <code>build_pont_apifootball.py</code> (en attente des prochains matchs live couverts par API-Football).</li>
+            <li><strong>Clés JSON (corrigé) :</strong> 0 écart entre <code>alertes_radar_histo.json</code> et <code>bilan_lives.json</code>.</li>
             <li><strong>Discipline statistique :</strong> mesurer chaque route sans modifier les seuils tant que l'échantillon est &lt; 100 signaux.</li>
           </ul>
         </div>
