@@ -356,16 +356,16 @@
     "date": "22/12/2026",
     "competition": "Liga Portugal",
     "match": "Sporting CP - Estoril",
-    "minute": 36,
+    "minute": 38,
     "score_dom": 0,
-    "score_ext": 0,
+    "score_ext": 1,
     "faits_match": "First Half",
     "buteurs_live": [
       "⚽ Yanis Begraoui (36')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "22:26:28",
+    "maj_live": "22:28:03",
     "classement_live": []
   }
 }
