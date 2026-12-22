@@ -62,12 +62,22 @@ def afficher_audit_moteur_predictif(chemin_bilan: str = "/home/ubuntu/radar/bila
     pic = df_clos["cumul_u"].cummax()
     drawdown = float((df_clos["cumul_u"] - pic).min())
 
+    col_prof = "#34d399" if profit_net >= 0 else "#f87171"
+    col_roi = "#34d399" if roi >= 0 else "#f87171"
+    def _kpi_card(titre, valeur, sous_texte="", couleur_val="#f8fafc"):
+        sub_html = f"<div style="font-size:0.82rem;color:#cbd5e1;margin-top:4px;">{sous_texte}</div>" if sous_texte else ""
+        return (
+            "<div style="background:#0f172a;border:1px solid #334155;border-radius:10px;padding:14px 12px;text-align:center;">"
+            f"<div style="font-size:0.85rem;color:#cbd5e1;font-weight:600;margin-bottom:6px;">{titre}</div>"
+            f"<div style="font-size:1.55rem;color:{couleur_val};font-weight:800;line-height:1.1;">{valeur}</div>"
+            f"{sub_html}</div>"
+        )
     c1, c2, c3, c4, c5 = st.columns(5)
-    c1.metric("Signaux clôturés", f"{n}")
-    c2.metric("Taux de réussite", f"{winrate:.1f}%", f"{wins}/{n}")
-    c3.metric("Profit net (1u/bet)", f"{profit_net:+.2f} u")
-    c4.metric("ROI / Yield", f"{roi:+.1f}%")
-    c5.metric("Max Drawdown", f"{drawdown:.2f} u", f"Cote moy. {cote_moy:.2f}")
+    c1.markdown(_kpi_card("Signaux clôturés", f"{n}"), unsafe_allow_html=True)
+    c2.markdown(_kpi_card("Taux de réussite", f"{winrate:.1f}%", f"{wins}/{n}", "#38bdf8"), unsafe_allow_html=True)
+    c3.markdown(_kpi_card("Profit net (1u/bet)", f"{profit_net:+.2f} u", "", col_prof), unsafe_allow_html=True)
+    c4.markdown(_kpi_card("ROI / Yield", f"{roi:+.1f}%", "", col_roi), unsafe_allow_html=True)
+    c5.markdown(_kpi_card("Max Drawdown", f"{drawdown:.2f} u", f"Cote moy. {cote_moy:.2f}", "#f87171"), unsafe_allow_html=True)
 
     t1, t2, t3, t4, t5 = st.tabs([
         "Courbe & Calibration",
