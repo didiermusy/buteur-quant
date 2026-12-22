@@ -197,6 +197,35 @@ def afficher_audit_moteur_predictif(chemin_bilan: str = "/home/ubuntu/radar/bila
         unsafe_allow_html=True,
     )
 
+    # --- MATRICE : 4 SITUATIONS POSSIBLES (Profil historique × Performance LIVE) ---
+    med_sc = float(df_clos["score_live"].median()) if len(df_clos) else 0.0
+    def _classer_route(row):
+        # Proxy lecture seule : tier +++ = profil historique fort ; score_live >= médiane = LIVE fort
+        hist_fort = (row["tier"] == "+++")
+        live_fort = (row["score_live"] >= med_sc)
+        if hist_fort and live_fort:
+            return "1. Profil fort × LIVE fort"
+        if hist_fort and not live_fort:
+            return "2. Profil fort × LIVE moyen"
+        if (not hist_fort) and live_fort:
+            return "3. Profil moyen × LIVE fort"
+        return "4. Profil moyen × LIVE moyen"
+
+    df_clos["route_v9"] = df_clos.apply(_classer_route, axis=1)
+    g_routes = df_clos.groupby("route_v9").agg(
+        n=("is_win", "count"),
+        winrate=("is_win", lambda s: round(s.mean() * 100, 1)),
+        profit_u=("profit_u", lambda s: round(s.sum(), 2)),
+        roi=("profit_u", lambda s: round((s.sum() / len(s)) * 100, 1)),
+    ).sort_index()
+
+    st.markdown("### 🔀 Quatre situations possibles (Profil × LIVE)")
+    st.caption(
+        f"Lecture seule sur vos signaux clôturés (seuil LIVE = médiane `score_live_initial` : {med_sc:.1f}). "
+        "Permet de mesurer quelle route rapporte réellement sans modifier vos seuils."
+    )
+    st.dataframe(g_routes, use_container_width=True)
+
     with st.expander("📋 Bilan complet d'audit en 6 points (lecture seule)", expanded=True):
         # 1. Architecture
         st.markdown("### 1. Architecture prédictive & séparation des rôles")
