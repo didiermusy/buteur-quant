@@ -2024,3 +2024,17 @@ urllib.error.HTTPError: HTTP Error 403: Forbidden
 [2026-12-23T13:52:05.811572+00:00] fixture=1650669 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
 [2026-12-23T13:52:06.086827+00:00] fixture=1650670 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
 [2026-12-23T13:52:06.386366+00:00] fixture=1651180 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:02.444660+00:00] fixture=1619560 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:02.752997+00:00] fixture=1649621 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:03.048216+00:00] fixture=1590126 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:03.345596+00:00] fixture=1590127 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:03.655386+00:00] fixture=1601157 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:03.948005+00:00] fixture=1604104 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:04.230098+00:00] fixture=1604106 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:04.506356+00:00] fixture=1622897 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:04.775725+00:00] fixture=1628415 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:05.045889+00:00] fixture=1642038 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:05.520469+00:00] fixture=1650669 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:05.801151+00:00] fixture=1650670 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:06.071732+00:00] fixture=1651180 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:54:06.351664+00:00] fixture=1651182 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
