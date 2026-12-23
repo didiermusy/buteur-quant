@@ -1,11 +1,11 @@
 {
   "source": "api-football",
-  "fixture_id": 1598119,
-  "maj_ts": 1798030566,
-  "maj_iso": "2026-12-23T12:56:06.454590+00:00",
+  "fixture_id": 1598120,
+  "maj_ts": 1798030686,
+  "maj_iso": "2026-12-23T12:58:06.021105+00:00",
   "joueurs": {
-    "Yingyong Butngam": {
-      "equipe": "Rasi Salai United",
+    "N. Jandke": {
+      "equipe": "Sukhothai FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -14,8 +14,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Apirak Thongjan": {
-      "equipe": "Rasi Salai United",
+    "Jefferson": {
+      "equipe": "Sukhothai FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -24,8 +24,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Sakkongpop Sukprasert": {
-      "equipe": "Rasi Salai United",
+    "T. Thumporn": {
+      "equipe": "Sukhothai FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -34,18 +34,208 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Caio Rosa Alves": {
-      "equipe": "Rasi Salai United",
+    "C. Srinawong": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Yan Victor": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "W. Sawatlakhorn": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Luan": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "N. Naengwongsa": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "P. Khamphaeng": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "S. Kanlayanabandit": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "A. Jantrapho": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Barreto": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "K. Saensuk": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Logarwit": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Promsupa": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Cláudio": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Jirawat Thongsaengphrao": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Gustavo Apis": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 2,
+      "tirs_totaux": 3,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 1,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Murilo": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Moreira": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 1,
+      "tirs_totaux": 3,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "R. Arunyapairot": {
+      "equipe": "Sukhothai FC",
       "tirs_cadres": 1,
       "tirs_totaux": 1,
       "passes_d": 0,
-      "buts": 1,
-      "cartons_jaunes": 1,
-      "remplace": true,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
       "xG": 0.0
     },
-    "S. Pongsuwan": {
-      "equipe": "Rasi Salai United",
+    "Rhuan da Silveira Castro": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 2,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Nathan Palafoz": {
+      "equipe": "Sukhothai FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "P. Chaiwarangkun": {
+      "equipe": "BG Pathum United",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -54,8 +244,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Kiattisak Pimyotha": {
-      "equipe": "Rasi Salai United",
+    "Matheus": {
+      "equipe": "BG Pathum United",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -64,8 +254,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "M. Panigazzi": {
-      "equipe": "Rasi Salai United",
+    "E. Dolah": {
+      "equipe": "BG Pathum United",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -74,58 +264,138 @@
       "remplace": true,
       "xG": 0.0
     },
-    "J. Palapon": {
-      "equipe": "Rasi Salai United",
+    "P. Gustavsson": {
+      "equipe": "BG Pathum United",
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "L. James": {
+      "equipe": "BG Pathum United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "F. Kaufmann": {
+      "equipe": "BG Pathum United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "A. Pumwisat": {
+      "equipe": "BG Pathum United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "T. Siripala": {
+      "equipe": "BG Pathum United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "C. Songkrasin": {
+      "equipe": "BG Pathum United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Thunwisit Taman": {
+      "equipe": "BG Pathum United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "P. Tanthatemee": {
+      "equipe": "BG Pathum United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "I. Waewdee": {
+      "equipe": "BG Pathum United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "S. Anuin": {
+      "equipe": "BG Pathum United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "W. Choolthong": {
+      "equipe": "BG Pathum United",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": true,
+      "remplace": false,
       "xG": 0.0
     },
-    "W. Kongsinkaew": {
-      "equipe": "Rasi Salai United",
+    "C. Buaphan": {
+      "equipe": "BG Pathum United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "E. Osmanović": {
+      "equipe": "BG Pathum United",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": true,
+      "remplace": false,
       "xG": 0.0
     },
-    "Kim Ji-Min": {
-      "equipe": "Rasi Salai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Thanongsak Khrutthasarn": {
-      "equipe": "Rasi Salai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Natthaphob Chaimongkhon": {
-      "equipe": "Rasi Salai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Gabriel Bernard": {
-      "equipe": "Rasi Salai United",
+    "S. Pongsuwan": {
+      "equipe": "BG Pathum United",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -134,218 +404,18 @@
       "remplace": false,
       "xG": 0.0
     },
-    "P. Wongsa": {
-      "equipe": "Rasi Salai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Thitiphong Photumtha": {
-      "equipe": "Rasi Salai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Chotika Mueanta": {
-      "equipe": "Rasi Salai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "N. Orji": {
-      "equipe": "Rasi Salai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "P. Petra": {
-      "equipe": "Rasi Salai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Gabriel Davis": {
-      "equipe": "Rasi Salai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Nattapon Yongsakool": {
-      "equipe": "Rasi Salai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "S. Kunmee": {
-      "equipe": "Rasi Salai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Gilberto Macena": {
-      "equipe": "Rasi Salai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Ricardo Cardoso": {
-      "equipe": "Rasi Salai United",
+    "A. Belmonte": {
+      "equipe": "BG Pathum United",
       "tirs_cadres": 1,
-      "tirs_totaux": 2,
+      "tirs_totaux": 3,
       "passes_d": 0,
       "buts": 1,
       "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
-    "J. Mamah": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Tauã": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 1,
-      "tirs_totaux": 4,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Lucas": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "S. Kanyarot": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Édgar Méndez": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "C. Phimpsang": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Tailson": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "A. Sama-aeh": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "W. Srathongjan": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "K. Thawornsak": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "J. Wasungnoen": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "S. Rakyart": {
-      "equipe": "Prachuap",
+    "K. Kaman": {
+      "equipe": "BG Pathum United",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -354,48 +424,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "O. Thiangkham": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 2,
-      "tirs_totaux": 4,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "J. Nyholm": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 0,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Airton": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Bernardo Vilar": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 0,
-      "tirs_totaux": 3,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Phon-Ek Maneekorn Jensen": {
-      "equipe": "Prachuap",
+    "S. Yooyen": {
+      "equipe": "BG Pathum United",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -404,28 +434,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "P. Praphanth": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "R. Tachikawa": {
-      "equipe": "Prachuap",
-      "tirs_cadres": 1,
-      "tirs_totaux": 3,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "P. Jantum": {
-      "equipe": "Prachuap",
+    "Raniel": {
+      "equipe": "BG Pathum United",
       "tirs_cadres": 1,
       "tirs_totaux": 2,
       "passes_d": 0,
@@ -434,20 +444,20 @@
       "remplace": false,
       "xG": 0.0
     },
-    "A. Townsend": {
-      "equipe": "Prachuap",
+    "A. Coffey": {
+      "equipe": "BG Pathum United",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "Lee Jeong-Hyeop": {
-      "equipe": "Prachuap",
+    "L. Andersen": {
+      "equipe": "BG Pathum United",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
