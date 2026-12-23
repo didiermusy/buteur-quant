@@ -10,6 +10,11 @@
     "match": "Aluminium Arak - Tractor Sazi"
   },
   {
+    "fixture_id": "1654405",
+    "status": "1H",
+    "match": "Fatih Karagümrük - Rizespor"
+  },
+  {
     "fixture_id": "1590126",
     "status": "2H",
     "match": "Laci - Skenderbeu Korce"
@@ -38,6 +43,11 @@
     "fixture_id": "1628415",
     "status": "2H",
     "match": "Korabi Peshkopi - FK Kukesi"
+  },
+  {
+    "fixture_id": "1635382",
+    "status": "2H",
+    "match": "Lugazi - Kataka"
   },
   {
     "fixture_id": "1642038",
