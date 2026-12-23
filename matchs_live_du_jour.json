@@ -10,11 +10,6 @@
     "match": "Partizani - AF Elbasani"
   },
   {
-    "fixture_id": "1598121",
-    "status": "1H",
-    "match": "Uthai Thani - Buriram United"
-  },
-  {
     "fixture_id": "1601157",
     "status": "1H",
     "match": "Johor Darul Takzim FC - Selangor"
@@ -55,6 +50,11 @@
     "match": "North District U22 - Lee Man Warriors U22"
   },
   {
+    "fixture_id": "1650670",
+    "status": "1H",
+    "match": "Kitchee U22 - Kowloon City U22"
+  },
+  {
     "fixture_id": "1651180",
     "status": "1H",
     "match": "Naft Masjed Soleyman - Havadar"
@@ -63,11 +63,6 @@
     "fixture_id": "1651182",
     "status": "1H",
     "match": "Shahin Bandar Ameri - Be'sat Kermanshah"
-  },
-  {
-    "fixture_id": "1654409",
-    "status": "1H",
-    "match": "Sivasspor - Samsunspor"
   },
   {
     "fixture_id": "1598119",
