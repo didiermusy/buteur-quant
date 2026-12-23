@@ -10,11 +10,6 @@
     "match": "Colombe - Canon"
   },
   {
-    "fixture_id": "1601169",
-    "status": "2H",
-    "match": "Terengganu - Kuching FA"
-  },
-  {
     "fixture_id": "1607491",
     "status": "2H",
     "match": "AS Marsa - Club Africain"
@@ -25,28 +20,8 @@
     "match": "Red Arrows - Kabwe Warriors"
   },
   {
-    "fixture_id": "1630698",
-    "status": "2H",
-    "match": "Nkana - Konkola Blades"
-  },
-  {
-    "fixture_id": "1635381",
-    "status": "2H",
-    "match": "Kigezi HomeBoyz - Blacks Power"
-  },
-  {
-    "fixture_id": "1641327",
-    "status": "2H",
-    "match": "Sidama Bunna - Ethiopian Medhin"
-  },
-  {
     "fixture_id": "1649621",
     "status": "2H",
     "match": "Aluminium Arak - Tractor Sazi"
-  },
-  {
-    "fixture_id": "1649643",
-    "status": "2H",
-    "match": "Al Salt - Doqarah"
   }
 ]
