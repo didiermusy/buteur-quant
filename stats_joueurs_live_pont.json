@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1612315,
-  "maj_ts": 1798049282,
-  "maj_iso": "2026-12-23T18:08:02.952096+00:00",
+  "maj_ts": 1798049403,
+  "maj_iso": "2026-12-23T18:10:03.633551+00:00",
   "joueurs": {
     "Khaled Stouhi": {
       "equipe": "El Geish",
@@ -297,7 +297,7 @@
     "M. Farag": {
       "equipe": "Zamalek SC",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
