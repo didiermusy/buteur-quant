@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598120,
-  "maj_ts": 1798027442,
-  "maj_iso": "2026-12-23T12:04:02.426342+00:00",
+  "maj_ts": 1798027562,
+  "maj_iso": "2026-12-23T12:06:02.618177+00:00",
   "joueurs": {
     "N. Jandke": {
       "equipe": "Sukhothai FC",
@@ -180,7 +180,7 @@
       "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
@@ -457,7 +457,7 @@
     "L. Andersen": {
       "equipe": "BG Pathum United",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
