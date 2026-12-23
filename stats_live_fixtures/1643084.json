@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643084,
-  "maj_ts": 1798033205,
-  "maj_iso": "2026-12-23T13:40:05.065557+00:00",
+  "maj_ts": 1798034285,
+  "maj_iso": "2026-12-23T13:58:05.502283+00:00",
   "joueurs": {
     "Hamad Almansoori": {
       "equipe": "Al-Ittihad Kalba",
@@ -207,7 +207,7 @@
     "S. Ghoddos": {
       "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,

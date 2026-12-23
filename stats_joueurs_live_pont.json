@@ -1,11 +1,11 @@
 {
   "source": "api-football",
-  "fixture_id": 1643083,
-  "maj_ts": 1798034164,
-  "maj_iso": "2026-12-23T13:56:04.626390+00:00",
+  "fixture_id": 1643084,
+  "maj_ts": 1798034285,
+  "maj_iso": "2026-12-23T13:58:05.502283+00:00",
   "joueurs": {
-    "Saad Farid": {
-      "equipe": "Hatta SC",
+    "Hamad Almansoori": {
+      "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -14,8 +14,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "D. Coulibaly": {
-      "equipe": "Hatta SC",
+    "Khalid Al Darmaki": {
+      "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -24,8 +24,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Tahnoon Al Zaabi": {
-      "equipe": "Hatta SC",
+    "Abdul Salam Mohammed": {
+      "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -34,8 +34,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Hamdan Humaid Hasan Ahmed Albeshr": {
-      "equipe": "Hatta SC",
+    "A. Samdaliri": {
+      "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -44,8 +44,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Marzooq Rashed": {
-      "equipe": "Hatta SC",
+    "Mamadou Abdoulaye Ndoye": {
+      "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -54,8 +54,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Khaled Ali": {
-      "equipe": "Hatta SC",
+    "Yousif Ali Almheiri": {
+      "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -64,8 +64,68 @@
       "remplace": true,
       "xG": 0.0
     },
-    "I. Ali": {
-      "equipe": "Hatta SC",
+    "Yaser Al Blooshi": {
+      "equipe": "Al-Ittihad Kalba",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Carlos Alberto": {
+      "equipe": "Al-Ittihad Kalba",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Juninho": {
+      "equipe": "Al-Ittihad Kalba",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Waleed Al Mahrezi": {
+      "equipe": "Al-Ittihad Kalba",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Marwan Fahad": {
+      "equipe": "Al-Ittihad Kalba",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Ali Salmin": {
+      "equipe": "Al-Ittihad Kalba",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Sultan Al Mantheri": {
+      "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -74,8 +134,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Anass Taouil": {
-      "equipe": "Hatta SC",
+    "R. Alivoda": {
+      "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -84,18 +144,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Atiq Walid": {
-      "equipe": "Hatta SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Bruno Leonardo": {
-      "equipe": "Hatta SC",
+    "I. Cissé": {
+      "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -104,8 +154,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Adham Khalid Ali Abdelhameed": {
-      "equipe": "Hatta SC",
+    "Alejandro Vergaz": {
+      "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -114,9 +164,239 @@
       "remplace": false,
       "xG": 0.0
     },
-    "F. Ben Arbi": {
-      "equipe": "Hatta SC",
-      "tirs_cadres": 2,
+    "Bader Nasser": {
+      "equipe": "Al-Ittihad Kalba",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Neto": {
+      "equipe": "Al-Ittihad Kalba",
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 1,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Saile": {
+      "equipe": "Al-Ittihad Kalba",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Biro": {
+      "equipe": "Al-Ittihad Kalba",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Ghoddos": {
+      "equipe": "Al-Ittihad Kalba",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Noorollahi": {
+      "equipe": "Al-Ittihad Kalba",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "B. Tetteh": {
+      "equipe": "Al-Ittihad Kalba",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 1,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Mohammed Khalaf": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "B. İnce": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Mohamed Awad Alla": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Khalid Hashemi": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Mackenzie Hunt": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Fadaq Adel": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "A. Diallo": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Hasan Al Muharrami": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Fahad Al Dhanhani": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Khamis Al Mansoori": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "N. Đeković": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 1,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Mahamadou Camara": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Khamis Al Hammadi": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 1,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Fawaz Awana": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "J. Awoute": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Al Noobi": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Gʻaniyev": {
+      "equipe": "Baniyas SC",
+      "tirs_cadres": 0,
       "tirs_totaux": 3,
       "passes_d": 0,
       "buts": 0,
@@ -124,18 +404,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "J. Pedroza": {
-      "equipe": "Hatta SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "G. Ouahabi": {
-      "equipe": "Hatta SC",
+    "S. Godwin": {
+      "equipe": "Baniyas SC",
       "tirs_cadres": 0,
       "tirs_totaux": 1,
       "passes_d": 0,
@@ -144,258 +414,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "D. Simon": {
-      "equipe": "Hatta SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "A. Rchoq": {
-      "equipe": "Hatta SC",
-      "tirs_cadres": 2,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "B. Faye": {
-      "equipe": "Hatta SC",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Omar Saeed": {
-      "equipe": "Hatta SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Rashid Mubarak": {
-      "equipe": "Hatta SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Khalid Al Baloushi": {
-      "equipe": "Hatta SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Saeed Sulaiman": {
-      "equipe": "Hatta SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Pedro Leao": {
-      "equipe": "Hatta SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "S. Jaziri": {
-      "equipe": "Hatta SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Hamid Yahya": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Khalid Ali": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Samuel": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Habib Al Fardan": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Mohammed Yousuf Ghulam": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Baidi Diakite": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Majid Surour": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Hussain Abbas": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "M. Name": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "C. Nana": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "D. Ndembo-Michel": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Inayatullah Noor": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "S. Leković": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "B. Nagoro": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "A. Puric": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "K. Kouadio": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "P. Guèye": {
-      "equipe": "Dubai United",
+    "Y. Niakaté": {
+      "equipe": "Baniyas SC",
       "tirs_cadres": 0,
       "tirs_totaux": 1,
       "passes_d": 0,
@@ -404,64 +424,44 @@
       "remplace": false,
       "xG": 0.0
     },
-    "M. Dahoud": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 1,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "S. Babicka": {
-      "equipe": "Dubai United",
+    "Joao Victor Wesner": {
+      "equipe": "Baniyas SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false,
+      "remplace": true,
       "xG": 0.0
     },
-    "A. Karimi": {
-      "equipe": "Dubai United",
+    "R. Marciano": {
+      "equipe": "Baniyas SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false,
+      "remplace": true,
       "xG": 0.0
     },
-    "Jonas Naafo": {
-      "equipe": "Dubai United",
+    "S. Sosu": {
+      "equipe": "Baniyas SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false,
+      "remplace": true,
       "xG": 0.0
     },
-    "Willy Semedo": {
-      "equipe": "Dubai United",
+    "L. Verde": {
+      "equipe": "Baniyas SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "E. Maouhoub": {
-      "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
+      "remplace": true,
       "xG": 0.0
     }
   }
