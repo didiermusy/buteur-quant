@@ -1,5 +1,10 @@
 [
   {
+    "fixture_id": "1604107",
+    "status": "1H",
+    "match": "Hajer - Damac"
+  },
+  {
     "fixture_id": "1645890",
     "status": "1H",
     "match": "Colombe - Canon"
@@ -63,11 +68,6 @@
     "fixture_id": "1649643",
     "status": "2H",
     "match": "Al Salt - Doqarah"
-  },
-  {
-    "fixture_id": "1650670",
-    "status": "2H",
-    "match": "Kitchee U22 - Kowloon City U22"
   },
   {
     "fixture_id": "1654180",
