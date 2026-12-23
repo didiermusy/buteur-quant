@@ -85,6 +85,11 @@
     "match": "Laci - Skenderbeu Korce"
   },
   {
+    "fixture_id": "1590127",
+    "status": "2H",
+    "match": "Partizani - AF Elbasani"
+  },
+  {
     "fixture_id": "1598121",
     "status": "2H",
     "match": "Uthai Thani - Buriram United"
@@ -110,14 +115,14 @@
     "match": "Persib Bandung - Bhayangkara FC"
   },
   {
+    "fixture_id": "1628415",
+    "status": "2H",
+    "match": "Korabi Peshkopi - FK Kukesi"
+  },
+  {
     "fixture_id": "1642038",
     "status": "2H",
     "match": "Reyady Abaseya - Al Ansar"
-  },
-  {
-    "fixture_id": "1649620",
-    "status": "2H",
-    "match": "Mes Shahr-e Babak - Esteghlal Khuzestan"
   },
   {
     "fixture_id": "1649622",
