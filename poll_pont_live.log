@@ -473,3 +473,4 @@ urllib.error.HTTPError: HTTP Error 403: Forbidden
 [2026-12-23T02:04:02.040715+00:00] SKIP: aucun match en 1H/2H
 [2026-12-23T02:06:01.457218+00:00] SKIP: aucun match en 1H/2H
 [2026-12-23T02:08:02.140533+00:00] fixture=1657653 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T02:10:02.001438+00:00] fixture=1657653 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
