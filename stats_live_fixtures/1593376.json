@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1593376,
-  "maj_ts": 1798050122,
-  "maj_iso": "2026-12-23T18:22:02.226079+00:00",
+  "maj_ts": 1798050362,
+  "maj_iso": "2026-12-23T18:26:02.293736+00:00",
   "joueurs": {
     "S. Ortega": {
       "equipe": "Olympiakos Piraeus",
@@ -367,7 +367,7 @@
     "L. Rota": {
       "equipe": "AEK Athens FC",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
