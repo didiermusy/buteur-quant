@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598120,
-  "maj_ts": 1798027321,
-  "maj_iso": "2026-12-23T12:02:01.787731+00:00",
+  "maj_ts": 1798027442,
+  "maj_iso": "2026-12-23T12:04:02.426342+00:00",
   "joueurs": {
     "N. Jandke": {
       "equipe": "Sukhothai FC",
@@ -217,7 +217,7 @@
     "Rhuan da Silveira Castro": {
       "equipe": "Sukhothai FC",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -407,7 +407,7 @@
     "A. Belmonte": {
       "equipe": "BG Pathum United",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,

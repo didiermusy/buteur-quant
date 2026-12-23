@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598121,
-  "maj_ts": 1798027322,
-  "maj_iso": "2026-12-23T12:02:02.096314+00:00",
+  "maj_ts": 1798027442,
+  "maj_iso": "2026-12-23T12:04:02.752995+00:00",
   "joueurs": {
     "T. Rattanapoom": {
       "equipe": "Uthai Thani",
@@ -117,7 +117,7 @@
     "Pablo Dias De Souza Almeida": {
       "equipe": "Uthai Thani",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
