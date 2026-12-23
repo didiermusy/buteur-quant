@@ -10,11 +10,6 @@
     "match": "Partizani - AF Elbasani"
   },
   {
-    "fixture_id": "1601157",
-    "status": "1H",
-    "match": "Johor Darul Takzim FC - Selangor"
-  },
-  {
     "fixture_id": "1601169",
     "status": "1H",
     "match": "Terengganu - Kuching FA"
@@ -30,6 +25,11 @@
     "match": "Al Jabalain - Al-Adalah"
   },
   {
+    "fixture_id": "1607491",
+    "status": "1H",
+    "match": "AS Marsa - Club Africain"
+  },
+  {
     "fixture_id": "1619560",
     "status": "1H",
     "match": "Inter Star - Le Messager Ngozi"
@@ -38,6 +38,11 @@
     "fixture_id": "1628415",
     "status": "1H",
     "match": "Korabi Peshkopi - FK Kukesi"
+  },
+  {
+    "fixture_id": "1630698",
+    "status": "1H",
+    "match": "Nkana - Konkola Blades"
   },
   {
     "fixture_id": "1632561",
@@ -95,6 +100,11 @@
     "match": "Kitchee U22 - Kowloon City U22"
   },
   {
+    "fixture_id": "1654180",
+    "status": "1H",
+    "match": "Aris Thessalonikis - Niki Volos"
+  },
+  {
     "fixture_id": "1654400",
     "status": "1H",
     "match": "Erzurumspor FK - Antalyaspor"
@@ -103,6 +113,16 @@
     "fixture_id": "1598120",
     "status": "2H",
     "match": "Sukhothai FC - BG Pathum United"
+  },
+  {
+    "fixture_id": "1598121",
+    "status": "2H",
+    "match": "Uthai Thani - Buriram United"
+  },
+  {
+    "fixture_id": "1622897",
+    "status": "2H",
+    "match": "Persib Bandung - Bhayangkara FC"
   },
   {
     "fixture_id": "1649620",
@@ -118,5 +138,10 @@
     "fixture_id": "1651179",
     "status": "2H",
     "match": "Naft Gachsaran - Mes Rafsanjan"
+  },
+  {
+    "fixture_id": "1654409",
+    "status": "2H",
+    "match": "Sivasspor - Samsunspor"
   }
 ]
