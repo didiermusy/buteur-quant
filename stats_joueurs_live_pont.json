@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643088,
-  "maj_ts": 1798045802,
-  "maj_iso": "2026-12-23T17:10:02.726051+00:00",
+  "maj_ts": 1798045922,
+  "maj_iso": "2026-12-23T17:12:02.479660+00:00",
   "joueurs": {
     "Bilal Yousef": {
       "equipe": "Ajman",
@@ -456,8 +456,8 @@
     },
     "M. Taremi": {
       "equipe": "Al-Wasl FC",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
+      "tirs_cadres": 2,
+      "tirs_totaux": 2,
       "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
