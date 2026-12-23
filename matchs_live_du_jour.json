@@ -5,11 +5,6 @@
     "match": "Vllaznia Shkodër - Vora"
   },
   {
-    "fixture_id": "1654183",
-    "status": "1H",
-    "match": "PAOK - Larisa"
-  },
-  {
     "fixture_id": "1654402",
     "status": "1H",
     "match": "Galatasaray - Muş Sport Klübü"
@@ -20,28 +15,8 @@
     "match": "AS Kigali - APR"
   },
   {
-    "fixture_id": "1649644",
-    "status": "2H",
-    "match": "Al Hussein - Shabab Al Ordon"
-  },
-  {
-    "fixture_id": "1654396",
-    "status": "2H",
-    "match": "Alanyaspor - 1461 Trabzon FK"
-  },
-  {
     "fixture_id": "1657498",
     "status": "2H",
     "match": "Renaissance Berkane - Widad Témara"
-  },
-  {
-    "fixture_id": "1657651",
-    "status": "2H",
-    "match": "USFAS Bamako - Réal Bamako"
-  },
-  {
-    "fixture_id": "1660710",
-    "status": "2H",
-    "match": "Al-Ahli Jeddah - Al-Nassr"
   }
 ]
