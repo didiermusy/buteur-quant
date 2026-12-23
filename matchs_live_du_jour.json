@@ -1,8 +1,8 @@
 [
   {
-    "fixture_id": "1612313",
-    "status": "2H",
-    "match": "AL Masry - El Gouna FC"
+    "fixture_id": "1654183",
+    "status": "1H",
+    "match": "PAOK - Larisa"
   },
   {
     "fixture_id": "1643088",
@@ -28,5 +28,10 @@
     "fixture_id": "1648566",
     "status": "2H",
     "match": "USFA - Rahimo"
+  },
+  {
+    "fixture_id": "1649644",
+    "status": "2H",
+    "match": "Al Hussein - Shabab Al Ordon"
   }
 ]
