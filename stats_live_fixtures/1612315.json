@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1612315,
-  "maj_ts": 1798054683,
-  "maj_iso": "2026-12-23T19:38:03.721126+00:00",
+  "maj_ts": 1798054803,
+  "maj_iso": "2026-12-23T19:40:03.481784+00:00",
   "joueurs": {
     "Khaled Stouhi": {
       "equipe": "El Geish",
@@ -77,7 +77,7 @@
     "Mohamed Atef": {
       "equipe": "El Geish",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -197,7 +197,7 @@
     "Ragab Omran": {
       "equipe": "El Geish",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -367,7 +367,7 @@
     "Abdalla El Said": {
       "equipe": "Zamalek SC",
       "tirs_cadres": 1,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -380,7 +380,7 @@
       "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
