@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1593376,
-  "maj_ts": 1798054202,
-  "maj_iso": "2026-12-23T19:30:02.253087+00:00",
+  "maj_ts": 1798054322,
+  "maj_iso": "2026-12-23T19:32:02.756786+00:00",
   "joueurs": {
     "S. Ortega": {
       "equipe": "Olympiakos Piraeus",
@@ -77,7 +77,7 @@
     "Jota Silva": {
       "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -86,8 +86,8 @@
     },
     "Gustavo Sá": {
       "equipe": "Olympiakos Piraeus",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_cadres": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -390,7 +390,7 @@
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
@@ -440,7 +440,7 @@
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 1,
+      "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
