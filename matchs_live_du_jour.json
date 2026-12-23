@@ -1,13 +1,38 @@
 [
   {
+    "fixture_id": "1576571",
+    "status": "1H",
+    "match": "Portimonense - Lusitânia Lourosa"
+  },
+  {
     "fixture_id": "1590129",
     "status": "1H",
     "match": "Vllaznia Shkodër - Vora"
   },
   {
+    "fixture_id": "1593376",
+    "status": "1H",
+    "match": "Olympiakos Piraeus - AEK Athens FC"
+  },
+  {
+    "fixture_id": "1612314",
+    "status": "1H",
+    "match": "Smouha SC - Pyramids FC"
+  },
+  {
+    "fixture_id": "1612315",
+    "status": "1H",
+    "match": "Zamalek SC - El Geish"
+  },
+  {
     "fixture_id": "1654402",
     "status": "1H",
     "match": "Galatasaray - Muş Sport Klübü"
+  },
+  {
+    "fixture_id": "1657499",
+    "status": "1H",
+    "match": "Maghreb Fès - Moghreb Tetouan"
   },
   {
     "fixture_id": "1657498",

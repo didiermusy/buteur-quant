@@ -1,131 +1,11 @@
 {
   "source": "api-football",
-  "fixture_id": 1643088,
-  "maj_ts": 1798047123,
-  "maj_iso": "2026-12-23T17:32:03.562186+00:00",
+  "fixture_id": 1593376,
+  "maj_ts": 1798048922,
+  "maj_iso": "2026-12-23T18:02:02.633316+00:00",
   "joueurs": {
-    "Bilal Yousef": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Jobson Souza Santos": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Carlinhos": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Mohammad Nasser": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Y. Jabri": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "S. Gassama": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "W. Azaro": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Ahmed Al Zeyoudi": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Abdullah Al Tamimi": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Abdulla Saleh": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Mohammad Juma": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Abdelrahman Rakan": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "A. Al Hosani": {
-      "equipe": "Ajman",
+    "S. Ortega": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -134,8 +14,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Vitor Vargas": {
-      "equipe": "Ajman",
+    "M. Saliakas": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -144,8 +24,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "G. Zajkov": {
-      "equipe": "Ajman",
+    "P. Retsos": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -154,18 +34,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Yuri Matias": {
-      "equipe": "Ajman",
-      "tirs_cadres": 2,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 1,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "S. Suliman": {
-      "equipe": "Ajman",
+    "L. Pirola": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -174,38 +44,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Victor Hugo": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "A. Mittache": {
-      "equipe": "Ajman",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 1,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "I. Moumen": {
-      "equipe": "Ajman",
-      "tirs_cadres": 1,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Lourency": {
-      "equipe": "Ajman",
+    "N. Tiknizyan": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -214,38 +54,68 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Victor Henrique": {
-      "equipe": "Ajman",
-      "tirs_cadres": 1,
-      "tirs_totaux": 4,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Saad El Hadani": {
-      "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 3,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Suhail Abdulla": {
-      "equipe": "Al-Wasl FC",
+    "S. Hezze": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": true,
+      "remplace": false,
       "xG": 0.0
     },
-    "Renato Júnior": {
-      "equipe": "Al-Wasl FC",
+    "R. Freuler": {
+      "equipe": "Olympiakos Piraeus",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Jota Silva": {
+      "equipe": "Olympiakos Piraeus",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Gustavo Sá": {
+      "equipe": "Olympiakos Piraeus",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "K. Fortounis": {
+      "equipe": "Olympiakos Piraeus",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "R. Yaremchuk": {
+      "equipe": "Olympiakos Piraeus",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Gelson Martins": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -254,8 +124,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "S. Ivković": {
-      "equipe": "Al-Wasl FC",
+    "Z. Smajlović": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -264,8 +134,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Abdulrahman Saleh": {
-      "equipe": "Al-Wasl FC",
+    "L. Scipioni": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -274,8 +144,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mohamed Ali": {
-      "equipe": "Al-Wasl FC",
+    "Joel Roca": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -284,8 +154,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Rodrigo": {
-      "equipe": "Al-Wasl FC",
+    "B. Popović": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -294,28 +164,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "B. Palacios": {
-      "equipe": "Al-Wasl FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Cameron Puertas": {
-      "equipe": "Al-Wasl FC",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 1,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Saldanha": {
-      "equipe": "Al-Wasl FC",
+    "S. Onyemaechi": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -324,8 +174,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "R. Tapia": {
-      "equipe": "Al-Wasl FC",
+    "M. Mouandilmadji": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -334,8 +184,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Fábio Lima": {
-      "equipe": "Al-Wasl FC",
+    "David Carmo": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -344,8 +194,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Gabriel Vareta": {
-      "equipe": "Al-Wasl FC",
+    "M. Pedersen": {
+      "equipe": "Olympiakos Piraeus",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -354,8 +204,158 @@
       "remplace": true,
       "xG": 0.0
     },
-    "D. Horkaš": {
-      "equipe": "Al-Wasl FC",
+    "A. González": {
+      "equipe": "Olympiakos Piraeus",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "C. Filis": {
+      "equipe": "Olympiakos Piraeus",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "L. Bailey": {
+      "equipe": "Olympiakos Piraeus",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "C. Alexiou": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Argyris Argyriou": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "A. Brignoli": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Dimitrios Kaloskamis": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "D. Kutesa": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "C. Lykogiannis": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "L. Majer": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "João Mário": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "M. Todorski": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "B. Varga": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "D. Vida": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "K. Kairinen": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "T. Strakosha": {
+      "equipe": "AEK Athens FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -364,18 +364,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Hugo": {
-      "equipe": "Al-Wasl FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Adryelson": {
-      "equipe": "Al-Wasl FC",
+    "L. Rota": {
+      "equipe": "AEK Athens FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -384,8 +374,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "S. Bouftini": {
-      "equipe": "Al-Wasl FC",
+    "H. Moukoudi": {
+      "equipe": "AEK Athens FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -394,8 +384,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Pedro Malheiro": {
-      "equipe": "Al-Wasl FC",
+    "Filipe Relvas": {
+      "equipe": "AEK Athens FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -404,48 +394,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Serginho": {
-      "equipe": "Al-Wasl FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "N. Giménez": {
-      "equipe": "Al-Wasl FC",
-      "tirs_cadres": 2,
-      "tirs_totaux": 4,
-      "passes_d": 0,
-      "buts": 1,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "A. Popoola": {
-      "equipe": "Al-Wasl FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "S. Sidibe": {
-      "equipe": "Al-Wasl FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Ali Saleh": {
-      "equipe": "Al-Wasl FC",
+    "S. Pilios": {
+      "equipe": "AEK Athens FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -454,11 +404,61 @@
       "remplace": false,
       "xG": 0.0
     },
-    "M. Taremi": {
-      "equipe": "Al-Wasl FC",
-      "tirs_cadres": 2,
-      "tirs_totaux": 2,
-      "passes_d": 1,
+    "A. Koita": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "M. Vitális": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "R. Marin": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "M. Gaćinović": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Zini": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "L. Jović": {
+      "equipe": "AEK Athens FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
