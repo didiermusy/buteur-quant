@@ -1,11 +1,11 @@
 {
   "source": "api-football",
-  "fixture_id": 1612313,
-  "maj_ts": 1798040401,
-  "maj_iso": "2026-12-23T15:40:01.688584+00:00",
+  "fixture_id": 1643088,
+  "maj_ts": 1798040523,
+  "maj_iso": "2026-12-23T15:42:03.243830+00:00",
   "joueurs": {
-    "Mohamed Reda": {
-      "equipe": "El Gouna FC",
+    "Bilal Yousef": {
+      "equipe": "Ajman",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -14,8 +14,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "I. Abou-Salima": {
-      "equipe": "El Gouna FC",
+    "Jobson Souza Santos": {
+      "equipe": "Ajman",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -24,8 +24,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Youssef Afifi": {
-      "equipe": "El Gouna FC",
+    "Carlinhos": {
+      "equipe": "Ajman",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -34,8 +34,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Abdel Gawad Taalab": {
-      "equipe": "El Gouna FC",
+    "Mohammad Nasser": {
+      "equipe": "Ajman",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -44,8 +44,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Nour El Sayed": {
-      "equipe": "El Gouna FC",
+    "Y. Jabri": {
+      "equipe": "Ajman",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -54,8 +54,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Eslam Risha": {
-      "equipe": "El Gouna FC",
+    "S. Gassama": {
+      "equipe": "Ajman",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -64,8 +64,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Ahmed Gamal": {
-      "equipe": "El Gouna FC",
+    "W. Azaro": {
+      "equipe": "Ajman",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -74,8 +74,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mohamed Hesham": {
-      "equipe": "El Gouna FC",
+    "Ahmed Al Zeyoudi": {
+      "equipe": "Ajman",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -84,8 +84,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mahmoud Hassouna": {
-      "equipe": "El Gouna FC",
+    "Abdullah Al Tamimi": {
+      "equipe": "Ajman",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -94,118 +94,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "A. Masoud": {
-      "equipe": "El Gouna FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Ahmed Belya": {
-      "equipe": "El Gouna FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Alpha Turay": {
-      "equipe": "El Gouna FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Saber El Shimi": {
-      "equipe": "El Gouna FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "W. Parfait Teukeu": {
-      "equipe": "El Gouna FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Belal El Sayed": {
-      "equipe": "El Gouna FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Reda Salah": {
-      "equipe": "El Gouna FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "T. Ojo": {
-      "equipe": "El Gouna FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "M. Egbemba": {
-      "equipe": "El Gouna FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Alaa Shaaban": {
-      "equipe": "El Gouna FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Ali El Zahdi": {
-      "equipe": "El Gouna FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Mohamed Shokry": {
-      "equipe": "AL Masry",
+    "Abdulla Saleh": {
+      "equipe": "Ajman",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -214,8 +104,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Ahmed Abd El Fattah Sharaf": {
-      "equipe": "AL Masry",
+    "Mohammad Juma": {
+      "equipe": "Ajman",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -224,8 +114,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Salah Mohsen": {
-      "equipe": "AL Masry",
+    "Abdelrahman Rakan": {
+      "equipe": "Ajman",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -234,8 +124,118 @@
       "remplace": true,
       "xG": 0.0
     },
-    "A. Sawafta": {
-      "equipe": "AL Masry",
+    "A. Al Hosani": {
+      "equipe": "Ajman",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Vitor Vargas": {
+      "equipe": "Ajman",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "G. Zajkov": {
+      "equipe": "Ajman",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Yuri Matias": {
+      "equipe": "Ajman",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Suliman": {
+      "equipe": "Ajman",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Victor Hugo": {
+      "equipe": "Ajman",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Mittache": {
+      "equipe": "Ajman",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "I. Moumen": {
+      "equipe": "Ajman",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Lourency": {
+      "equipe": "Ajman",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Victor Henrique": {
+      "equipe": "Ajman",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Saad El Hadani": {
+      "equipe": "Ajman",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Suhail Abdulla": {
+      "equipe": "Al-Wasl FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -244,8 +244,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Ahmed El Armouty": {
-      "equipe": "AL Masry",
+    "Renato Júnior": {
+      "equipe": "Al-Wasl FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -254,8 +254,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Hassan Ali": {
-      "equipe": "AL Masry",
+    "S. Ivković": {
+      "equipe": "Al-Wasl FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -264,8 +264,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mohamed Hashem": {
-      "equipe": "AL Masry",
+    "Abdulrahman Saleh": {
+      "equipe": "Al-Wasl FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -274,8 +274,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Karim El Eraki": {
-      "equipe": "AL Masry",
+    "Mohamed Ali": {
+      "equipe": "Al-Wasl FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -284,8 +284,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mahmoud Hamdy": {
-      "equipe": "AL Masry",
+    "Rodrigo": {
+      "equipe": "Al-Wasl FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -294,8 +294,68 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mohamed El Sayed": {
-      "equipe": "AL Masry",
+    "B. Palacios": {
+      "equipe": "Al-Wasl FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Cameron Puertas": {
+      "equipe": "Al-Wasl FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Saldanha": {
+      "equipe": "Al-Wasl FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "R. Tapia": {
+      "equipe": "Al-Wasl FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Fábio Lima": {
+      "equipe": "Al-Wasl FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Gabriel Vareta": {
+      "equipe": "Al-Wasl FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "D. Horkaš": {
+      "equipe": "Al-Wasl FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -304,8 +364,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Youssef El Gohary": {
-      "equipe": "AL Masry",
+    "Hugo": {
+      "equipe": "Al-Wasl FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -314,8 +374,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "B. El Mohamady": {
-      "equipe": "AL Masry",
+    "Adryelson": {
+      "equipe": "Al-Wasl FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -324,8 +384,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Mostafa Al Aash": {
-      "equipe": "AL Masry",
+    "S. Bouftini": {
+      "equipe": "Al-Wasl FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -334,28 +394,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Amr El Saadawy": {
-      "equipe": "AL Masry",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 1,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Yassin El Mallah": {
-      "equipe": "AL Masry",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 1,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Mohamed Makhlouf": {
-      "equipe": "AL Masry",
+    "Pedro Malheiro": {
+      "equipe": "Al-Wasl FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -364,28 +404,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "M. Temine": {
-      "equipe": "AL Masry",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "K. Toual": {
-      "equipe": "AL Masry",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
-      "passes_d": 1,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "A. Ziani": {
-      "equipe": "AL Masry",
+    "Serginho": {
+      "equipe": "Al-Wasl FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -394,12 +414,52 @@
       "remplace": false,
       "xG": 0.0
     },
-    "A. Sulieman": {
-      "equipe": "AL Masry",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
+    "N. Giménez": {
+      "equipe": "Al-Wasl FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
       "passes_d": 0,
-      "buts": 1,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Popoola": {
+      "equipe": "Al-Wasl FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Sidibe": {
+      "equipe": "Al-Wasl FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Ali Saleh": {
+      "equipe": "Al-Wasl FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "M. Taremi": {
+      "equipe": "Al-Wasl FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
