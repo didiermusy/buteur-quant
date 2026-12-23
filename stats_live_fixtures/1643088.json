@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643088,
-  "maj_ts": 1798044723,
-  "maj_iso": "2026-12-23T16:52:03.045620+00:00",
+  "maj_ts": 1798044843,
+  "maj_iso": "2026-12-23T16:54:03.588445+00:00",
   "joueurs": {
     "Bilal Yousef": {
       "equipe": "Ajman",
@@ -196,8 +196,8 @@
     },
     "I. Moumen": {
       "equipe": "Ajman",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_cadres": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -227,7 +227,7 @@
     "Saad El Hadani": {
       "equipe": "Ajman",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 1,
