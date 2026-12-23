@@ -1,0 +1,418 @@
+{
+  "source": "api-football",
+  "fixture_id": 1598121,
+  "maj_ts": 1798027322,
+  "maj_iso": "2026-12-23T12:02:02.096314+00:00",
+  "joueurs": {
+    "T. Rattanapoom": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Teerasak Phukab": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "N. Naksawat": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "A. Meethoum": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "S. Chatthong": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "C. Boonloet": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "A. Boodjinda": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Caíque": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Peenagatapho": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "W. Playnum": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "J. Giraldo": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Pablo Dias De Souza Almeida": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "R. Maikami": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "W. Weidersjoe": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "I. Enomoto": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "B. Davis": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Doloh": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Willian Lira": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Yaemsaen": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "C. Wangthaphan": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "J. Wachpirom": {
+      "equipe": "Uthai Thani",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Sebas Moyano": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Warthana Detthong": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "C. Bootprom": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "N. Etheridge": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "U. Radaković": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "K. Dougall": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "P. Hemviboon": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "J. Praisuwan": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "T. Chotmuangpak": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "P. Sookjitthammakul": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "T. Bunmathan": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Haiprakhon": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Schimmer": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Bissoli": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Yodsangwal": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "N. Weerawatnodom": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "I. Sanron": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Phonphithak Rungrueang": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "N. Rattanasuwan": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Darlan": {
+      "equipe": "Buriram United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    }
+  }
+}

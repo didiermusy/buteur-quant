@@ -1200,3 +1200,16 @@ urllib.error.HTTPError: HTTP Error 403: Forbidden
 [2026-12-23T12:00:05.572967+00:00] fixture=1651177 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
 [2026-12-23T12:00:05.859458+00:00] fixture=1651178 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
 [2026-12-23T12:00:06.145870+00:00] fixture=1655919 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T12:02:01.808117+00:00] fixture=1598120 status=1H rc=0 OK: 46 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=600/7500, api_rem=6538)
+[2026-12-23T12:02:02.117305+00:00] fixture=1598121 status=1H rc=0 OK: 41 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=601/7500, api_rem=6537)
+[2026-12-23T12:02:02.421171+00:00] fixture=1622897 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T12:02:03.037284+00:00] fixture=1649620 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T12:02:03.392289+00:00] fixture=1649622 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T12:02:03.690239+00:00] fixture=1651179 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T12:02:04.692266+00:00] fixture=1651180 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T12:02:05.337723+00:00] fixture=1654409 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T12:02:05.627603+00:00] fixture=1598119 status=2H rc=0 OK: 45 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=608/7500, api_rem=6530)
+[2026-12-23T12:02:05.941823+00:00] fixture=1650667 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T12:02:06.245499+00:00] fixture=1650668 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T12:02:06.540792+00:00] fixture=1651177 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T12:02:07.092430+00:00] fixture=1651178 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
