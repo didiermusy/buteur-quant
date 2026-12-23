@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643088,
-  "maj_ts": 1798042922,
-  "maj_iso": "2026-12-23T16:22:02.014419+00:00",
+  "maj_ts": 1798043042,
+  "maj_iso": "2026-12-23T16:24:02.957829+00:00",
   "joueurs": {
     "Bilal Yousef": {
       "equipe": "Ajman",
@@ -407,7 +407,7 @@
     "Serginho": {
       "equipe": "Al-Wasl FC",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
