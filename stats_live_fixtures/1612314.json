@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1612314,
-  "maj_ts": 1798051443,
-  "maj_iso": "2026-12-23T18:44:03.261539+00:00",
+  "maj_ts": 1798051563,
+  "maj_iso": "2026-12-23T18:46:03.012590+00:00",
   "joueurs": {
     "Omar Mohsen": {
       "equipe": "Smouha SC",
@@ -197,7 +197,7 @@
     "P. Badji": {
       "equipe": "Smouha SC",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 1,
