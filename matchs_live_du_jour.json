@@ -80,6 +80,11 @@
     "match": "Erzurumspor FK - Antalyaspor"
   },
   {
+    "fixture_id": "1590126",
+    "status": "2H",
+    "match": "Laci - Skenderbeu Korce"
+  },
+  {
     "fixture_id": "1598121",
     "status": "2H",
     "match": "Uthai Thani - Buriram United"
@@ -93,6 +98,11 @@
     "fixture_id": "1604104",
     "status": "2H",
     "match": "Al Najma - Al Saqer"
+  },
+  {
+    "fixture_id": "1604106",
+    "status": "2H",
+    "match": "Al Jabalain - Al-Adalah"
   },
   {
     "fixture_id": "1622897",
