@@ -25,9 +25,9 @@
     "match": "Partizani - AF Elbasani"
   },
   {
-    "fixture_id": "1601157",
+    "fixture_id": "1601169",
     "status": "2H",
-    "match": "Johor Darul Takzim FC - Selangor"
+    "match": "Terengganu - Kuching FA"
   },
   {
     "fixture_id": "1604104",
@@ -43,6 +43,16 @@
     "fixture_id": "1628415",
     "status": "2H",
     "match": "Korabi Peshkopi - FK Kukesi"
+  },
+  {
+    "fixture_id": "1630599",
+    "status": "2H",
+    "match": "Red Arrows - Kabwe Warriors"
+  },
+  {
+    "fixture_id": "1630698",
+    "status": "2H",
+    "match": "Nkana - Konkola Blades"
   },
   {
     "fixture_id": "1632561",
@@ -100,9 +110,9 @@
     "match": "Kitchee U22 - Kowloon City U22"
   },
   {
-    "fixture_id": "1651180",
+    "fixture_id": "1654180",
     "status": "2H",
-    "match": "Naft Masjed Soleyman - Havadar"
+    "match": "Aris Thessalonikis - Niki Volos"
   },
   {
     "fixture_id": "1654400",
