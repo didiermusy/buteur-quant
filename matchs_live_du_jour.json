@@ -40,6 +40,11 @@
     "match": "Korabi Peshkopi - FK Kukesi"
   },
   {
+    "fixture_id": "1630599",
+    "status": "1H",
+    "match": "Red Arrows - Kabwe Warriors"
+  },
+  {
     "fixture_id": "1630698",
     "status": "1H",
     "match": "Nkana - Konkola Blades"
@@ -68,11 +73,6 @@
     "fixture_id": "1641327",
     "status": "1H",
     "match": "Sidama Bunna - Ethiopian Medhin"
-  },
-  {
-    "fixture_id": "1642038",
-    "status": "1H",
-    "match": "Reyady Abaseya - Al Ansar"
   },
   {
     "fixture_id": "1643083",
