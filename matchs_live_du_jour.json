@@ -50,6 +50,11 @@
     "match": "Lugazi - Kataka"
   },
   {
+    "fixture_id": "1635383",
+    "status": "2H",
+    "match": "Ntugasaze - UPDF"
+  },
+  {
     "fixture_id": "1642038",
     "status": "2H",
     "match": "Reyady Abaseya - Al Ansar"
@@ -80,8 +85,8 @@
     "match": "Naft Masjed Soleyman - Havadar"
   },
   {
-    "fixture_id": "1651182",
+    "fixture_id": "1654400",
     "status": "2H",
-    "match": "Shahin Bandar Ameri - Be'sat Kermanshah"
+    "match": "Erzurumspor FK - Antalyaspor"
   }
 ]
