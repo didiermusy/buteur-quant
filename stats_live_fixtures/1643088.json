@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643088,
-  "maj_ts": 1798047002,
-  "maj_iso": "2026-12-23T17:30:02.955705+00:00",
+  "maj_ts": 1798047123,
+  "maj_iso": "2026-12-23T17:32:03.562186+00:00",
   "joueurs": {
     "Bilal Yousef": {
       "equipe": "Ajman",
@@ -156,10 +156,10 @@
     },
     "Yuri Matias": {
       "equipe": "Ajman",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
+      "tirs_cadres": 2,
+      "tirs_totaux": 2,
       "passes_d": 0,
-      "buts": 0,
+      "buts": 1,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
