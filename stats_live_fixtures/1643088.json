@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643088,
-  "maj_ts": 1798042682,
-  "maj_iso": "2026-12-23T16:18:02.414430+00:00",
+  "maj_ts": 1798042802,
+  "maj_iso": "2026-12-23T16:20:02.200761+00:00",
   "joueurs": {
     "Bilal Yousef": {
       "equipe": "Ajman",
@@ -197,7 +197,7 @@
     "I. Moumen": {
       "equipe": "Ajman",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
