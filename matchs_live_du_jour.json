@@ -1,23 +1,8 @@
 [
   {
-    "fixture_id": "1607491",
-    "status": "1H",
-    "match": "AS Marsa - Club Africain"
-  },
-  {
     "fixture_id": "1619560",
     "status": "1H",
     "match": "Inter Star - Le Messager Ngozi"
-  },
-  {
-    "fixture_id": "1630599",
-    "status": "1H",
-    "match": "Red Arrows - Kabwe Warriors"
-  },
-  {
-    "fixture_id": "1630698",
-    "status": "1H",
-    "match": "Nkana - Konkola Blades"
   },
   {
     "fixture_id": "1649621",
@@ -88,10 +73,5 @@
     "fixture_id": "1651182",
     "status": "2H",
     "match": "Shahin Bandar Ameri - Be'sat Kermanshah"
-  },
-  {
-    "fixture_id": "1654409",
-    "status": "2H",
-    "match": "Sivasspor - Samsunspor"
   }
 ]
