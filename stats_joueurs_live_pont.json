@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643084,
-  "maj_ts": 1798035725,
-  "maj_iso": "2026-12-23T14:22:05.162993+00:00",
+  "maj_ts": 1798035845,
+  "maj_iso": "2026-12-23T14:24:05.710480+00:00",
   "joueurs": {
     "Hamad Almansoori": {
       "equipe": "Al-Ittihad Kalba",
@@ -187,7 +187,7 @@
     "Saile": {
       "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 0,
-      "tirs_totaux": 2,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -217,7 +217,7 @@
     "A. Noorollahi": {
       "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 1,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
