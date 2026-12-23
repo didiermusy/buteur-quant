@@ -15,6 +15,11 @@
     "match": "Al Najma - Al Saqer"
   },
   {
+    "fixture_id": "1604106",
+    "status": "1H",
+    "match": "Al Jabalain - Al-Adalah"
+  },
+  {
     "fixture_id": "1619560",
     "status": "1H",
     "match": "Inter Star - Le Messager Ngozi"
@@ -28,11 +33,6 @@
     "fixture_id": "1642038",
     "status": "1H",
     "match": "Reyady Abaseya - Al Ansar"
-  },
-  {
-    "fixture_id": "1649620",
-    "status": "1H",
-    "match": "Mes Shahr-e Babak - Esteghlal Khuzestan"
   },
   {
     "fixture_id": "1649622",
@@ -73,10 +73,5 @@
     "fixture_id": "1651177",
     "status": "2H",
     "match": "Mes Soongoun - Novin Ahvaz"
-  },
-  {
-    "fixture_id": "1651178",
-    "status": "2H",
-    "match": "Niroye Zamini - Naft Bandar Abbas"
   }
 ]
