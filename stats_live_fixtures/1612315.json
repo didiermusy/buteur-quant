@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1612315,
-  "maj_ts": 1798054564,
-  "maj_iso": "2026-12-23T19:36:04.160116+00:00",
+  "maj_ts": 1798054683,
+  "maj_iso": "2026-12-23T19:38:03.721126+00:00",
   "joueurs": {
     "Khaled Stouhi": {
       "equipe": "El Geish",
@@ -187,7 +187,7 @@
     "Islam Mohareb": {
       "equipe": "El Geish",
       "tirs_cadres": 1,
-      "tirs_totaux": 2,
+      "tirs_totaux": 3,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
