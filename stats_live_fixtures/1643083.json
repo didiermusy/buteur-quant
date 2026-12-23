@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643083,
-  "maj_ts": 1798035964,
-  "maj_iso": "2026-12-23T14:26:04.580657+00:00",
+  "maj_ts": 1798036085,
+  "maj_iso": "2026-12-23T14:28:05.190756+00:00",
   "joueurs": {
     "Saad Farid": {
       "equipe": "Hatta SC",
@@ -456,8 +456,8 @@
     },
     "E. Maouhoub": {
       "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 2,
+      "tirs_cadres": 1,
+      "tirs_totaux": 3,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
