@@ -15,6 +15,11 @@
     "match": "Johor Darul Takzim FC - Selangor"
   },
   {
+    "fixture_id": "1601169",
+    "status": "1H",
+    "match": "Terengganu - Kuching FA"
+  },
+  {
     "fixture_id": "1604104",
     "status": "1H",
     "match": "Al Najma - Al Saqer"
@@ -40,6 +45,26 @@
     "match": "Al Hilal Omdurman - Gicumbi"
   },
   {
+    "fixture_id": "1635381",
+    "status": "1H",
+    "match": "Kigezi HomeBoyz - Blacks Power"
+  },
+  {
+    "fixture_id": "1635382",
+    "status": "1H",
+    "match": "Lugazi - Kataka"
+  },
+  {
+    "fixture_id": "1635383",
+    "status": "1H",
+    "match": "Ntugasaze - UPDF"
+  },
+  {
+    "fixture_id": "1641327",
+    "status": "1H",
+    "match": "Sidama Bunna - Ethiopian Medhin"
+  },
+  {
     "fixture_id": "1642038",
     "status": "1H",
     "match": "Reyady Abaseya - Al Ansar"
@@ -55,6 +80,11 @@
     "match": "Al-Ittihad Kalba - Baniyas SC"
   },
   {
+    "fixture_id": "1649643",
+    "status": "1H",
+    "match": "Al Salt - Doqarah"
+  },
+  {
     "fixture_id": "1650669",
     "status": "1H",
     "match": "North District U22 - Lee Man Warriors U22"
@@ -63,6 +93,11 @@
     "fixture_id": "1650670",
     "status": "1H",
     "match": "Kitchee U22 - Kowloon City U22"
+  },
+  {
+    "fixture_id": "1654400",
+    "status": "1H",
+    "match": "Erzurumspor FK - Antalyaspor"
   },
   {
     "fixture_id": "1598120",
