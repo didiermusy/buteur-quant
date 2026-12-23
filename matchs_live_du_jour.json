@@ -1,10 +1,5 @@
 [
   {
-    "fixture_id": "1590127",
-    "status": "1H",
-    "match": "Partizani - AF Elbasani"
-  },
-  {
     "fixture_id": "1601169",
     "status": "1H",
     "match": "Terengganu - Kuching FA"
@@ -103,6 +98,11 @@
     "fixture_id": "1622897",
     "status": "2H",
     "match": "Persib Bandung - Bhayangkara FC"
+  },
+  {
+    "fixture_id": "1642038",
+    "status": "2H",
+    "match": "Reyady Abaseya - Al Ansar"
   },
   {
     "fixture_id": "1649620",
