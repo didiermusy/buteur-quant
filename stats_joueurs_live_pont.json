@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1612313,
-  "maj_ts": 1798038243,
-  "maj_iso": "2026-12-23T15:04:03.293461+00:00",
+  "maj_ts": 1798038362,
+  "maj_iso": "2026-12-23T15:06:02.509145+00:00",
   "joueurs": {
     "Mohamed Reda": {
       "equipe": "El Gouna FC",
@@ -376,8 +376,8 @@
     },
     "K. Toual": {
       "equipe": "AL Masry",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
