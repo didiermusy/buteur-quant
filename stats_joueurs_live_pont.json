@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598119,
-  "maj_ts": 1798027565,
-  "maj_iso": "2026-12-23T12:06:05.244255+00:00",
+  "maj_ts": 1798027685,
+  "maj_iso": "2026-12-23T12:08:05.064762+00:00",
   "joueurs": {
     "Yingyong Butngam": {
       "equipe": "Rasi Salai United",
@@ -226,10 +226,10 @@
     },
     "Ricardo Cardoso": {
       "equipe": "Rasi Salai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_cadres": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
-      "buts": 0,
+      "buts": 1,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0

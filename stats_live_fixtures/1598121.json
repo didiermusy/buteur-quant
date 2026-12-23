@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598121,
-  "maj_ts": 1798027562,
-  "maj_iso": "2026-12-23T12:06:02.919704+00:00",
+  "maj_ts": 1798027682,
+  "maj_iso": "2026-12-23T12:08:02.584654+00:00",
   "joueurs": {
     "T. Rattanapoom": {
       "equipe": "Uthai Thani",
@@ -157,7 +157,7 @@
     "B. Davis": {
       "equipe": "Uthai Thani",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
