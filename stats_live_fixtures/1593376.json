@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1593376,
-  "maj_ts": 1798049042,
-  "maj_iso": "2026-12-23T18:04:02.434943+00:00",
+  "maj_ts": 1798049162,
+  "maj_iso": "2026-12-23T18:06:02.993644+00:00",
   "joueurs": {
     "S. Ortega": {
       "equipe": "Olympiakos Piraeus",
@@ -446,8 +446,8 @@
     },
     "Zini": {
       "equipe": "AEK Athens FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 2,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
