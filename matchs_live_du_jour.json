@@ -5,6 +5,11 @@
     "match": "Southern District U22 - Hong Kong Rangers U22"
   },
   {
+    "fixture_id": "1650668",
+    "status": "1H",
+    "match": "Shatin U22 - Tai Po U22"
+  },
+  {
     "fixture_id": "1651177",
     "status": "1H",
     "match": "Mes Soongoun - Novin Ahvaz"
@@ -13,16 +18,6 @@
     "fixture_id": "1651178",
     "status": "1H",
     "match": "Niroye Zamini - Naft Bandar Abbas"
-  },
-  {
-    "fixture_id": "1654397",
-    "status": "1H",
-    "match": "Bandırmaspor - Gençlerbirliği S.K."
-  },
-  {
-    "fixture_id": "1655918",
-    "status": "1H",
-    "match": "Shimizu S-pulse - Kashima"
   },
   {
     "fixture_id": "1655919",
