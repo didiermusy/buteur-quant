@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643088,
-  "maj_ts": 1798046163,
-  "maj_iso": "2026-12-23T17:16:03.134421+00:00",
+  "maj_ts": 1798046283,
+  "maj_iso": "2026-12-23T17:18:03.103826+00:00",
   "joueurs": {
     "Bilal Yousef": {
       "equipe": "Ajman",
@@ -306,10 +306,10 @@
     },
     "Cameron Puertas": {
       "equipe": "Al-Wasl FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
-      "buts": 0,
+      "buts": 1,
       "cartons_jaunes": 0,
       "remplace": true,
       "xG": 0.0
