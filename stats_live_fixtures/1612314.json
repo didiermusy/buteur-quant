@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1612314,
-  "maj_ts": 1798053962,
-  "maj_iso": "2026-12-23T19:26:02.924440+00:00",
+  "maj_ts": 1798054083,
+  "maj_iso": "2026-12-23T19:28:03.249658+00:00",
   "joueurs": {
     "Omar Mohsen": {
       "equipe": "Smouha SC",
@@ -236,8 +236,8 @@
     },
     "Eyad El Askalany": {
       "equipe": "Pyramids FC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -257,7 +257,7 @@
     "Mahmoud Saber": {
       "equipe": "Pyramids FC",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
