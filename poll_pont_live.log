@@ -4121,3 +4121,12 @@ urllib.error.HTTPError: HTTP Error 403: Forbidden
 [2026-12-23T21:22:04.350723+00:00] fixture=1657500 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
 [2026-12-23T21:22:04.632878+00:00] fixture=1659617 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
 [2026-12-23T21:22:04.913514+00:00] fixture=1659618 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T21:24:02.585830+00:00] fixture=1556922 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T21:24:02.872543+00:00] fixture=1557101 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T21:24:03.189268+00:00] fixture=1557105 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T21:24:03.488124+00:00] fixture=1557840 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T21:24:03.798911+00:00] fixture=1557843 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T21:24:04.100903+00:00] fixture=1576572 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T21:24:04.395400+00:00] fixture=1657500 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T21:24:04.681703+00:00] fixture=1659617 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T21:24:04.960351+00:00] fixture=1659618 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
