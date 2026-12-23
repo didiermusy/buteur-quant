@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1593376,
-  "maj_ts": 1798054322,
-  "maj_iso": "2026-12-23T19:32:02.756786+00:00",
+  "maj_ts": 1798054442,
+  "maj_iso": "2026-12-23T19:34:02.752224+00:00",
   "joueurs": {
     "S. Ortega": {
       "equipe": "Olympiakos Piraeus",
@@ -407,7 +407,7 @@
     "A. Koita": {
       "equipe": "AEK Athens FC",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
