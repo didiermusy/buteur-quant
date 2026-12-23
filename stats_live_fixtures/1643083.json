@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643083,
-  "maj_ts": 1798032125,
-  "maj_iso": "2026-12-23T13:22:05.433149+00:00",
+  "maj_ts": 1798032245,
+  "maj_iso": "2026-12-23T13:24:05.145297+00:00",
   "joueurs": {
     "Saad Farid": {
       "equipe": "Hatta SC",
@@ -397,7 +397,7 @@
     "P. Guèye": {
       "equipe": "Dubai United",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -406,8 +406,8 @@
     },
     "M. Dahoud": {
       "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_cadres": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
