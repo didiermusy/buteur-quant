@@ -1,10 +1,5 @@
 [
   {
-    "fixture_id": "1601169",
-    "status": "1H",
-    "match": "Terengganu - Kuching FA"
-  },
-  {
     "fixture_id": "1607491",
     "status": "1H",
     "match": "AS Marsa - Club Africain"
@@ -33,11 +28,6 @@
     "fixture_id": "1635381",
     "status": "1H",
     "match": "Kigezi HomeBoyz - Blacks Power"
-  },
-  {
-    "fixture_id": "1635382",
-    "status": "1H",
-    "match": "Lugazi - Kataka"
   },
   {
     "fixture_id": "1635383",
@@ -110,14 +100,14 @@
     "match": "Reyady Abaseya - Al Ansar"
   },
   {
-    "fixture_id": "1649622",
-    "status": "2H",
-    "match": "Malavan - Esteghlal FC"
-  },
-  {
     "fixture_id": "1650669",
     "status": "2H",
     "match": "North District U22 - Lee Man Warriors U22"
+  },
+  {
+    "fixture_id": "1650670",
+    "status": "2H",
+    "match": "Kitchee U22 - Kowloon City U22"
   },
   {
     "fixture_id": "1651180",
