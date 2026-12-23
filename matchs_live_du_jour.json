@@ -30,8 +30,18 @@
     "match": "Stranraer - Annan Athletic"
   },
   {
+    "fixture_id": "1657500",
+    "status": "2H",
+    "match": "FAR Rabat - Amal Tiznit"
+  },
+  {
     "fixture_id": "1659617",
     "status": "2H",
     "match": "Portmore United - Cavalier"
+  },
+  {
+    "fixture_id": "1659618",
+    "status": "2H",
+    "match": "Tivoli Gardens - Treasure Beach"
   }
 ]
