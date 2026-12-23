@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643084,
-  "maj_ts": 1798036805,
-  "maj_iso": "2026-12-23T14:40:05.192174+00:00",
+  "maj_ts": 1798036925,
+  "maj_iso": "2026-12-23T14:42:05.621975+00:00",
   "joueurs": {
     "Hamad Almansoori": {
       "equipe": "Al-Ittihad Kalba",
@@ -170,7 +170,7 @@
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
