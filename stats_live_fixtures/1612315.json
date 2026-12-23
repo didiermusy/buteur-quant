@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1612315,
-  "maj_ts": 1798051563,
-  "maj_iso": "2026-12-23T18:46:03.467875+00:00",
+  "maj_ts": 1798051682,
+  "maj_iso": "2026-12-23T18:48:02.970468+00:00",
   "joueurs": {
     "Khaled Stouhi": {
       "equipe": "El Geish",
@@ -137,7 +137,7 @@
     "Amro Tarek": {
       "equipe": "El Geish",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -160,7 +160,7 @@
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
