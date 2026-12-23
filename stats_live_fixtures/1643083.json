@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643083,
-  "maj_ts": 1798036324,
-  "maj_iso": "2026-12-23T14:32:04.856830+00:00",
+  "maj_ts": 1798036445,
+  "maj_iso": "2026-12-23T14:34:05.305703+00:00",
   "joueurs": {
     "Saad Farid": {
       "equipe": "Hatta SC",
@@ -326,8 +326,8 @@
     },
     "C. Nana": {
       "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
