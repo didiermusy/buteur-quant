@@ -1,5 +1,10 @@
 [
   {
+    "fixture_id": "1632499",
+    "status": "1H",
+    "match": "AS Kigali - APR"
+  },
+  {
     "fixture_id": "1643088",
     "status": "1H",
     "match": "Ajman - Al-Wasl FC"
@@ -58,5 +63,10 @@
     "fixture_id": "1645890",
     "status": "2H",
     "match": "Colombe - Canon"
+  },
+  {
+    "fixture_id": "1654182",
+    "status": "2H",
+    "match": "OFI - Asteras Tripolis"
   }
 ]
