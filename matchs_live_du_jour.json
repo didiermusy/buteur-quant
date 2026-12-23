@@ -10,8 +10,18 @@
     "match": "Vllaznia Shkodër - Vora"
   },
   {
+    "fixture_id": "1593376",
+    "status": "2H",
+    "match": "Olympiakos Piraeus - AEK Athens FC"
+  },
+  {
     "fixture_id": "1654402",
     "status": "2H",
     "match": "Galatasaray - Muş Sport Klübü"
+  },
+  {
+    "fixture_id": "1657499",
+    "status": "2H",
+    "match": "Maghreb Fès - Moghreb Tetouan"
   }
 ]
