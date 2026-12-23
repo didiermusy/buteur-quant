@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643084,
-  "maj_ts": 1798030805,
-  "maj_iso": "2026-12-23T13:00:05.995684+00:00",
+  "maj_ts": 1798032005,
+  "maj_iso": "2026-12-23T13:20:05.323845+00:00",
   "joueurs": {
     "Hamad Almansoori": {
       "equipe": "Al-Ittihad Kalba",
@@ -207,7 +207,7 @@
     "S. Ghoddos": {
       "equipe": "Al-Ittihad Kalba",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -397,7 +397,7 @@
     "A. Gʻaniyev": {
       "equipe": "Baniyas SC",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -407,7 +407,7 @@
     "S. Godwin": {
       "equipe": "Baniyas SC",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -417,7 +417,7 @@
     "Y. Niakaté": {
       "equipe": "Baniyas SC",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
