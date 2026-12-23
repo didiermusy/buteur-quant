@@ -35,6 +35,11 @@
     "match": "Korabi Peshkopi - FK Kukesi"
   },
   {
+    "fixture_id": "1632561",
+    "status": "1H",
+    "match": "Al Hilal Omdurman - Gicumbi"
+  },
+  {
     "fixture_id": "1642038",
     "status": "1H",
     "match": "Reyady Abaseya - Al Ansar"
@@ -68,6 +73,11 @@
     "fixture_id": "1649620",
     "status": "2H",
     "match": "Mes Shahr-e Babak - Esteghlal Khuzestan"
+  },
+  {
+    "fixture_id": "1649622",
+    "status": "2H",
+    "match": "Malavan - Esteghlal FC"
   },
   {
     "fixture_id": "1651179",
