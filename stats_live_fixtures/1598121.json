@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598121,
-  "maj_ts": 1798027922,
-  "maj_iso": "2026-12-23T12:12:02.234894+00:00",
+  "maj_ts": 1798028042,
+  "maj_iso": "2026-12-23T12:14:02.893919+00:00",
   "joueurs": {
     "T. Rattanapoom": {
       "equipe": "Uthai Thani",
@@ -136,10 +136,10 @@
     },
     "W. Weidersjoe": {
       "equipe": "Uthai Thani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
-      "buts": 0,
+      "buts": 1,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
@@ -178,7 +178,7 @@
       "equipe": "Uthai Thani",
       "tirs_cadres": 1,
       "tirs_totaux": 2,
-      "passes_d": 0,
+      "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
