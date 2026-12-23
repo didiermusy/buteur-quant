@@ -45,6 +45,16 @@
     "match": "Korabi Peshkopi - FK Kukesi"
   },
   {
+    "fixture_id": "1632561",
+    "status": "2H",
+    "match": "Al Hilal Omdurman - Gicumbi"
+  },
+  {
+    "fixture_id": "1635381",
+    "status": "2H",
+    "match": "Kigezi HomeBoyz - Blacks Power"
+  },
+  {
     "fixture_id": "1635382",
     "status": "2H",
     "match": "Lugazi - Kataka"
@@ -53,6 +63,11 @@
     "fixture_id": "1635383",
     "status": "2H",
     "match": "Ntugasaze - UPDF"
+  },
+  {
+    "fixture_id": "1641327",
+    "status": "2H",
+    "match": "Sidama Bunna - Ethiopian Medhin"
   },
   {
     "fixture_id": "1642038",
@@ -68,6 +83,11 @@
     "fixture_id": "1643084",
     "status": "2H",
     "match": "Al-Ittihad Kalba - Baniyas SC"
+  },
+  {
+    "fixture_id": "1649643",
+    "status": "2H",
+    "match": "Al Salt - Doqarah"
   },
   {
     "fixture_id": "1650669",
