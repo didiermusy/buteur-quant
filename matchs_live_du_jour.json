@@ -10,9 +10,19 @@
     "match": "Uthai Thani - Buriram United"
   },
   {
+    "fixture_id": "1601157",
+    "status": "1H",
+    "match": "Johor Darul Takzim FC - Selangor"
+  },
+  {
     "fixture_id": "1622897",
     "status": "1H",
     "match": "Persib Bandung - Bhayangkara FC"
+  },
+  {
+    "fixture_id": "1642038",
+    "status": "1H",
+    "match": "Reyady Abaseya - Al Ansar"
   },
   {
     "fixture_id": "1649620",
