@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643083,
-  "maj_ts": 1798034646,
-  "maj_iso": "2026-12-23T14:04:06.564191+00:00",
+  "maj_ts": 1798035724,
+  "maj_iso": "2026-12-23T14:22:04.883218+00:00",
   "joueurs": {
     "Saad Farid": {
       "equipe": "Hatta SC",
@@ -107,7 +107,7 @@
     "Adham Khalid Ali Abdelhameed": {
       "equipe": "Hatta SC",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -157,7 +157,7 @@
     "A. Rchoq": {
       "equipe": "Hatta SC",
       "tirs_cadres": 3,
-      "tirs_totaux": 3,
+      "tirs_totaux": 4,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -166,8 +166,8 @@
     },
     "B. Faye": {
       "equipe": "Hatta SC",
-      "tirs_cadres": 1,
-      "tirs_totaux": 2,
+      "tirs_cadres": 2,
+      "tirs_totaux": 3,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -416,8 +416,8 @@
     },
     "S. Babicka": {
       "equipe": "Dubai United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -457,7 +457,7 @@
     "E. Maouhoub": {
       "equipe": "Dubai United",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
