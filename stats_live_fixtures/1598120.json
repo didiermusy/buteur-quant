@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598120,
-  "maj_ts": 1798027802,
-  "maj_iso": "2026-12-23T12:10:02.055859+00:00",
+  "maj_ts": 1798027921,
+  "maj_iso": "2026-12-23T12:12:01.887141+00:00",
   "joueurs": {
     "N. Jandke": {
       "equipe": "Sukhothai FC",
@@ -176,8 +176,8 @@
     },
     "Gustavo Apis": {
       "equipe": "Sukhothai FC",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
+      "tirs_cadres": 2,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 1,
@@ -227,7 +227,7 @@
     "Nathan Palafoz": {
       "equipe": "Sukhothai FC",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -436,8 +436,8 @@
     },
     "Raniel": {
       "equipe": "BG Pathum United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
