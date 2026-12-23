@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643083,
-  "maj_ts": 1798032725,
-  "maj_iso": "2026-12-23T13:32:05.495824+00:00",
+  "maj_ts": 1798032845,
+  "maj_iso": "2026-12-23T13:34:05.402851+00:00",
   "joueurs": {
     "Saad Farid": {
       "equipe": "Hatta SC",
@@ -90,7 +90,7 @@
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
