@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1612313,
-  "maj_ts": 1798042804,
-  "maj_iso": "2026-12-23T16:20:04.965265+00:00",
+  "maj_ts": 1798042924,
+  "maj_iso": "2026-12-23T16:22:04.820862+00:00",
   "joueurs": {
     "Mohamed Reda": {
       "equipe": "El Gouna FC",
@@ -367,7 +367,7 @@
     "M. Temine": {
       "equipe": "AL Masry",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,

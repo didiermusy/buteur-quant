@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643088,
-  "maj_ts": 1798042802,
-  "maj_iso": "2026-12-23T16:20:02.200761+00:00",
+  "maj_ts": 1798042922,
+  "maj_iso": "2026-12-23T16:22:02.014419+00:00",
   "joueurs": {
     "Bilal Yousef": {
       "equipe": "Ajman",
@@ -217,7 +217,7 @@
     "Victor Henrique": {
       "equipe": "Ajman",
       "tirs_cadres": 1,
-      "tirs_totaux": 2,
+      "tirs_totaux": 3,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
