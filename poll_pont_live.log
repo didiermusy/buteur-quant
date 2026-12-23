@@ -1740,3 +1740,18 @@ urllib.error.HTTPError: HTTP Error 403: Forbidden
 [2026-12-23T13:14:05.177884+00:00] fixture=1635382 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
 [2026-12-23T13:14:05.444749+00:00] fixture=1635383 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
 [2026-12-23T13:14:05.716748+00:00] fixture=1641327 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:02.248309+00:00] WARN: 29 matchs actifs, tronque a 14
+[2026-12-23T13:16:02.577723+00:00] fixture=1590126 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:02.860268+00:00] fixture=1590127 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:03.138794+00:00] fixture=1601169 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:03.435151+00:00] fixture=1607491 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:03.735895+00:00] fixture=1619560 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:04.013338+00:00] fixture=1628415 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:04.288091+00:00] fixture=1630599 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:04.564718+00:00] fixture=1630698 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:04.848549+00:00] fixture=1632561 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:05.148969+00:00] fixture=1635381 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:05.432343+00:00] fixture=1635382 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:05.734634+00:00] fixture=1635383 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:06.009610+00:00] fixture=1641327 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-23T13:16:06.282148+00:00] fixture=1643083 status=1H rc=0 OK: 46 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=1129/7500, api_rem=5972)
