@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1612313,
-  "maj_ts": 1798044363,
-  "maj_iso": "2026-12-23T16:46:03.605345+00:00",
+  "maj_ts": 1798044483,
+  "maj_iso": "2026-12-23T16:48:03.283081+00:00",
   "joueurs": {
     "Mohamed Reda": {
       "equipe": "El Gouna FC",
@@ -177,7 +177,7 @@
     "M. Egbemba": {
       "equipe": "El Gouna FC",
       "tirs_cadres": 1,
-      "tirs_totaux": 2,
+      "tirs_totaux": 3,
       "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -300,7 +300,7 @@
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
