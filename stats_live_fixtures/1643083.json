@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643083,
-  "maj_ts": 1798032965,
-  "maj_iso": "2026-12-23T13:36:05.255057+00:00",
+  "maj_ts": 1798034164,
+  "maj_iso": "2026-12-23T13:56:04.626390+00:00",
   "joueurs": {
     "Saad Farid": {
       "equipe": "Hatta SC",
@@ -116,8 +116,8 @@
     },
     "F. Ben Arbi": {
       "equipe": "Hatta SC",
-      "tirs_cadres": 1,
-      "tirs_totaux": 2,
+      "tirs_cadres": 2,
+      "tirs_totaux": 3,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -156,8 +156,8 @@
     },
     "A. Rchoq": {
       "equipe": "Hatta SC",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
+      "tirs_cadres": 2,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,

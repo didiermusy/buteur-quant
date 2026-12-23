@@ -1,11 +1,11 @@
 {
   "source": "api-football",
-  "fixture_id": 1598121,
-  "maj_ts": 1798033923,
-  "maj_iso": "2026-12-23T13:52:03.667748+00:00",
+  "fixture_id": 1643083,
+  "maj_ts": 1798034164,
+  "maj_iso": "2026-12-23T13:56:04.626390+00:00",
   "joueurs": {
-    "T. Rattanapoom": {
-      "equipe": "Uthai Thani",
+    "Saad Farid": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -14,8 +14,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Teerasak Phukab": {
-      "equipe": "Uthai Thani",
+    "D. Coulibaly": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -24,8 +24,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "N. Naksawat": {
-      "equipe": "Uthai Thani",
+    "Tahnoon Al Zaabi": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -34,8 +34,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "A. Meethoum": {
-      "equipe": "Uthai Thani",
+    "Hamdan Humaid Hasan Ahmed Albeshr": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -44,8 +44,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "S. Chatthong": {
-      "equipe": "Uthai Thani",
+    "Marzooq Rashed": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -54,8 +54,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "C. Boonloet": {
-      "equipe": "Uthai Thani",
+    "Khaled Ali": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -64,18 +64,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "A. Boodjinda": {
-      "equipe": "Uthai Thani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Caíque": {
-      "equipe": "Uthai Thani",
+    "I. Ali": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -84,8 +74,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "S. Peenagatapho": {
-      "equipe": "Uthai Thani",
+    "Anass Taouil": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -94,28 +84,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "W. Playnum": {
-      "equipe": "Uthai Thani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "J. Giraldo": {
-      "equipe": "Uthai Thani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Pablo Dias De Souza Almeida": {
-      "equipe": "Uthai Thani",
+    "Atiq Walid": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -124,8 +94,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "R. Maikami": {
-      "equipe": "Uthai Thani",
+    "Bruno Leonardo": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -134,18 +104,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "W. Weidersjoe": {
-      "equipe": "Uthai Thani",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 1,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "I. Enomoto": {
-      "equipe": "Uthai Thani",
+    "Adham Khalid Ali Abdelhameed": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -154,198 +114,18 @@
       "remplace": false,
       "xG": 0.0
     },
-    "B. Davis": {
-      "equipe": "Uthai Thani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "A. Doloh": {
-      "equipe": "Uthai Thani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Willian Lira": {
-      "equipe": "Uthai Thani",
-      "tirs_cadres": 1,
-      "tirs_totaux": 5,
-      "passes_d": 1,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "S. Yaemsaen": {
-      "equipe": "Uthai Thani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "C. Wangthaphan": {
-      "equipe": "Uthai Thani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "J. Wachpirom": {
-      "equipe": "Uthai Thani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Sebas Moyano": {
-      "equipe": "Buriram United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Warthana Detthong": {
-      "equipe": "Buriram United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "C. Bootprom": {
-      "equipe": "Buriram United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "N. Etheridge": {
-      "equipe": "Buriram United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "U. Radaković": {
-      "equipe": "Buriram United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "K. Dougall": {
-      "equipe": "Buriram United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "P. Hemviboon": {
-      "equipe": "Buriram United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "J. Praisuwan": {
-      "equipe": "Buriram United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "T. Chotmuangpak": {
-      "equipe": "Buriram United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "P. Sookjitthammakul": {
-      "equipe": "Buriram United",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "T. Bunmathan": {
-      "equipe": "Buriram United",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "S. Haiprakhon": {
-      "equipe": "Buriram United",
-      "tirs_cadres": 1,
-      "tirs_totaux": 2,
-      "passes_d": 1,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "S. Schimmer": {
-      "equipe": "Buriram United",
-      "tirs_cadres": 1,
+    "F. Ben Arbi": {
+      "equipe": "Hatta SC",
+      "tirs_cadres": 2,
       "tirs_totaux": 3,
       "passes_d": 0,
-      "buts": 1,
+      "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "Bissoli": {
-      "equipe": "Buriram United",
+    "J. Pedroza": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -354,18 +134,48 @@
       "remplace": false,
       "xG": 0.0
     },
-    "A. Yodsangwal": {
-      "equipe": "Buriram United",
+    "G. Ouahabi": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
-      "remplace": true,
+      "remplace": false,
       "xG": 0.0
     },
-    "N. Weerawatnodom": {
-      "equipe": "Buriram United",
+    "D. Simon": {
+      "equipe": "Hatta SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Rchoq": {
+      "equipe": "Hatta SC",
+      "tirs_cadres": 2,
+      "tirs_totaux": 2,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "B. Faye": {
+      "equipe": "Hatta SC",
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Omar Saeed": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -374,8 +184,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "I. Sanron": {
-      "equipe": "Buriram United",
+    "Rashid Mubarak": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -384,8 +194,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Phonphithak Rungrueang": {
-      "equipe": "Buriram United",
+    "Khalid Al Baloushi": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -394,8 +204,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "N. Rattanasuwan": {
-      "equipe": "Buriram United",
+    "Saeed Sulaiman": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -404,14 +214,254 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Darlan": {
-      "equipe": "Buriram United",
+    "Pedro Leao": {
+      "equipe": "Hatta SC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": true,
+      "xG": 0.0
+    },
+    "S. Jaziri": {
+      "equipe": "Hatta SC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Hamid Yahya": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Khalid Ali": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Samuel": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Habib Al Fardan": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Mohammed Yousuf Ghulam": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Baidi Diakite": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Majid Surour": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Hussain Abbas": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "M. Name": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "C. Nana": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "D. Ndembo-Michel": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Inayatullah Noor": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "S. Leković": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "B. Nagoro": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 1,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Puric": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "K. Kouadio": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "P. Guèye": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "M. Dahoud": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 1,
+      "tirs_totaux": 2,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Babicka": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Karimi": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Jonas Naafo": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Willy Semedo": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "E. Maouhoub": {
+      "equipe": "Dubai United",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
       "xG": 0.0
     }
   }

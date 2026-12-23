@@ -35,11 +35,6 @@
     "match": "Al Jabalain - Al-Adalah"
   },
   {
-    "fixture_id": "1622897",
-    "status": "2H",
-    "match": "Persib Bandung - Bhayangkara FC"
-  },
-  {
     "fixture_id": "1628415",
     "status": "2H",
     "match": "Korabi Peshkopi - FK Kukesi"
@@ -48,6 +43,11 @@
     "fixture_id": "1642038",
     "status": "2H",
     "match": "Reyady Abaseya - Al Ansar"
+  },
+  {
+    "fixture_id": "1643083",
+    "status": "2H",
+    "match": "Hatta SC - Dubai United"
   },
   {
     "fixture_id": "1650669",
