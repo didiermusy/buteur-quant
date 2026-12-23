@@ -5,21 +5,6 @@
     "match": "Ayr Utd - Morton"
   },
   {
-    "fixture_id": "1557101",
-    "status": "1H",
-    "match": "Alloa Athletic - East Fife"
-  },
-  {
-    "fixture_id": "1557105",
-    "status": "1H",
-    "match": "Ross County - Montrose"
-  },
-  {
-    "fixture_id": "1557840",
-    "status": "1H",
-    "match": "Elgin City - Forfar Athletic"
-  },
-  {
     "fixture_id": "1557843",
     "status": "1H",
     "match": "Stranraer - Annan Athletic"
@@ -43,5 +28,10 @@
     "fixture_id": "1659618",
     "status": "1H",
     "match": "Tivoli Gardens - Treasure Beach"
+  },
+  {
+    "fixture_id": "1556921",
+    "status": "2H",
+    "match": "Arbroath - Inverness CT"
   }
 ]
