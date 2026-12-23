@@ -35,11 +35,6 @@
     "match": "Kigezi HomeBoyz - Blacks Power"
   },
   {
-    "fixture_id": "1635382",
-    "status": "2H",
-    "match": "Lugazi - Kataka"
-  },
-  {
     "fixture_id": "1635383",
     "status": "2H",
     "match": "Ntugasaze - UPDF"
@@ -63,10 +58,5 @@
     "fixture_id": "1654180",
     "status": "2H",
     "match": "Aris Thessalonikis - Niki Volos"
-  },
-  {
-    "fixture_id": "1654400",
-    "status": "2H",
-    "match": "Erzurumspor FK - Antalyaspor"
   }
 ]
