@@ -5,11 +5,6 @@
     "match": "AL Masry - El Gouna FC"
   },
   {
-    "fixture_id": "1627346",
-    "status": "2H",
-    "match": "Wiliete - Petro de Luanda"
-  },
-  {
     "fixture_id": "1643088",
     "status": "2H",
     "match": "Ajman - Al-Wasl FC"
@@ -33,10 +28,5 @@
     "fixture_id": "1648566",
     "status": "2H",
     "match": "USFA - Rahimo"
-  },
-  {
-    "fixture_id": "1654181",
-    "status": "2H",
-    "match": "Kifisia - Kalamata"
   }
 ]

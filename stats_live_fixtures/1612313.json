@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1612313,
-  "maj_ts": 1798044961,
-  "maj_iso": "2026-12-23T16:56:01.815209+00:00",
+  "maj_ts": 1798045082,
+  "maj_iso": "2026-12-23T16:58:02.001060+00:00",
   "joueurs": {
     "Mohamed Reda": {
       "equipe": "El Gouna FC",
@@ -66,7 +66,7 @@
     },
     "Ahmed Gamal": {
       "equipe": "El Gouna FC",
-      "tirs_cadres": 1,
+      "tirs_cadres": 0,
       "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
