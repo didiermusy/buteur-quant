@@ -25,9 +25,19 @@
     "match": "Tanta SC - Kahraba Ismailia"
   },
   {
-    "fixture_id": "1649645",
+    "fixture_id": "1643085",
     "status": "1H",
-    "match": "Al Jazeera - Al Arabi"
+    "match": "Al Nasr - Khorfakkan"
+  },
+  {
+    "fixture_id": "1643152",
+    "status": "1H",
+    "match": "Bani Yas U23 - Ittihad Kalba U23"
+  },
+  {
+    "fixture_id": "1643158",
+    "status": "1H",
+    "match": "Al Wasl U23 - Ajman U23"
   },
   {
     "fixture_id": "1651181",
