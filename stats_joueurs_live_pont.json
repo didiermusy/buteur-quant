@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598122,
-  "maj_ts": 1798115523,
-  "maj_iso": "2026-12-24T12:32:03.364150+00:00",
+  "maj_ts": 1798115643,
+  "maj_iso": "2026-12-24T12:34:03.181218+00:00",
   "joueurs": {
     "N. Salae": {
       "equipe": "Pattani",
@@ -37,7 +37,7 @@
     "J. Phokhi": {
       "equipe": "Pattani",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
