@@ -1,11 +1,11 @@
 {
   "source": "api-football",
-  "fixture_id": 1643085,
-  "maj_ts": 1798117443,
-  "maj_iso": "2026-12-24T13:04:03.674659+00:00",
+  "fixture_id": 1598123,
+  "maj_ts": 1798117565,
+  "maj_iso": "2026-12-24T13:06:05.893821+00:00",
   "joueurs": {
-    "Salem Sultan": {
-      "equipe": "Al Nasr",
+    "A. Berg": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -14,8 +14,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "A. Toure": {
-      "equipe": "Al Nasr",
+    "Nuttasit Choosai": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -24,108 +24,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Hussain Mahdi": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Ahmed Raed Ali Al Shammari": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Moussa Ndiaye": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Wesley Delgado": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "S. Salem": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "I. Faiz": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Adli Mohamed": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "N. Chadli": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Mubarak Zamah": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Abdulla Idrees": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Ahmed Shambih": {
-      "equipe": "Al Nasr",
+    "K. Suklom": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -134,8 +34,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "João Moreira": {
-      "equipe": "Al Nasr",
+    "D. Schad": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -144,8 +44,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "A. Sanogo": {
-      "equipe": "Al Nasr",
+    "C. Clough": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -154,88 +54,88 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Felipe Motta": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "D. Petrović": {
-      "equipe": "Al Nasr",
+    "S. Singmui": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 1,
       "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Luís Felipe": {
+      "equipe": "Lamphun Warrior",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "B. Tapla": {
+      "equipe": "Lamphun Warrior",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "C. Tongkiri": {
+      "equipe": "Lamphun Warrior",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Rodrigo Maranhão": {
+      "equipe": "Lamphun Warrior",
+      "tirs_cadres": 0,
+      "tirs_totaux": 2,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Ralph": {
+      "equipe": "Lamphun Warrior",
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Anderson Chaves": {
+      "equipe": "Lamphun Warrior",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Mohammed Osman": {
+      "equipe": "Lamphun Warrior",
+      "tirs_cadres": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 1,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "Mohammad Abdulbasit": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "M. Marin": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "R. Mierez": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "A. Hrustić": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "M. Ghaedi": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "C. Bedia": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Ahmed Mahmoud": {
-      "equipe": "Khorfakkan",
+    "A. Suew": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -244,8 +144,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Yousef Al Ameri": {
-      "equipe": "Khorfakkan",
+    "Jonas Schwabe": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -254,8 +154,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Ahmed Barman": {
-      "equipe": "Khorfakkan",
+    "N. Noiwilai": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -264,8 +164,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "K. Al Hanae": {
-      "equipe": "Khorfakkan",
+    "N. Muangngam": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -274,8 +174,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "A. Nakach": {
-      "equipe": "Khorfakkan",
+    "W. Moonwong": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -284,8 +184,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Abdalla Al Naqbi": {
-      "equipe": "Khorfakkan",
+    "Abdulrahman Kelani Essadi": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -294,8 +194,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Rashid Ali": {
-      "equipe": "Khorfakkan",
+    "C. Ilić": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -304,8 +204,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Sultan Alzaabi": {
-      "equipe": "Khorfakkan",
+    "Ratthaphon Hommala": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -314,8 +214,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "R. Sarki": {
-      "equipe": "Khorfakkan",
+    "S. Suriyachai": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -324,8 +224,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "J. N&apos;Guessan": {
-      "equipe": "Khorfakkan",
+    "P. Thodsanit": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -334,28 +234,18 @@
       "remplace": true,
       "xG": 0.0
     },
-    "S. Seymor": {
-      "equipe": "Khorfakkan",
+    "K. Phatomakkakul": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
+      "cartons_jaunes": 1,
+      "remplace": false,
       "xG": 0.0
     },
-    "Rashid Abdalla": {
-      "equipe": "Khorfakkan",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Ahmed Al Hosani": {
-      "equipe": "Khorfakkan",
+    "J. Curran": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -364,8 +254,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "A. Jashak": {
-      "equipe": "Khorfakkan",
+    "Tarek Aggoun": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -374,8 +264,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Kayque Soares": {
-      "equipe": "Khorfakkan",
+    "D. Ting": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -384,8 +274,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "L. Haquín": {
-      "equipe": "Khorfakkan",
+    "S. van Wermeskerken": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -394,8 +284,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Rafael Pereira": {
-      "equipe": "Khorfakkan",
+    "T. Limwanasathian": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -404,8 +294,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "S. Amallah": {
-      "equipe": "Khorfakkan",
+    "S. Panthong": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -414,8 +304,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "A. Camara": {
-      "equipe": "Khorfakkan",
+    "R. Žulj": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -424,8 +314,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Aylton Boa Morte": {
-      "equipe": "Khorfakkan",
+    "E. Panya": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -434,8 +324,108 @@
       "remplace": false,
       "xG": 0.0
     },
-    "R. Vaca": {
-      "equipe": "Khorfakkan",
+    "T. Yoyoei": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "A. Promrak": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "P. Promjan": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "C. Poomkaew": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Bruno Mendes": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "S. Nonthasira": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "N. Lakhonphon": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Tana": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "K. Deeromram": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Kiatisak Chiamudom": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Martin Njiva Rakotoharimalala": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -444,22 +434,12 @@
       "remplace": false,
       "xG": 0.0
     },
-    "P. Pavlov": {
-      "equipe": "Khorfakkan",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+    "P. Sangkasopha": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "T. Tissoudali": {
-      "equipe": "Khorfakkan",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
+      "buts": 1,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
