@@ -25,6 +25,11 @@
     "match": "Tanta SC - Kahraba Ismailia"
   },
   {
+    "fixture_id": "1607497",
+    "status": "1H",
+    "match": "Olympique Béja - CS Sfaxien"
+  },
+  {
     "fixture_id": "1643085",
     "status": "1H",
     "match": "Al Nasr - Khorfakkan"
@@ -45,6 +50,11 @@
     "match": "Al Wasl U23 - Ajman U23"
   },
   {
+    "fixture_id": "1649625",
+    "status": "1H",
+    "match": "Paykan - Sepahan FC"
+  },
+  {
     "fixture_id": "1651181",
     "status": "1H",
     "match": "Shenavarsazi Qeshm - Ario Eslamshahr"
@@ -58,5 +68,10 @@
     "fixture_id": "1649624",
     "status": "2H",
     "match": "Fajr Sepasi - Shams Azar Qazvin"
+  },
+  {
+    "fixture_id": "1654407",
+    "status": "2H",
+    "match": "Keçiörengücü - Kocaelispor"
   }
 ]
