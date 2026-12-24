@@ -1,11 +1,11 @@
 {
   "source": "api-football",
-  "fixture_id": 1643085,
-  "maj_ts": 1798123323,
-  "maj_iso": "2026-12-24T14:42:03.157892+00:00",
+  "fixture_id": 1612316,
+  "maj_ts": 1798124882,
+  "maj_iso": "2026-12-24T15:08:02.495129+00:00",
   "joueurs": {
-    "Salem Sultan": {
-      "equipe": "Al Nasr",
+    "M. Mazzika": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -14,18 +14,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "A. Toure": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 4,
-      "tirs_totaux": 4,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Hussain Mahdi": {
-      "equipe": "Al Nasr",
+    "Rafaat Khalil": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -34,8 +24,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Ahmed Raed Ali Al Shammari": {
-      "equipe": "Al Nasr",
+    "M. Mohamed": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -44,8 +34,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Moussa Ndiaye": {
-      "equipe": "Al Nasr",
+    "Mohamed Ezz": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -54,8 +44,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Wesley Delgado": {
-      "equipe": "Al Nasr",
+    "Abdelrahman El Banouby": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -64,8 +54,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "S. Salem": {
-      "equipe": "Al Nasr",
+    "Marwane Hajij": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -74,18 +64,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "I. Faiz": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Adli Mohamed": {
-      "equipe": "Al Nasr",
+    "Mohamed Hussein": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -94,8 +74,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "N. Chadli": {
-      "equipe": "Al Nasr",
+    "Mohamed Ibrahim": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -104,8 +84,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mubarak Zamah": {
-      "equipe": "Al Nasr",
+    "Marwan Mohamed Marzouk": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -114,18 +94,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Abdulla Idrees": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Ahmed Shambih": {
-      "equipe": "Al Nasr",
+    "Aly Lotfy": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -134,8 +104,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "João Moreira": {
-      "equipe": "Al Nasr",
+    "Tarek Alaa": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -144,8 +114,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "A. Sanogo": {
-      "equipe": "Al Nasr",
+    "Abdel Rahman Gouda": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -154,8 +124,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Felipe Motta": {
-      "equipe": "Al Nasr",
+    "Sameh Ibrahim": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -164,28 +134,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "D. Petrović": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 1,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 1,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Mohammad Abdulbasit": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "M. Marin": {
-      "equipe": "Al Nasr",
+    "Mohamed Rabia": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -194,48 +144,68 @@
       "remplace": false,
       "xG": 0.0
     },
-    "R. Mierez": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 1,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 1,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "A. Hrustić": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 2,
-      "tirs_totaux": 4,
-      "passes_d": 0,
-      "buts": 1,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "M. Ghaedi": {
-      "equipe": "Al Nasr",
+    "Ahmed El Sageery": {
+      "equipe": "Masr",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
-      "passes_d": 1,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "C. Bedia": {
-      "equipe": "Al Nasr",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "Ahmed Mahmoud": {
-      "equipe": "Khorfakkan",
+    "Mostafa Saad": {
+      "equipe": "Masr",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "M. Magassa": {
+      "equipe": "Masr",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Mahmoud Sayed okaa": {
+      "equipe": "Masr",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Ahmed Elkalamawy": {
+      "equipe": "Masr",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Ahmed Atef": {
+      "equipe": "Masr",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Anas Wael": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -244,8 +214,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Yousef Al Ameri": {
-      "equipe": "Khorfakkan",
+    "Mohamed Toni": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -254,8 +224,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Ahmed Barman": {
-      "equipe": "Khorfakkan",
+    "K. Semakula": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -264,8 +234,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "K. Al Hanae": {
-      "equipe": "Khorfakkan",
+    "J. Ebuka": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -274,18 +244,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "A. Nakach": {
-      "equipe": "Khorfakkan",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Abdalla Al Naqbi": {
-      "equipe": "Khorfakkan",
+    "A. Nagy": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -294,8 +254,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Rashid Ali": {
-      "equipe": "Khorfakkan",
+    "K. Mosaad": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -304,8 +264,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Sultan Alzaabi": {
-      "equipe": "Khorfakkan",
+    "Mostafa Moawad": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -314,8 +274,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "R. Sarki": {
-      "equipe": "Khorfakkan",
+    "Ahmed Hamdi": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -324,8 +284,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "J. N&apos;Guessan": {
-      "equipe": "Khorfakkan",
+    "Ahmed El Arabi": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -334,28 +294,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "S. Seymor": {
-      "equipe": "Khorfakkan",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Rashid Abdalla": {
-      "equipe": "Khorfakkan",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Ahmed Al Hosani": {
-      "equipe": "Khorfakkan",
+    "Sobhi Soliman": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -364,18 +304,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "A. Jashak": {
-      "equipe": "Khorfakkan",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 1,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Kayque Soares": {
-      "equipe": "Khorfakkan",
+    "Momen Awad": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -384,8 +314,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "L. Haquín": {
-      "equipe": "Khorfakkan",
+    "Islam Abdallah": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -394,8 +324,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Rafael Pereira": {
-      "equipe": "Khorfakkan",
+    "Mostafa Ibrahim": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -404,18 +334,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "S. Amallah": {
-      "equipe": "Khorfakkan",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "A. Camara": {
-      "equipe": "Khorfakkan",
+    "Mazen Osama": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -424,8 +344,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Aylton Boa Morte": {
-      "equipe": "Khorfakkan",
+    "Mahmoud Emad": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -434,18 +354,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "R. Vaca": {
-      "equipe": "Khorfakkan",
-      "tirs_cadres": 2,
-      "tirs_totaux": 3,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "P. Pavlov": {
-      "equipe": "Khorfakkan",
+    "Mohamed Fakhry": {
+      "equipe": "Al Ittihad",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -454,12 +364,42 @@
       "remplace": false,
       "xG": 0.0
     },
-    "T. Tissoudali": {
-      "equipe": "Khorfakkan",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
+    "Nour Alaa": {
+      "equipe": "Al Ittihad",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
       "passes_d": 0,
-      "buts": 1,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "I. Saviour": {
+      "equipe": "Al Ittihad",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Youssry Wahid": {
+      "equipe": "Al Ittihad",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Hossam Hassan": {
+      "equipe": "Al Ittihad",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
