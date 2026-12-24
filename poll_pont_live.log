@@ -4604,3 +4604,4 @@ urllib.error.HTTPError: HTTP Error 403: Forbidden
 [2026-12-24T09:16:02.789464+00:00] fixture=1622895 status=1H rc=0 OK: 46 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=172/7500, api_rem=7049)
 [2026-12-24T09:18:02.460310+00:00] fixture=1622895 status=1H rc=0 OK: 46 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=173/7500, api_rem=7047)
 [2026-12-24T09:20:01.870513+00:00] SKIP: aucun match en 1H/2H
+[2026-12-24T09:22:01.525924+00:00] SKIP: aucun match en 1H/2H
