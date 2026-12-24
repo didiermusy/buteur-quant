@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643089,
-  "maj_ts": 1798128963,
-  "maj_iso": "2026-12-24T16:16:03.219202+00:00",
+  "maj_ts": 1798129083,
+  "maj_iso": "2026-12-24T16:18:03.142180+00:00",
   "joueurs": {
     "Igor Coronado": {
       "equipe": "Sharjah FC",
@@ -137,7 +137,7 @@
     "C. Nsiala-Makengo": {
       "equipe": "Sharjah FC",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -207,7 +207,7 @@
     "K. Laba": {
       "equipe": "Sharjah FC",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
