@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1612316,
-  "maj_ts": 1798125962,
-  "maj_iso": "2026-12-24T15:26:02.455130+00:00",
+  "maj_ts": 1798126082,
+  "maj_iso": "2026-12-24T15:28:02.324285+00:00",
   "joueurs": {
     "M. Mazzika": {
       "equipe": "Masr",
@@ -197,7 +197,7 @@
     "Ahmed Atef": {
       "equipe": "Masr",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
