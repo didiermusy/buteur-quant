@@ -1,11 +1,11 @@
 {
   "source": "api-football",
-  "fixture_id": 1598122,
-  "maj_ts": 1798112761,
-  "maj_iso": "2026-12-24T11:46:01.765426+00:00",
+  "fixture_id": 1598123,
+  "maj_ts": 1798113722,
+  "maj_iso": "2026-12-24T12:02:02.427523+00:00",
   "joueurs": {
-    "N. Salae": {
-      "equipe": "Pattani",
+    "A. Berg": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -14,8 +14,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Phosaman Sorawat": {
-      "equipe": "Pattani",
+    "Nuttasit Choosai": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -24,108 +24,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "N. Phonyiam": {
-      "equipe": "Pattani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "J. Phokhi": {
-      "equipe": "Pattani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Ninuruddin Nideha": {
-      "equipe": "Pattani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "M. Mamah": {
-      "equipe": "Pattani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Anuwa Koowing": {
-      "equipe": "Pattani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "K. Kaewnongdang": {
-      "equipe": "Pattani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "J. Da Sylva": {
-      "equipe": "Pattani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "A. Chaisrianan": {
-      "equipe": "Pattani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "K. Buathong": {
-      "equipe": "Pattani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "A. Lassamano": {
-      "equipe": "Pattani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "D. Damyanov": {
-      "equipe": "Pattani",
+    "K. Suklom": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -134,8 +34,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "B. Theppawong": {
-      "equipe": "Pattani",
+    "D. Schad": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -144,18 +44,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Marlon": {
-      "equipe": "Pattani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "I. Khampliw": {
-      "equipe": "Pattani",
+    "C. Clough": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -164,8 +54,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "C. Buran": {
-      "equipe": "Pattani",
+    "S. Singmui": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -174,8 +64,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "F. Nunes": {
-      "equipe": "Pattani",
+    "Luís Felipe": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -184,18 +74,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "T. Prueangna": {
-      "equipe": "Pattani",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "E. Samre": {
-      "equipe": "Pattani",
+    "B. Tapla": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -204,18 +84,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Nacho Abeledo": {
-      "equipe": "Pattani",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Clayton": {
-      "equipe": "Pattani",
+    "C. Tongkiri": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -224,8 +94,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "I. Hayiyusoh": {
-      "equipe": "Pattani",
+    "Rodrigo Maranhão": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -234,8 +104,38 @@
       "remplace": false,
       "xG": 0.0
     },
-    "C. Veerachart": {
-      "equipe": "Chonburi FC",
+    "Ralph": {
+      "equipe": "Lamphun Warrior",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Anderson Chaves": {
+      "equipe": "Lamphun Warrior",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Mohammed Osman": {
+      "equipe": "Lamphun Warrior",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Suew": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -244,8 +144,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "C. Tapsuvanavon": {
-      "equipe": "Chonburi FC",
+    "Jonas Schwabe": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -254,8 +154,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "N. Sayriya": {
-      "equipe": "Chonburi FC",
+    "N. Noiwilai": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -264,8 +164,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "S. Paso": {
-      "equipe": "Chonburi FC",
+    "N. Muangngam": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -274,8 +174,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "T. Panthong": {
-      "equipe": "Chonburi FC",
+    "W. Moonwong": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -284,8 +184,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "P. Notechaiya": {
-      "equipe": "Chonburi FC",
+    "Abdulrahman Kelani Essadi": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -294,8 +194,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "R. Moraksa": {
-      "equipe": "Chonburi FC",
+    "C. Ilić": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -304,8 +204,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "N. Kadtoon": {
-      "equipe": "Chonburi FC",
+    "Ratthaphon Hommala": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -314,8 +214,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Ryoma Ito": {
-      "equipe": "Chonburi FC",
+    "S. Suriyachai": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -324,8 +224,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "S. Channgom": {
-      "equipe": "Chonburi FC",
+    "P. Thodsanit": {
+      "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -334,8 +234,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "K. Mendoza": {
-      "equipe": "Chonburi FC",
+    "K. Phatomakkakul": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -344,8 +244,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "K. Tasa": {
-      "equipe": "Chonburi FC",
+    "J. Curran": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -354,8 +254,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "K. Linares": {
-      "equipe": "Chonburi FC",
+    "Tarek Aggoun": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -364,18 +264,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Jorge Fellipe": {
-      "equipe": "Chonburi FC",
-      "tirs_cadres": 1,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "J. Sattham": {
-      "equipe": "Chonburi FC",
+    "D. Ting": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -384,8 +274,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Bruno Ritter": {
-      "equipe": "Chonburi FC",
+    "S. van Wermeskerken": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -394,8 +284,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "S. Sontisawat": {
-      "equipe": "Chonburi FC",
+    "T. Limwanasathian": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -404,8 +294,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Wellington Priori": {
-      "equipe": "Chonburi FC",
+    "S. Panthong": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -414,32 +304,142 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Y. Burapha": {
-      "equipe": "Chonburi FC",
-      "tirs_cadres": 1,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Stênio Júnior": {
-      "equipe": "Chonburi FC",
+    "R. Žulj": {
+      "equipe": "Ratchaburi",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 1,
+      "tirs_totaux": 0,
+      "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "Dennis Murillo": {
-      "equipe": "Chonburi FC",
-      "tirs_cadres": 1,
-      "tirs_totaux": 2,
+    "E. Panya": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
       "passes_d": 0,
-      "buts": 1,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "T. Yoyoei": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "A. Promrak": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "P. Promjan": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "C. Poomkaew": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Bruno Mendes": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "S. Nonthasira": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "N. Lakhonphon": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Tana": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "K. Deeromram": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Kiatisak Chiamudom": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Martin Njiva Rakotoharimalala": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "P. Sangkasopha": {
+      "equipe": "Ratchaburi",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
