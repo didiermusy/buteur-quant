@@ -6136,3 +6136,4 @@ urllib.error.HTTPError: HTTP Error 403: Forbidden
 [2026-12-24T17:44:01.625515+00:00] SKIP: aucun match en 1H/2H
 [2026-12-24T17:46:02.254916+00:00] SKIP: aucun match en 1H/2H
 [2026-12-24T17:48:01.654783+00:00] SKIP: aucun match en 1H/2H
+[2026-12-24T17:50:02.064919+00:00] SKIP: aucun match en 1H/2H
