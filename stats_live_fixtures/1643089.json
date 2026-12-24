@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643089,
-  "maj_ts": 1798128603,
-  "maj_iso": "2026-12-24T16:10:03.204717+00:00",
+  "maj_ts": 1798128723,
+  "maj_iso": "2026-12-24T16:12:03.175525+00:00",
   "joueurs": {
     "Igor Coronado": {
       "equipe": "Sharjah FC",
@@ -130,7 +130,7 @@
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
@@ -427,7 +427,7 @@
     "H. Rahimi": {
       "equipe": "Al Ain",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
