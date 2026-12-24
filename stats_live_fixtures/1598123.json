@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598123,
-  "maj_ts": 1798114082,
-  "maj_iso": "2026-12-24T12:08:02.542367+00:00",
+  "maj_ts": 1798114201,
+  "maj_iso": "2026-12-24T12:10:01.952033+00:00",
   "joueurs": {
     "A. Berg": {
       "equipe": "Lamphun Warrior",
@@ -77,7 +77,7 @@
     "B. Tapla": {
       "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -97,7 +97,7 @@
     "Rodrigo Maranhão": {
       "equipe": "Lamphun Warrior",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
