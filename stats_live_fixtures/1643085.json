@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643085,
-  "maj_ts": 1798118643,
-  "maj_iso": "2026-12-24T13:24:03.609522+00:00",
+  "maj_ts": 1798118763,
+  "maj_iso": "2026-12-24T13:26:03.658755+00:00",
   "joueurs": {
     "Salem Sultan": {
       "equipe": "Al Nasr",
@@ -368,7 +368,7 @@
       "equipe": "Khorfakkan",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
-      "passes_d": 0,
+      "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
@@ -456,10 +456,10 @@
     },
     "T. Tissoudali": {
       "equipe": "Khorfakkan",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
-      "buts": 0,
+      "buts": 1,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
