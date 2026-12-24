@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598122,
-  "maj_ts": 1798114803,
-  "maj_iso": "2026-12-24T12:20:03.172395+00:00",
+  "maj_ts": 1798114923,
+  "maj_iso": "2026-12-24T12:22:03.294486+00:00",
   "joueurs": {
     "N. Salae": {
       "equipe": "Pattani",
@@ -177,7 +177,7 @@
     "F. Nunes": {
       "equipe": "Pattani",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -417,7 +417,7 @@
     "Y. Burapha": {
       "equipe": "Chonburi FC",
       "tirs_cadres": 1,
-      "tirs_totaux": 2,
+      "tirs_totaux": 3,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -427,7 +427,7 @@
     "Stênio Júnior": {
       "equipe": "Chonburi FC",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
