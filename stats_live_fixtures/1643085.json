@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643085,
-  "maj_ts": 1798122485,
-  "maj_iso": "2026-12-24T14:28:05.829354+00:00",
+  "maj_ts": 1798122605,
+  "maj_iso": "2026-12-24T14:30:05.384711+00:00",
   "joueurs": {
     "Salem Sultan": {
       "equipe": "Al Nasr",
@@ -197,7 +197,7 @@
     "R. Mierez": {
       "equipe": "Al Nasr",
       "tirs_cadres": 1,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 1,
       "cartons_jaunes": 0,
