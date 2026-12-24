@@ -35,6 +35,11 @@
     "match": "Bani Yas U23 - Ittihad Kalba U23"
   },
   {
+    "fixture_id": "1643154",
+    "status": "1H",
+    "match": "United FC U23 - Hatta U23"
+  },
+  {
     "fixture_id": "1643158",
     "status": "1H",
     "match": "Al Wasl U23 - Ajman U23"
@@ -43,11 +48,6 @@
     "fixture_id": "1651181",
     "status": "1H",
     "match": "Shenavarsazi Qeshm - Ario Eslamshahr"
-  },
-  {
-    "fixture_id": "1598122",
-    "status": "2H",
-    "match": "Pattani - Chonburi FC"
   },
   {
     "fixture_id": "1649623",
