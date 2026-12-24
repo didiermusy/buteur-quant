@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598123,
-  "maj_ts": 1798119364,
-  "maj_iso": "2026-12-24T13:36:04.414810+00:00",
+  "maj_ts": 1798119483,
+  "maj_iso": "2026-12-24T13:38:03.547930+00:00",
   "joueurs": {
     "A. Berg": {
       "equipe": "Lamphun Warrior",
@@ -116,8 +116,8 @@
     },
     "Anderson Chaves": {
       "equipe": "Lamphun Warrior",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_cadres": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 1,
