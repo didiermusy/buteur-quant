@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643085,
-  "maj_ts": 1798123204,
-  "maj_iso": "2026-12-24T14:40:04.560552+00:00",
+  "maj_ts": 1798123323,
+  "maj_iso": "2026-12-24T14:42:03.157892+00:00",
   "joueurs": {
     "Salem Sultan": {
       "equipe": "Al Nasr",
@@ -16,8 +16,8 @@
     },
     "A. Toure": {
       "equipe": "Al Nasr",
-      "tirs_cadres": 3,
-      "tirs_totaux": 3,
+      "tirs_cadres": 4,
+      "tirs_totaux": 4,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,

@@ -15,11 +15,6 @@
     "match": "Göztepe - Çorum FK"
   },
   {
-    "fixture_id": "1594952",
-    "status": "2H",
-    "match": "La Viena FC - Baladiyyat Al Mehalla"
-  },
-  {
     "fixture_id": "1607497",
     "status": "2H",
     "match": "Olympique Béja - CS Sfaxien"
@@ -53,10 +48,5 @@
     "fixture_id": "1649625",
     "status": "2H",
     "match": "Paykan - Sepahan FC"
-  },
-  {
-    "fixture_id": "1651181",
-    "status": "2H",
-    "match": "Shenavarsazi Qeshm - Ario Eslamshahr"
   }
 ]
