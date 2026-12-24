@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643085,
-  "maj_ts": 1798121044,
-  "maj_iso": "2026-12-24T14:04:04.723550+00:00",
+  "maj_ts": 1798121164,
+  "maj_iso": "2026-12-24T14:06:04.760969+00:00",
   "joueurs": {
     "Salem Sultan": {
       "equipe": "Al Nasr",
@@ -226,8 +226,8 @@
     },
     "C. Bedia": {
       "equipe": "Al Nasr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
