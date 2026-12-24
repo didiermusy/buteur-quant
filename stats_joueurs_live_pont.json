@@ -1,11 +1,11 @@
 {
   "source": "api-football",
-  "fixture_id": 1612316,
-  "maj_ts": 1798126442,
-  "maj_iso": "2026-12-24T15:34:02.626911+00:00",
+  "fixture_id": 1643089,
+  "maj_ts": 1798127042,
+  "maj_iso": "2026-12-24T15:44:02.254855+00:00",
   "joueurs": {
-    "M. Mazzika": {
-      "equipe": "Masr",
+    "Igor Coronado": {
+      "equipe": "Sharjah FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -14,8 +14,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Rafaat Khalil": {
-      "equipe": "Masr",
+    "A. Mostafa": {
+      "equipe": "Sharjah FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -24,8 +24,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "M. Mohamed": {
-      "equipe": "Masr",
+    "Agner": {
+      "equipe": "Sharjah FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -34,8 +34,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mohamed Ezz": {
-      "equipe": "Masr",
+    "M. Katinić": {
+      "equipe": "Sharjah FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -44,8 +44,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Abdelrahman El Banouby": {
-      "equipe": "Masr",
+    "Mayed Muhsin": {
+      "equipe": "Sharjah FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -54,8 +54,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Marwane Hajij": {
-      "equipe": "Masr",
+    "C. Doumbia": {
+      "equipe": "Sharjah FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -64,8 +64,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mohamed Hussein": {
-      "equipe": "Masr",
+    "Harib Abdalla Suhail": {
+      "equipe": "Sharjah FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -74,8 +74,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mohamed Ibrahim": {
-      "equipe": "Masr",
+    "Khaled Tawhid": {
+      "equipe": "Sharjah FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -84,8 +84,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Marwan Mohamed Marzouk": {
-      "equipe": "Masr",
+    "Khaled Ebraheim": {
+      "equipe": "Sharjah FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -94,118 +94,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Aly Lotfy": {
-      "equipe": "Masr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Tarek Alaa": {
-      "equipe": "Masr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Abdel Rahman Gouda": {
-      "equipe": "Masr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Sameh Ibrahim": {
-      "equipe": "Masr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Mohamed Rabia": {
-      "equipe": "Masr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Ahmed El Sageery": {
-      "equipe": "Masr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Mostafa Saad": {
-      "equipe": "Masr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "M. Magassa": {
-      "equipe": "Masr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Mahmoud Sayed okaa": {
-      "equipe": "Masr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Ahmed Elkalamawy": {
-      "equipe": "Masr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Ahmed Atef": {
-      "equipe": "Masr",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Anas Wael": {
-      "equipe": "Al Ittihad",
+    "Majid Rashid": {
+      "equipe": "Sharjah FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -214,8 +104,118 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mohamed Toni": {
-      "equipe": "Al Ittihad",
+    "Adel Al Hosani": {
+      "equipe": "Sharjah FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "JoÃ£o Pedro Chermont": {
+      "equipe": "Sharjah FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Diney Borges": {
+      "equipe": "Sharjah FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "C. Nsiala-Makengo": {
+      "equipe": "Sharjah FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Leandrinho": {
+      "equipe": "Sharjah FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Majed Hassan": {
+      "equipe": "Sharjah FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "C. Pickel": {
+      "equipe": "Sharjah FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Yahya Al Ghassani": {
+      "equipe": "Sharjah FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Luanzinho": {
+      "equipe": "Sharjah FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "O. Camara": {
+      "equipe": "Sharjah FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "K. Laba": {
+      "equipe": "Sharjah FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Mohammed Al Baloushi": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -224,8 +224,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "K. Semakula": {
-      "equipe": "Al Ittihad",
+    "T. Gijselhart": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -234,8 +234,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "J. Ebuka": {
-      "equipe": "Al Ittihad",
+    "B. Ilou": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -244,8 +244,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "A. Nagy": {
-      "equipe": "Al Ittihad",
+    "A. Jašić": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -254,8 +254,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "K. Mosaad": {
-      "equipe": "Al Ittihad",
+    "Erik": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -264,8 +264,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mostafa Moawad": {
-      "equipe": "Al Ittihad",
+    "Jonatas Santos": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -274,8 +274,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Ahmed Hamdi": {
-      "equipe": "Al Ittihad",
+    "Mohammed Bu Sanda": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -284,8 +284,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Ahmed El Arabi": {
-      "equipe": "Al Ittihad",
+    "Đ. Skoko": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -294,8 +294,48 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Sobhi Soliman": {
-      "equipe": "Al Ittihad",
+    "S. Rahimi": {
+      "equipe": "Al Ain",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "A. Niang": {
+      "equipe": "Al Ain",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "H. Muhammed": {
+      "equipe": "Al Ain",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "I. Ndiaye": {
+      "equipe": "Al Ain",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Khalid Eisa": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -304,8 +344,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Momen Awad": {
-      "equipe": "Al Ittihad",
+    "V. Lazaro": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -314,8 +354,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Islam Abdallah": {
-      "equipe": "Al Ittihad",
+    "M. Ratnik": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -324,8 +364,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Mostafa Ibrahim": {
-      "equipe": "Al Ittihad",
+    "Marcos Maia": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -334,8 +374,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Mazen Osama": {
-      "equipe": "Al Ittihad",
+    "Rami Rabia": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -344,8 +384,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Mahmoud Emad": {
-      "equipe": "Al Ittihad",
+    "Rafael Rodrigues": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -354,18 +394,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Mohamed Fakhry": {
-      "equipe": "Al Ittihad",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Nour Alaa": {
-      "equipe": "Al Ittihad",
+    "A. Romero": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -374,8 +404,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "I. Saviour": {
-      "equipe": "Al Ittihad",
+    "Abdoul Karim Traoré": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -384,8 +414,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Youssry Wahid": {
-      "equipe": "Al Ittihad",
+    "M. Palacios": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -394,8 +424,18 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Hossam Hassan": {
-      "equipe": "Al Ittihad",
+    "H. Rahimi": {
+      "equipe": "Al Ain",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "G. Giakoumakis": {
+      "equipe": "Al Ain",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
