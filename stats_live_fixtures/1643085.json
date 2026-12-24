@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643085,
-  "maj_ts": 1798119362,
-  "maj_iso": "2026-12-24T13:36:02.988701+00:00",
+  "maj_ts": 1798120444,
+  "maj_iso": "2026-12-24T13:54:04.187000+00:00",
   "joueurs": {
     "Salem Sultan": {
       "equipe": "Al Nasr",
@@ -207,7 +207,7 @@
     "A. Hrustić": {
       "equipe": "Al Nasr",
       "tirs_cadres": 1,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
