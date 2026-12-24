@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598122,
-  "maj_ts": 1798111202,
-  "maj_iso": "2026-12-24T11:20:02.571321+00:00",
+  "maj_ts": 1798111322,
+  "maj_iso": "2026-12-24T11:22:02.378438+00:00",
   "joueurs": {
     "N. Salae": {
       "equipe": "Pattani",
@@ -210,7 +210,7 @@
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
