@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598123,
-  "maj_ts": 1798120204,
-  "maj_iso": "2026-12-24T13:50:04.131708+00:00",
+  "maj_ts": 1798120324,
+  "maj_iso": "2026-12-24T13:52:04.072900+00:00",
   "joueurs": {
     "A. Berg": {
       "equipe": "Lamphun Warrior",
@@ -357,7 +357,7 @@
     "C. Poomkaew": {
       "equipe": "Ratchaburi",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
