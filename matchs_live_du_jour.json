@@ -5,6 +5,11 @@
     "match": "Al Ittihad - Masr"
   },
   {
+    "fixture_id": "1628085",
+    "status": "1H",
+    "match": "Karbala - Diyala"
+  },
+  {
     "fixture_id": "1645916",
     "status": "1H",
     "match": "APEJES Academy - Cotonsport"
@@ -13,6 +18,11 @@
     "fixture_id": "1648565",
     "status": "1H",
     "match": "Comoé - RCK"
+  },
+  {
+    "fixture_id": "1648567",
+    "status": "1H",
+    "match": "Vitesse - Salitas"
   },
   {
     "fixture_id": "1648569",
