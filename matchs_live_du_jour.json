@@ -25,14 +25,19 @@
     "match": "Tanta SC - Kahraba Ismailia"
   },
   {
-    "fixture_id": "1598123",
-    "status": "2H",
-    "match": "Lamphun Warrior - Ratchaburi"
-  },
-  {
     "fixture_id": "1643085",
     "status": "2H",
     "match": "Al Nasr - Khorfakkan"
+  },
+  {
+    "fixture_id": "1643152",
+    "status": "2H",
+    "match": "Bani Yas U23 - Ittihad Kalba U23"
+  },
+  {
+    "fixture_id": "1643158",
+    "status": "2H",
+    "match": "Al Wasl U23 - Ajman U23"
   },
   {
     "fixture_id": "1651181",
