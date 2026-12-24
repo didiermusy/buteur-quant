@@ -1,5 +1,15 @@
 [
   {
+    "fixture_id": "1621727",
+    "status": "1H",
+    "match": "Hapoel Ramat HaSharon - Hapoel Hadera"
+  },
+  {
+    "fixture_id": "1654404",
+    "status": "1H",
+    "match": "Göztepe - Çorum FK"
+  },
+  {
     "fixture_id": "1594949",
     "status": "2H",
     "match": "El Entag EL Harby - Masar"
@@ -23,6 +33,11 @@
     "fixture_id": "1594953",
     "status": "2H",
     "match": "Tanta SC - Kahraba Ismailia"
+  },
+  {
+    "fixture_id": "1628079",
+    "status": "2H",
+    "match": "Al Kahrabaa - Mosul"
   },
   {
     "fixture_id": "1643085",
