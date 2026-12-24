@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1643085,
-  "maj_ts": 1798120683,
-  "maj_iso": "2026-12-24T13:58:03.963472+00:00",
+  "maj_ts": 1798120804,
+  "maj_iso": "2026-12-24T14:00:04.050457+00:00",
   "joueurs": {
     "Salem Sultan": {
       "equipe": "Al Nasr",
@@ -367,7 +367,7 @@
     "A. Jashak": {
       "equipe": "Khorfakkan",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
