@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598122,
-  "maj_ts": 1798114203,
-  "maj_iso": "2026-12-24T12:10:03.457165+00:00",
+  "maj_ts": 1798114324,
+  "maj_iso": "2026-12-24T12:12:04.129525+00:00",
   "joueurs": {
     "N. Salae": {
       "equipe": "Pattani",
@@ -207,7 +207,7 @@
     "Nacho Abeledo": {
       "equipe": "Pattani",
       "tirs_cadres": 1,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 1,
