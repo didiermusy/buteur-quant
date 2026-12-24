@@ -1,11 +1,11 @@
 {
   "source": "api-football",
-  "fixture_id": 1612315,
-  "maj_ts": 1798056005,
-  "maj_iso": "2026-12-23T20:00:05.357889+00:00",
+  "fixture_id": 1622895,
+  "maj_ts": 1798103402,
+  "maj_iso": "2026-12-24T09:10:02.430890+00:00",
   "joueurs": {
-    "Khaled Stouhi": {
-      "equipe": "El Geish",
+    "M. Omri": {
+      "equipe": "Pusamania Borneo",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -14,28 +14,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Ahmed Abdel Rahman Zola": {
-      "equipe": "El Geish",
-      "tirs_cadres": 1,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Khaled Abo Ziada": {
-      "equipe": "El Geish",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Ahmed Wahid": {
-      "equipe": "El Geish",
+    "Oliveira Gabriel": {
+      "equipe": "Pusamania Borneo",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -44,18 +24,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Hamed Khaled": {
-      "equipe": "El Geish",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Emad El Sayed": {
-      "equipe": "El Geish",
+    "R. Sonriza": {
+      "equipe": "Pusamania Borneo",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -64,8 +34,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "K. Komlavi": {
-      "equipe": "El Geish",
+    "A. Setiawan": {
+      "equipe": "Pusamania Borneo",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -74,18 +44,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mohamed Atef": {
-      "equipe": "El Geish",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "I. Ouro-Agoro": {
-      "equipe": "El Geish",
+    "Hugo Samir": {
+      "equipe": "Pusamania Borneo",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -94,18 +54,128 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Omar Radwan": {
-      "equipe": "El Geish",
+    "I. Nul Zikrak": {
+      "equipe": "Pusamania Borneo",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "D. Michiels": {
+      "equipe": "Pusamania Borneo",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "R. Marasabessy": {
+      "equipe": "Pusamania Borneo",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "D. Kuswardani": {
+      "equipe": "Pusamania Borneo",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "D. Hardiansyah": {
+      "equipe": "Pusamania Borneo",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "M. Astina": {
+      "equipe": "Pusamania Borneo",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Ibrah Ohorella": {
+      "equipe": "Pusamania Borneo",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Kadú": {
+      "equipe": "Pusamania Borneo",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "Z. Mohamed": {
-      "equipe": "El Geish",
+    "Iago Mendonça": {
+      "equipe": "Pusamania Borneo",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Christian": {
+      "equipe": "Pusamania Borneo",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "K. Teguh": {
+      "equipe": "Pusamania Borneo",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Amar Brkic": {
+      "equipe": "Pusamania Borneo",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Warman": {
+      "equipe": "Pusamania Borneo",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -114,18 +184,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Momen Mahmoud": {
-      "equipe": "El Geish",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Mohamed Fathallah": {
-      "equipe": "El Geish",
+    "Sousa": {
+      "equipe": "Pusamania Borneo",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -134,78 +194,48 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Amro Tarek": {
-      "equipe": "El Geish",
-      "tirs_cadres": 0,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Ahmed Tarek": {
-      "equipe": "El Geish",
-      "tirs_cadres": 0,
-      "tirs_totaux": 3,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Mostafa Khawaga": {
-      "equipe": "El Geish",
+    "J. Villa": {
+      "equipe": "Pusamania Borneo",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 1,
+      "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "Yehia Mostafa": {
-      "equipe": "El Geish",
+    "Dika Adi Nurdiansyah": {
+      "equipe": "Pusamania Borneo",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "Karim Tarek": {
-      "equipe": "El Geish",
+    "Asgal Habib": {
+      "equipe": "Pusamania Borneo",
       "tirs_cadres": 0,
-      "tirs_totaux": 2,
+      "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "Islam Mohareb": {
-      "equipe": "El Geish",
-      "tirs_cadres": 1,
-      "tirs_totaux": 3,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Ragab Omran": {
-      "equipe": "El Geish",
+    "Rodrigo Varanda": {
+      "equipe": "Pusamania Borneo",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "El Sayed Osama": {
-      "equipe": "Zamalek SC",
+    "H. Sjahbandi": {
+      "equipe": "Arema FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -214,8 +244,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mahmoud Gehad": {
-      "equipe": "Zamalek SC",
+    "R. Darwis": {
+      "equipe": "Arema FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -224,8 +254,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "A. Khodary": {
-      "equipe": "Zamalek SC",
+    "J. Guevara": {
+      "equipe": "Arema FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -234,8 +264,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "M. Hamad": {
-      "equipe": "Zamalek SC",
+    "L. Guntara": {
+      "equipe": "Arema FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -244,18 +274,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Omar Gaber": {
-      "equipe": "Zamalek SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "Naser Mansy": {
-      "equipe": "Zamalek SC",
+    "Oluwasegun Samuel Otusanya": {
+      "equipe": "Arema FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -264,8 +284,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Mohamed El Sayed": {
-      "equipe": "Zamalek SC",
+    "G. Pandeynuwu": {
+      "equipe": "Arema FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -274,8 +294,8 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Ahmed Esho": {
-      "equipe": "Zamalek SC",
+    "H. Yama": {
+      "equipe": "Arema FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -284,8 +304,58 @@
       "remplace": true,
       "xG": 0.0
     },
-    "Al Mahdi Soliman": {
-      "equipe": "Zamalek SC",
+    "D. Santoso": {
+      "equipe": "Arema FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "E. Setyo": {
+      "equipe": "Arema FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "H. Titofani": {
+      "equipe": "Arema FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "S. Tuharea": {
+      "equipe": "Arema FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "Mauro Zijlstra": {
+      "equipe": "Arema FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "S. Fadil": {
+      "equipe": "Arema FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -294,28 +364,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "M. Farag": {
-      "equipe": "Zamalek SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Mohamed Ismail": {
-      "equipe": "Zamalek SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Mahmoud Hamdi El Wensh": {
-      "equipe": "Zamalek SC",
+    "A. Syarif": {
+      "equipe": "Arema FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -324,28 +374,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "M. Bentayg": {
-      "equipe": "Zamalek SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Mohamed Shehata": {
-      "equipe": "Zamalek SC",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Ahmed Rabie": {
-      "equipe": "Zamalek SC",
+    "Walisson Maia": {
+      "equipe": "Arema FC",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -354,40 +384,80 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Oday Dabbagh": {
-      "equipe": "Zamalek SC",
-      "tirs_cadres": 2,
-      "tirs_totaux": 3,
-      "passes_d": 0,
-      "buts": 1,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Abdalla El Said": {
-      "equipe": "Zamalek SC",
-      "tirs_cadres": 1,
-      "tirs_totaux": 2,
+    "Diego Landis": {
+      "equipe": "Arema FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "Chico Banza": {
-      "equipe": "Zamalek SC",
+    "J. Alfarizi": {
+      "equipe": "Arema FC",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 1,
+      "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "Ahmed Sherif": {
-      "equipe": "Zamalek SC",
+    "Careca": {
+      "equipe": "Arema FC",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Dewangga": {
+      "equipe": "Arema FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Matheus Blade": {
+      "equipe": "Arema FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Fikri": {
+      "equipe": "Arema FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Gabriel Silva": {
+      "equipe": "Arema FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Gustavo Henrique": {
+      "equipe": "Arema FC",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
