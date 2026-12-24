@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598122,
-  "maj_ts": 1798116844,
-  "maj_iso": "2026-12-24T12:54:04.466807+00:00",
+  "maj_ts": 1798116964,
+  "maj_iso": "2026-12-24T12:56:04.263041+00:00",
   "joueurs": {
     "N. Salae": {
       "equipe": "Pattani",
@@ -120,7 +120,7 @@
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": true,
       "xG": 0.0
     },
@@ -317,7 +317,7 @@
     "Ryoma Ito": {
       "equipe": "Chonburi FC",
       "tirs_cadres": 2,
-      "tirs_totaux": 2,
+      "tirs_totaux": 3,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
