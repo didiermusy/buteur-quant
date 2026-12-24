@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598123,
-  "maj_ts": 1798119964,
-  "maj_iso": "2026-12-24T13:46:04.248076+00:00",
+  "maj_ts": 1798120084,
+  "maj_iso": "2026-12-24T13:48:04.601208+00:00",
   "joueurs": {
     "A. Berg": {
       "equipe": "Lamphun Warrior",
@@ -118,7 +118,7 @@
       "equipe": "Lamphun Warrior",
       "tirs_cadres": 1,
       "tirs_totaux": 2,
-      "passes_d": 0,
+      "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 1,
       "remplace": false,
@@ -126,10 +126,10 @@
     },
     "Mohammed Osman": {
       "equipe": "Lamphun Warrior",
-      "tirs_cadres": 1,
-      "tirs_totaux": 3,
+      "tirs_cadres": 2,
+      "tirs_totaux": 4,
       "passes_d": 0,
-      "buts": 1,
+      "buts": 2,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
