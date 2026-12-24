@@ -1,10 +1,5 @@
 [
   {
-    "fixture_id": "1648568",
-    "status": "1H",
-    "match": "CFFEB - FocuSport"
-  },
-  {
     "fixture_id": "1654410",
     "status": "1H",
     "match": "Trabzonspor - Sebat Gençlikspor"
@@ -23,10 +18,5 @@
     "fixture_id": "1645916",
     "status": "2H",
     "match": "APEJES Academy - Cotonsport"
-  },
-  {
-    "fixture_id": "1653359",
-    "status": "2H",
-    "match": "Khaitan - Al Tadhamon"
   }
 ]
