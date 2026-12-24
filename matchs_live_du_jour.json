@@ -5,11 +5,6 @@
     "match": "Olympique Béja - CS Sfaxien"
   },
   {
-    "fixture_id": "1628079",
-    "status": "1H",
-    "match": "Al Kahrabaa - Mosul"
-  },
-  {
     "fixture_id": "1649625",
     "status": "1H",
     "match": "Paykan - Sepahan FC"
@@ -28,6 +23,11 @@
     "fixture_id": "1594951",
     "status": "2H",
     "match": "Haras El Hodood - Maleyet Kafr El Zayiat"
+  },
+  {
+    "fixture_id": "1594952",
+    "status": "2H",
+    "match": "La Viena FC - Baladiyyat Al Mehalla"
   },
   {
     "fixture_id": "1594953",
