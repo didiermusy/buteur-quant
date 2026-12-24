@@ -5239,3 +5239,15 @@ urllib.error.HTTPError: HTTP Error 403: Forbidden
 [2026-12-24T13:26:05.329404+00:00] fixture=1598123 status=2H rc=0 OK: 44 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=792/7500, api_rem=6304)
 [2026-12-24T13:26:05.597547+00:00] fixture=1649623 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
 [2026-12-24T13:26:05.868306+00:00] fixture=1649624 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T13:28:01.636876+00:00] fixture=1607497 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T13:28:01.919001+00:00] fixture=1628079 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T13:28:02.203354+00:00] fixture=1643085 status=1H rc=0 OK: 46 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=797/7500, api_rem=6298)
+[2026-12-24T13:28:02.503130+00:00] fixture=1643152 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T13:28:02.793281+00:00] fixture=1643154 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T13:28:03.066622+00:00] fixture=1643158 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T13:28:03.337837+00:00] fixture=1649625 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T13:28:03.611540+00:00] fixture=1651181 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T13:28:03.891857+00:00] fixture=1598123 status=2H rc=0 OK: 44 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=803/7500, api_rem=6292)
+[2026-12-24T13:28:04.160291+00:00] fixture=1649623 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T13:28:04.433677+00:00] fixture=1649645 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T13:28:04.705294+00:00] fixture=1654407 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
