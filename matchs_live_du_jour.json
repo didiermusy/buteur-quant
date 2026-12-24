@@ -50,13 +50,13 @@
     "match": "Bakaridjan - CS Bamako"
   },
   {
+    "fixture_id": "1657650",
+    "status": "1H",
+    "match": "Djoliba - AS Kayes"
+  },
+  {
     "fixture_id": "1653359",
     "status": "2H",
     "match": "Khaitan - Al Tadhamon"
-  },
-  {
-    "fixture_id": "1654404",
-    "status": "2H",
-    "match": "Göztepe - Çorum FK"
   }
 ]
