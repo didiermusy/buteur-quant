@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1598123,
-  "maj_ts": 1798120443,
-  "maj_iso": "2026-12-24T13:54:03.912472+00:00",
+  "maj_ts": 1798120563,
+  "maj_iso": "2026-12-24T13:56:03.856559+00:00",
   "joueurs": {
     "A. Berg": {
       "equipe": "Lamphun Warrior",
@@ -186,8 +186,8 @@
     },
     "Abdulrahman Kelani Essadi": {
       "equipe": "Lamphun Warrior",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
