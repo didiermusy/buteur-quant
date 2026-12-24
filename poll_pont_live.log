@@ -5797,3 +5797,10 @@ urllib.error.HTTPError: HTTP Error 403: Forbidden
 [2026-12-24T15:30:02.474020+00:00] fixture=1645916 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
 [2026-12-24T15:30:02.756760+00:00] fixture=1621727 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
 [2026-12-24T15:30:03.051369+00:00] fixture=1654404 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T15:32:01.719651+00:00] fixture=1612316 status=1H rc=0 OK: 40 joueurs ecrits dans /home/ubuntu/radar/stats_joueurs_live_pont.json (quota_local=1349/7500, api_rem=5684)
+[2026-12-24T15:32:02.032762+00:00] fixture=1645916 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T15:32:02.378051+00:00] fixture=1648565 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T15:32:02.681256+00:00] fixture=1648569 status=1H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T15:32:02.956614+00:00] fixture=1621727 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T15:32:03.226627+00:00] fixture=1653359 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee
+[2026-12-24T15:32:03.704419+00:00] fixture=1654404 status=2H rc=3 Payload vide: aucun joueur extrait, ecriture annulee

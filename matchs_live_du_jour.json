@@ -10,9 +10,24 @@
     "match": "APEJES Academy - Cotonsport"
   },
   {
+    "fixture_id": "1648565",
+    "status": "1H",
+    "match": "Comoé - RCK"
+  },
+  {
+    "fixture_id": "1648569",
+    "status": "1H",
+    "match": "SONABEL - Douanes"
+  },
+  {
     "fixture_id": "1621727",
     "status": "2H",
     "match": "Hapoel Ramat HaSharon - Hapoel Hadera"
+  },
+  {
+    "fixture_id": "1653359",
+    "status": "2H",
+    "match": "Khaitan - Al Tadhamon"
   },
   {
     "fixture_id": "1654404",
