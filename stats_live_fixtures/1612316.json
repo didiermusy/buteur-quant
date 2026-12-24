@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1612316,
-  "maj_ts": 1798125722,
-  "maj_iso": "2026-12-24T15:22:02.255537+00:00",
+  "maj_ts": 1798125841,
+  "maj_iso": "2026-12-24T15:24:01.804274+00:00",
   "joueurs": {
     "M. Mazzika": {
       "equipe": "Masr",
@@ -357,7 +357,7 @@
     "Mohamed Fakhry": {
       "equipe": "Al Ittihad",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
