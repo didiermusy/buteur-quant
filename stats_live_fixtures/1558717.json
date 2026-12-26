@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1558717,
-  "maj_ts": 1798292522,
-  "maj_iso": "2026-12-26T13:42:02.150534+00:00",
+  "maj_ts": 1798292642,
+  "maj_iso": "2026-12-26T13:44:02.348080+00:00",
   "joueurs": {
     "F. Situmona Mbemba": {
       "equipe": "Charleroi",
@@ -256,10 +256,10 @@
     },
     "J. Seys": {
       "equipe": "Club Brugge KV",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
-      "buts": 0,
+      "buts": 1,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
@@ -268,7 +268,7 @@
       "equipe": "Club Brugge KV",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
-      "passes_d": 0,
+      "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
