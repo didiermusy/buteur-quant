@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1557533,
-  "maj_ts": 1798299242,
-  "maj_iso": "2026-12-26T15:34:02.505567+00:00",
+  "maj_ts": 1798299362,
+  "maj_iso": "2026-12-26T15:36:02.815490+00:00",
   "joueurs": {
     "D. O&apos;Shea": {
       "equipe": "Ipswich",
@@ -297,7 +297,7 @@
     "Thiago": {
       "equipe": "Brentford",
       "tirs_cadres": 0,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
