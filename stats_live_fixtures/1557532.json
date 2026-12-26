@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1557532,
-  "maj_ts": 1798310642,
-  "maj_iso": "2026-12-26T18:44:02.340403+00:00",
+  "maj_ts": 1798310762,
+  "maj_iso": "2026-12-26T18:46:02.642898+00:00",
   "joueurs": {
     "Alisson Becker": {
       "equipe": "Liverpool",
@@ -306,8 +306,8 @@
     },
     "B. Norton-Cuffy": {
       "equipe": "Hull City",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 1,
