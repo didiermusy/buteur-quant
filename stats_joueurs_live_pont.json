@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1558722,
-  "maj_ts": 1798307762,
-  "maj_iso": "2026-12-26T17:56:02.463482+00:00",
+  "maj_ts": 1798307882,
+  "maj_iso": "2026-12-26T17:58:02.950566+00:00",
   "joueurs": {
     "Ł. Łakomy": {
       "equipe": "OH Leuven",
@@ -106,8 +106,8 @@
     },
     "J. Lawrence": {
       "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
