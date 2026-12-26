@@ -15,7 +15,7 @@
     ],
     "termine": true,
     "ts_termine": 1798295133.368572,
-    "maj_live": "16:05:41",
+    "maj_live": "16:07:50",
     "classement_live": [
       {
         "Joueur": "Nicolo Tresoldi",
@@ -128,14 +128,14 @@
     "date": "26/12/2026",
     "competition": "Premier League",
     "match": "Ipswich Town - Brentford",
-    "minute": 5,
+    "minute": 7,
     "score_dom": 0,
     "score_ext": 0,
     "faits_match": "First Half",
     "buteurs_live": [],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "16:05:41",
+    "maj_live": "16:06:55",
     "classement_live": [
       {
         "Joueur": "Igor Thiago",
@@ -153,7 +153,7 @@
         "Cartons Jaunes": 0,
         "Remplacé": false,
         "Ts Dernier Tir": 1798297541.5856562,
-        "Delta Tirs 10m": 1,
+        "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": true,
         "Conseil Live": ""
