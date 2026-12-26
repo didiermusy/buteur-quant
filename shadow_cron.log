@@ -3878,3 +3878,4 @@ MATCH_HITS=1/5 | RAISONS={'shadow_mode': 8, 'cote_sous_seuil_1.65': 1, 'joueur_a
 [SHADOW_OK] 26/12/2026|Club Brugge - Royal Charleroi SC|Hans Vanaken|DECISIF | Pro League • Club Brugge - Royal Charleroi SC | ⏱️ 34' • SCORE 0 - 0 (source: 14:06) | 💶 Cote réelle: 1.90 (indicative: ~1.90) | 📊 Data: DEGRADE_FALLBACK • Fenêtre: 15 min | ✅ Preuves: finition 1/1 • création 2PC/1CD • CPA actif • rythme/siège serré
 [SHADOW_OK] 26/12/2026|Club Brugge - Royal Charleroi SC|Hans Vanaken|BUTEUR | Pro League • Club Brugge - Royal Charleroi SC | ⏱️ 34' • SCORE 0 - 0 (source: 14:06) | 💶 Cote réelle: 2.80 (indicative: ~2.80) | 📊 Data: DEGRADE_FALLBACK • Fenêtre: 15 min | ✅ Preuves: 1 tir(s) surface • 1 cadré(s) • penalty actif • siège score serré
 MATCH_HITS=1/5 | RAISONS={'shadow_mode': 8, 'cote_sous_seuil_1.65': 1, 'joueur_absent_ou_non_confirme': 6}
+MATCH_HITS=1/5 | RAISONS={'snapshot_perime': 15}

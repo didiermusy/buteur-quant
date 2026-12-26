@@ -1,15 +1,15 @@
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Nicolo Tresoldi | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'shadow_mode', 'qualite': 'DEGRADE_FALLBACK', 'cle': '26/12/2026|Club Brugge - Royal Charleroi SC|Nicolo Tresoldi|BUTEUR'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Nicolo Tresoldi | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'shadow_mode', 'qualite': 'DEGRADE_FALLBACK', 'cle': '26/12/2026|Club Brugge - Royal Charleroi SC|Nicolo Tresoldi|PASSEUR'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Nicolo Tresoldi | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'cote_sous_seuil_1.65', 'qualite': 'INCOMPLET'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Adama Bojang | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'joueur_absent_ou_non_confirme', 'qualite': 'INCOMPLET'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Adama Bojang | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'joueur_absent_ou_non_confirme', 'qualite': 'INCOMPLET'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Adama Bojang | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'joueur_absent_ou_non_confirme', 'qualite': 'INCOMPLET'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Jakob Napoleon Romsaas | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'shadow_mode', 'qualite': 'DEGRADE_FALLBACK', 'cle': '26/12/2026|Club Brugge - Royal Charleroi SC|Jakob Napoleon Romsaas|PASSEUR'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Jakob Napoleon Romsaas | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'shadow_mode', 'qualite': 'DEGRADE_FALLBACK', 'cle': '26/12/2026|Club Brugge - Royal Charleroi SC|Jakob Napoleon Romsaas|DECISIF'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Jakob Napoleon Romsaas | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'shadow_mode', 'qualite': 'DEGRADE_FALLBACK', 'cle': '26/12/2026|Club Brugge - Royal Charleroi SC|Jakob Napoleon Romsaas|BUTEUR'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Hans Vanaken | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'shadow_mode', 'qualite': 'DEGRADE_FALLBACK', 'cle': '26/12/2026|Club Brugge - Royal Charleroi SC|Hans Vanaken|PASSEUR'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Hans Vanaken | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'shadow_mode', 'qualite': 'DEGRADE_FALLBACK', 'cle': '26/12/2026|Club Brugge - Royal Charleroi SC|Hans Vanaken|DECISIF'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Hans Vanaken | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'shadow_mode', 'qualite': 'DEGRADE_FALLBACK', 'cle': '26/12/2026|Club Brugge - Royal Charleroi SC|Hans Vanaken|BUTEUR'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Antoine Bernier | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'joueur_absent_ou_non_confirme', 'qualite': 'INCOMPLET'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Antoine Bernier | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'joueur_absent_ou_non_confirme', 'qualite': 'INCOMPLET'}
-2026-12-26T14:06:01 | Club Brugge - Royal Charleroi SC | Antoine Bernier | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'joueur_absent_ou_non_confirme', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Nicolo Tresoldi | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Nicolo Tresoldi | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Nicolo Tresoldi | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Adama Bojang | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Adama Bojang | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Adama Bojang | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Jakob Napoleon Romsaas | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Jakob Napoleon Romsaas | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Jakob Napoleon Romsaas | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Hans Vanaken | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Hans Vanaken | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Hans Vanaken | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Antoine Bernier | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Antoine Bernier | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T14:09:01 | Club Brugge - Royal Charleroi SC | Antoine Bernier | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
