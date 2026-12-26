@@ -182,5 +182,43 @@
     "tier": "+++",
     "marche_initial": "🎯 BUTEUR",
     "notifie_le": "2026-12-26 13:59:55"
+  },
+  "26/12/2026|Hull City - Liverpool|Alexander Isak": {
+    "sig": "26/12/2026|Hull City - Liverpool|Alexander Isak",
+    "date": "26/12/2026",
+    "competition": "Premier League",
+    "match": "Hull City - Liverpool",
+    "joueur": "Alexander Isak",
+    "equipe": "Liverpool",
+    "radar_tier": "+++",
+    "tier_initial": "+++",
+    "marche_initial": "🎯 BUTEUR",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 3 tirs cadrés / 6 tirs",
+      "⚖️ Score serré (0-0)",
+      "🔥 Match Ouvert (Over)",
+      "🎯 Tireur Penalty N°1"
+    ],
+    "score_live_initial": 99.5,
+    "score_pm": 94.6,
+    "cote_alerte": 2.59,
+    "minute_alerte": 45,
+    "score_match_alerte": "0 - 0",
+    "ts_debut": 1798308944.6512315,
+    "heure_debut": "19:15",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": false
+  },
+  "Hull City - Liverpool|Alexander Isak|+++": {
+    "date": "26/12/2026",
+    "match": "Hull City - Liverpool",
+    "joueur": "Alexander Isak",
+    "equipe": "Liverpool",
+    "tier": "+++",
+    "marche_initial": "🎯 BUTEUR",
+    "notifie_le": "2026-12-26 19:15:52"
   }
 }
