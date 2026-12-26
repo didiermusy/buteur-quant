@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1557532,
-  "maj_ts": 1798306561,
-  "maj_iso": "2026-12-26T17:36:01.724697+00:00",
+  "maj_ts": 1798306681,
+  "maj_iso": "2026-12-26T17:38:01.731307+00:00",
   "joueurs": {
     "Alisson Becker": {
       "equipe": "Liverpool",
@@ -76,8 +76,8 @@
     },
     "J. Gomez": {
       "equipe": "Liverpool",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
