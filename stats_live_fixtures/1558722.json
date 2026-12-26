@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1558722,
-  "maj_ts": 1798309441,
-  "maj_iso": "2026-12-26T18:24:01.979810+00:00",
+  "maj_ts": 1798309561,
+  "maj_iso": "2026-12-26T18:26:01.644640+00:00",
   "joueurs": {
     "Ł. Łakomy": {
       "equipe": "OH Leuven",
@@ -297,7 +297,7 @@
     "S. Saito": {
       "equipe": "KVC Westerlo",
       "tirs_cadres": 0,
-      "tirs_totaux": 2,
+      "tirs_totaux": 3,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
