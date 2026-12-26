@@ -15,7 +15,7 @@
     ],
     "termine": true,
     "ts_termine": 1798295133.368572,
-    "maj_live": "19:33:03",
+    "maj_live": "19:34:36",
     "classement_live": [
       {
         "Joueur": "Nicolo Tresoldi",
@@ -135,7 +135,7 @@
     "buteurs_live": [],
     "termine": true,
     "ts_termine": 1798304184.2567885,
-    "maj_live": "19:33:03",
+    "maj_live": "19:34:36",
     "classement_live": [
       {
         "Joueur": "Igor Thiago",
@@ -248,14 +248,14 @@
     "date": "26/12/2026",
     "competition": "Pro League",
     "match": "OH Leuven - KVC Westerlo",
-    "minute": 57,
+    "minute": 58,
     "score_dom": 0,
     "score_ext": 0,
     "faits_match": "Second Half",
     "buteurs_live": [],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "19:33:03",
+    "maj_live": "19:34:36",
     "classement_live": [
       {
         "Joueur": "Norman Bassette",
@@ -263,16 +263,16 @@
         "Poste": "BU",
         "Contexte": "🎯 PEN • 🔥 OVER — Buteur en grande forme avec Westerlo, très menaçant dans la surface adverse.",
         "Score Pré-Match": 91.8,
-        "Score Live": 91.8,
+        "Score Live": 97.3,
         "Cote Buteur": 2.9,
         "Cote Buteur Live": 2.9,
         "Buts Live": 0,
         "Passes D Live": 0,
         "Tirs Cadrés": 0,
-        "Tirs Totaux": 0,
+        "Tirs Totaux": 1,
         "Cartons Jaunes": 0,
         "Remplacé": false,
-        "Ts Dernier Tir": 0.0,
+        "Ts Dernier Tir": 1798310046.4778237,
         "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": true,
@@ -326,16 +326,16 @@
     "date": "26/12/2026",
     "competition": "Premier League",
     "match": "Hull City - Liverpool",
-    "minute": 45,
+    "minute": 46,
     "score_dom": 0,
     "score_ext": 1,
-    "faits_match": "Halftime",
+    "faits_match": "Second Half",
     "buteurs_live": [
       "⚽ Alexis Mac Allister (45'+1')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "19:33:03",
+    "maj_live": "19:34:36",
     "classement_live": [
       {
         "Joueur": "Alexander Isak",
