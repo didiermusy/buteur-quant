@@ -129,7 +129,7 @@
     "competition": "Premier League",
     "date": "26/12/2026",
     "heure": "16:00",
-    "minute": 20,
+    "minute": 25,
     "score_dom": 0,
     "score_ext": 0,
     "faits_match": "First Half",
@@ -145,7 +145,7 @@
         "Évolution": 4.0,
         "Créativité xA": 5.5,
         "Cote Buteur": 2.2,
-        "Cote Buteur Live": 2.32,
+        "Cote Buteur Live": 2.44,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 1,
         "Delta Tirs 10m": 0,
@@ -167,7 +167,7 @@
         "Évolution": 2.0,
         "Créativité xA": 8.5,
         "Cote Buteur": 3.8,
-        "Cote Buteur Live": 4.01,
+        "Cote Buteur Live": 4.22,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 0,
         "Delta Tirs 10m": 0,
@@ -189,7 +189,7 @@
         "Évolution": 2.0,
         "Créativité xA": 7.6,
         "Cote Buteur": 4.5,
-        "Cote Buteur Live": 4.75,
+        "Cote Buteur Live": 4.99,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 0,
         "Delta Tirs 10m": 0,
@@ -211,7 +211,7 @@
         "Évolution": 2.0,
         "Créativité xA": 8.2,
         "Cote Buteur": 5.5,
-        "Cote Buteur Live": 5.8,
+        "Cote Buteur Live": 6.1,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 0,
         "Delta Tirs 10m": 0,
@@ -233,7 +233,7 @@
         "Évolution": 2.0,
         "Créativité xA": 7.0,
         "Cote Buteur": 3.1,
-        "Cote Buteur Live": 3.27,
+        "Cote Buteur Live": 3.44,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 0,
         "Delta Tirs 10m": 0,
@@ -248,6 +248,6 @@
         "Conseil Live": "⏸ Observation"
       }
     ],
-    "maj_live": "16:20:41"
+    "maj_live": "16:24:50"
   }
 }
