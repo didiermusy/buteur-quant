@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1558717,
-  "maj_ts": 1798292881,
-  "maj_iso": "2026-12-26T13:48:01.985802+00:00",
+  "maj_ts": 1798293001,
+  "maj_iso": "2026-12-26T13:50:01.762866+00:00",
   "joueurs": {
     "F. Situmona Mbemba": {
       "equipe": "Charleroi",
@@ -137,7 +137,7 @@
     "P. Pflücke": {
       "equipe": "Charleroi",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
