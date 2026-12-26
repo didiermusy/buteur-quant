@@ -248,14 +248,14 @@
     "date": "26/12/2026",
     "competition": "Pro League",
     "match": "OH Leuven - KVC Westerlo",
-    "minute": 1,
+    "minute": 3,
     "score_dom": 0,
     "score_ext": 0,
     "faits_match": "First Half",
     "buteurs_live": [],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "18:18:42",
+    "maj_live": "18:20:26",
     "classement_live": [
       {
         "Joueur": "Norman Bassette",
