@@ -375,7 +375,7 @@
     "date": "26/12/2026",
     "competition": "Pro League",
     "match": "Club Brugge - Royal Charleroi SC",
-    "minute": 44,
+    "minute": 45,
     "score_dom": 1,
     "score_ext": 0,
     "faits_match": "First Half",
@@ -384,7 +384,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "14:16:34",
+    "maj_live": "14:18:10",
     "classement_live": [
       {
         "Joueur": "Nicolo Tresoldi",
