@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1557532,
-  "maj_ts": 1798311721,
-  "maj_iso": "2026-12-26T19:02:01.713650+00:00",
+  "maj_ts": 1798311842,
+  "maj_iso": "2026-12-26T19:04:02.139193+00:00",
   "joueurs": {
     "Alisson Becker": {
       "equipe": "Liverpool",
@@ -27,7 +27,7 @@
     "Víctor Muñoz": {
       "equipe": "Liverpool",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -227,7 +227,7 @@
     "S. Thomas": {
       "equipe": "Hull City",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
