@@ -1,72 +1,72 @@
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Nicolo Tresoldi | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Nicolo Tresoldi | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Nicolo Tresoldi | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Adama Bojang | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Adama Bojang | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Adama Bojang | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Jakob Napoleon Romsaas | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Jakob Napoleon Romsaas | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Jakob Napoleon Romsaas | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Hans Vanaken | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Hans Vanaken | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Hans Vanaken | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Antoine Bernier | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Antoine Bernier | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Club Brugge - Royal Charleroi SC | Antoine Bernier | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Igor Thiago | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Igor Thiago | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Igor Thiago | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Kevin Schade | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Kevin Schade | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Kevin Schade | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Mikkel Damsgaard | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Mikkel Damsgaard | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Mikkel Damsgaard | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Leif Davis | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Leif Davis | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Leif Davis | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Jack Clarke | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Jack Clarke | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Ipswich Town - Brentford | Jack Clarke | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | OH Leuven - KVC Westerlo | Norman Bassette | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | OH Leuven - KVC Westerlo | Norman Bassette | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | OH Leuven - KVC Westerlo | Norman Bassette | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | OH Leuven - KVC Westerlo | Isa Sakamoto | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | OH Leuven - KVC Westerlo | Isa Sakamoto | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | OH Leuven - KVC Westerlo | Isa Sakamoto | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | OH Leuven - KVC Westerlo | Shunsuke Saito | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | OH Leuven - KVC Westerlo | Shunsuke Saito | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | OH Leuven - KVC Westerlo | Shunsuke Saito | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Hull City - Liverpool | Alexander Isak | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'shadow_mode', 'qualite': 'DEGRADE_FALLBACK', 'cle': '26/12/2026|Hull City - Liverpool|Alexander Isak|BUTEUR'}
-2026-12-26T20:15:01 | Hull City - Liverpool | Alexander Isak | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'shadow_mode', 'qualite': 'DEGRADE_FALLBACK', 'cle': '26/12/2026|Hull City - Liverpool|Alexander Isak|PASSEUR'}
-2026-12-26T20:15:01 | Hull City - Liverpool | Alexander Isak | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'cote_sous_seuil_1.65', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Hull City - Liverpool | Florian Wirtz | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'joueur_absent_ou_non_confirme', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Hull City - Liverpool | Florian Wirtz | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'joueur_absent_ou_non_confirme', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Hull City - Liverpool | Florian Wirtz | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'joueur_absent_ou_non_confirme', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Erling Haaland | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Erling Haaland | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Erling Haaland | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Harvey Barnes | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Harvey Barnes | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Harvey Barnes | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Phil Foden | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Phil Foden | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Phil Foden | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Rayan Cherki | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Rayan Cherki | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Rayan Cherki | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Matias Fernandez-Pardo | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Matias Fernandez-Pardo | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Matias Fernandez-Pardo | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Jeremy Doku | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Jeremy Doku | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Jeremy Doku | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Enzo Fernandez | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Enzo Fernandez | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Enzo Fernandez | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Antoine Semenyo | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Antoine Semenyo | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | Antoine Semenyo | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | William Osula | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | William Osula | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
-2026-12-26T20:15:01 | Newcastle United - Manchester City | William Osula | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Nicolo Tresoldi | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Nicolo Tresoldi | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Nicolo Tresoldi | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Adama Bojang | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Adama Bojang | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Adama Bojang | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Jakob Napoleon Romsaas | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Jakob Napoleon Romsaas | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Jakob Napoleon Romsaas | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Hans Vanaken | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Hans Vanaken | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Hans Vanaken | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Antoine Bernier | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Antoine Bernier | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Club Brugge - Royal Charleroi SC | Antoine Bernier | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Igor Thiago | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Igor Thiago | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Igor Thiago | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Kevin Schade | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Kevin Schade | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Kevin Schade | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Mikkel Damsgaard | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Mikkel Damsgaard | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Mikkel Damsgaard | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Leif Davis | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Leif Davis | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Leif Davis | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Jack Clarke | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Jack Clarke | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Ipswich Town - Brentford | Jack Clarke | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | OH Leuven - KVC Westerlo | Norman Bassette | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | OH Leuven - KVC Westerlo | Norman Bassette | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | OH Leuven - KVC Westerlo | Norman Bassette | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | OH Leuven - KVC Westerlo | Isa Sakamoto | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | OH Leuven - KVC Westerlo | Isa Sakamoto | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | OH Leuven - KVC Westerlo | Isa Sakamoto | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | OH Leuven - KVC Westerlo | Shunsuke Saito | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | OH Leuven - KVC Westerlo | Shunsuke Saito | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | OH Leuven - KVC Westerlo | Shunsuke Saito | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Hull City - Liverpool | Alexander Isak | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'shadow_mode', 'qualite': 'DEGRADE_FALLBACK', 'cle': '26/12/2026|Hull City - Liverpool|Alexander Isak|BUTEUR'}
+2026-12-26T20:18:01 | Hull City - Liverpool | Alexander Isak | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'shadow_mode', 'qualite': 'DEGRADE_FALLBACK', 'cle': '26/12/2026|Hull City - Liverpool|Alexander Isak|PASSEUR'}
+2026-12-26T20:18:01 | Hull City - Liverpool | Alexander Isak | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'cote_sous_seuil_1.65', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Hull City - Liverpool | Florian Wirtz | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'joueur_absent_ou_non_confirme', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Hull City - Liverpool | Florian Wirtz | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'joueur_absent_ou_non_confirme', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Hull City - Liverpool | Florian Wirtz | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'joueur_absent_ou_non_confirme', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Erling Haaland | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Erling Haaland | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Erling Haaland | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Harvey Barnes | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Harvey Barnes | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Harvey Barnes | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Phil Foden | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Phil Foden | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Phil Foden | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Rayan Cherki | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Rayan Cherki | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Rayan Cherki | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Matias Fernandez-Pardo | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Matias Fernandez-Pardo | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Matias Fernandez-Pardo | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Jeremy Doku | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Jeremy Doku | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Jeremy Doku | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Enzo Fernandez | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Enzo Fernandez | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Enzo Fernandez | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Antoine Semenyo | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Antoine Semenyo | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | Antoine Semenyo | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | William Osula | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | William Osula | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
+2026-12-26T20:18:01 | Newcastle United - Manchester City | William Osula | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'snapshot_perime', 'qualite': 'INCOMPLET'}
