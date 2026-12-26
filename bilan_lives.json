@@ -720,5 +720,33 @@
     "delai_min": 27.4,
     "minute_resolution": 49,
     "score_resolution": "0 - 1"
+  },
+  "26/12/2026|Club Brugge - Royal Charleroi SC|Nicolo Tresoldi": {
+    "sig": "26/12/2026|Club Brugge - Royal Charleroi SC|Nicolo Tresoldi",
+    "date": "26/12/2026",
+    "competition": "Pro League",
+    "match": "Club Brugge - Royal Charleroi SC",
+    "joueur": "Nicolo Tresoldi",
+    "equipe": "Club Brugge",
+    "radar_tier": "+++",
+    "tier_initial": "+++",
+    "marche_initial": "🎯 BUTEUR",
+    "preuves_initiales": [
+      "⚡ Tir très récent (< 8 min)",
+      "🎯 1 tir cadré / 1 tirs",
+      "🔥 Match Ouvert (Over)",
+      "🎯 Tireur Penalty N°1"
+    ],
+    "score_live_initial": 99.5,
+    "score_pm": 94.9,
+    "cote_alerte": 2.1,
+    "minute_alerte": 28,
+    "score_match_alerte": "0 - 0",
+    "ts_debut": 1798289995.5278006,
+    "heure_debut": "13:59",
+    "statut": "EN_COURS",
+    "buts_finaux": 0,
+    "passes_finales": 0,
+    "remplace": false
   }
 }
