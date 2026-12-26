@@ -4286,3 +4286,4 @@ MATCH_HITS=2/2 | RAISONS={'match_non_en_cours': 30}
 [SHADOW_OK] 26/12/2026|OH Leuven - KVC Westerlo|Shunsuke Saito|PASSEUR | Pro League • OH Leuven - KVC Westerlo | ⏱️ 3' • SCORE 0 - 0 (source: 18:20) | 💶 Cote réelle: 4.70 (indicative: ~4.70) | 📊 Data: DEGRADE_FALLBACK • Fenêtre: 15 min | ✅ Preuves: 2 passes clés / 1 centres • siège collectif
 [SHADOW_OK] 26/12/2026|OH Leuven - KVC Westerlo|Shunsuke Saito|DECISIF | Pro League • OH Leuven - KVC Westerlo | ⏱️ 3' • SCORE 0 - 0 (source: 18:20) | 💶 Cote réelle: 2.35 (indicative: ~2.35) | 📊 Data: DEGRADE_FALLBACK • Fenêtre: 15 min | ✅ Preuves: finition 1/1 • création 2PC/1CD • rythme/siège serré
 MATCH_HITS=3/3 | RAISONS={'match_non_en_cours': 30, 'shadow_mode': 9}
+MATCH_HITS=3/3 | RAISONS={'match_non_en_cours': 30, 'snapshot_perime': 9}
