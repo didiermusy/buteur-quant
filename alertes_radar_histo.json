@@ -207,10 +207,11 @@
     "score_match_alerte": "0 - 0",
     "ts_debut": 1798308944.6512315,
     "heure_debut": "19:15",
-    "statut": "EN_COURS",
+    "statut": "PERDU",
     "buts_finaux": 0,
     "passes_finales": 0,
-    "remplace": false
+    "remplace": false,
+    "heure_resolution": "20:24"
   },
   "Hull City - Liverpool|Alexander Isak|+++": {
     "date": "26/12/2026",

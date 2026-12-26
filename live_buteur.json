@@ -15,7 +15,7 @@
     ],
     "termine": true,
     "ts_termine": 1798295133.368572,
-    "maj_live": "20:23:03",
+    "maj_live": "20:25:12",
     "classement_live": [
       {
         "Joueur": "Nicolo Tresoldi",
@@ -135,7 +135,7 @@
     "buteurs_live": [],
     "termine": true,
     "ts_termine": 1798304184.2567885,
-    "maj_live": "20:23:03",
+    "maj_live": "20:25:12",
     "classement_live": [
       {
         "Joueur": "Igor Thiago",
@@ -255,7 +255,7 @@
     "buteurs_live": [],
     "termine": true,
     "ts_termine": 1798312151.7170968,
-    "maj_live": "20:23:03",
+    "maj_live": "20:25:12",
     "classement_live": [
       {
         "Joueur": "Norman Bassette",
@@ -329,14 +329,14 @@
     "minute": 90,
     "score_dom": 1,
     "score_ext": 1,
-    "faits_match": "Second Half",
+    "faits_match": "Full Time",
     "buteurs_live": [
       "⚽ Alexis Mac Allister (45'+1')",
       "⚽ John Egan (60')"
     ],
-    "termine": false,
-    "ts_termine": 0.0,
-    "maj_live": "20:23:03",
+    "termine": true,
+    "ts_termine": 1798313067.6618078,
+    "maj_live": "20:25:12",
     "classement_live": [
       {
         "Joueur": "Alexander Isak",
@@ -350,11 +350,11 @@
         "Buts Live": 0,
         "Passes D Live": 0,
         "Tirs Cadrés": 3,
-        "Tirs Totaux": 6,
+        "Tirs Totaux": 7,
         "Cartons Jaunes": 0,
         "Remplacé": false,
-        "Ts Dernier Tir": 1798308647.980941,
-        "Delta Tirs 10m": 0,
+        "Ts Dernier Tir": 1798313112.916959,
+        "Delta Tirs 10m": 1,
         "Match Ouvert": true,
         "Penalty Taker": true,
         "Conseil Live": ""
@@ -365,7 +365,7 @@
         "Poste": "MOC",
         "Contexte": "📐 CPA • 🔥 OVER — Passeur clé et maître à jouer, excellent sur les phases de transition et CPA.",
         "Score Pré-Match": 66.3,
-        "Score Live": 71.8,
+        "Score Live": 67.8,
         "Cote Buteur": 2.75,
         "Cote Buteur Live": 2.75,
         "Buts Live": 0,
