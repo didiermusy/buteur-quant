@@ -1,101 +1,11 @@
 {
   "source": "api-football",
-  "fixture_id": 1558722,
-  "maj_ts": 1798312082,
-  "maj_iso": "2026-12-26T19:08:02.537997+00:00",
+  "fixture_id": 1557532,
+  "maj_ts": 1798312202,
+  "maj_iso": "2026-12-26T19:10:02.406835+00:00",
   "joueurs": {
-    "Ł. Łakomy": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "K. Vroman": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "T. Vlietinck": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "K. Vaesen": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "A. Traoré": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "E. Pletinckx": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "T. Ogiwara": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "H. Bulut": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "B. Kayo": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "D. van den Heuvel": {
-      "equipe": "OH Leuven",
+    "Alisson Becker": {
+      "equipe": "Liverpool",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -104,8 +14,68 @@
       "remplace": false,
       "xG": 0.0
     },
-    "J. Lawrence": {
-      "equipe": "OH Leuven",
+    "A. Isak": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 3,
+      "tirs_totaux": 5,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Víctor Muñoz": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "R. Ngumoha": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "T. Nyoni": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "A. Mac Allister": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 1,
+      "tirs_totaux": 2,
+      "passes_d": 0,
+      "buts": 1,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "M. Kerkez": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "J. Gomez": {
+      "equipe": "Liverpool",
       "tirs_cadres": 1,
       "tirs_totaux": 1,
       "passes_d": 0,
@@ -114,18 +84,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "N. Dussenne": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "R. Nyakossi": {
-      "equipe": "OH Leuven",
+    "J. Jacquet": {
+      "equipe": "Liverpool",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -134,248 +94,148 @@
       "remplace": false,
       "xG": 0.0
     },
-    "Óscar Gil": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "W. George": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "B. Verstraete": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "D. Opoku": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 1,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "W. Balikwisha": {
-      "equipe": "OH Leuven",
+    "D. Szoboszlai": {
+      "equipe": "Liverpool",
       "tirs_cadres": 1,
-      "tirs_totaux": 3,
+      "tirs_totaux": 2,
+      "passes_d": 1,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "L. Koumas": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "F. Chiesa": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "J. McConnell": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "L. Chambers": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "F. Wirtz": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "K. Tsimikas": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "G. Leoni": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "G. Mamardashvili": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "W. Wright": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "J. Frimpong": {
+      "equipe": "Liverpool",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "S. Yamada": {
-      "equipe": "OH Leuven",
+    "K. Tzolakis": {
+      "equipe": "Hull City",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "Ilyas  Ansah": {
+      "equipe": "Hull City",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Thomas": {
+      "equipe": "Hull City",
       "tirs_cadres": 0,
       "tirs_totaux": 1,
-      "passes_d": 0,
+      "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
       "xG": 0.0
     },
-    "E. Addai": {
-      "equipe": "OH Leuven",
-      "tirs_cadres": 0,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "T. Van den Keybus": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "F. Tsimba": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "C. Sandra": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 2,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "B. Lathouwers": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "S. Kimura": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "L. Flø": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "D. Diongu": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "D. Amegnaglo": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": true,
-      "xG": 0.0
-    },
-    "I. Sakamoto": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "S. Saito": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 3,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "Reno Münz": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "L. Mbamba-Muanda": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 1,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "D. Haspolat": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "I. Fofana": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "F. Ferraro": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "C. Congreve": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 2,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "N. Bassette": {
-      "equipe": "KVC Westerlo",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
-      "passes_d": 0,
-      "buts": 0,
-      "cartons_jaunes": 0,
-      "remplace": false,
-      "xG": 0.0
-    },
-    "B. Balogh": {
-      "equipe": "KVC Westerlo",
+    "R. Slater": {
+      "equipe": "Hull City",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -384,8 +244,8 @@
       "remplace": false,
       "xG": 0.0
     },
-    "A. Jungdal": {
-      "equipe": "KVC Westerlo",
+    "M. Crooks": {
+      "equipe": "Hull City",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
@@ -394,8 +254,148 @@
       "remplace": false,
       "xG": 0.0
     },
-    "N. Bohamdi-Kamoni": {
-      "equipe": "KVC Westerlo",
+    "M. Belloumi": {
+      "equipe": "Hull City",
+      "tirs_cadres": 1,
+      "tirs_totaux": 2,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "L. Gourna-Douath": {
+      "equipe": "Hull City",
+      "tirs_cadres": 0,
+      "tirs_totaux": 3,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "N. Mendy": {
+      "equipe": "Hull City",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "J. Egan": {
+      "equipe": "Hull City",
+      "tirs_cadres": 1,
+      "tirs_totaux": 2,
+      "passes_d": 0,
+      "buts": 1,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "S. Ajayi": {
+      "equipe": "Hull City",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "B. Norton-Cuffy": {
+      "equipe": "Hull City",
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 1,
+      "remplace": false,
+      "xG": 0.0
+    },
+    "M. Cho": {
+      "equipe": "Hull City",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "C. Mouzakitis": {
+      "equipe": "Hull City",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "J. Hjertø-Dahl": {
+      "equipe": "Hull City",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "J. Gelhardt": {
+      "equipe": "Hull City",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "L. Herrington": {
+      "equipe": "Hull City",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "P. McNair": {
+      "equipe": "Hull City",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "C. Hughes": {
+      "equipe": "Hull City",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "D. Phillips": {
+      "equipe": "Hull City",
+      "tirs_cadres": 0,
+      "tirs_totaux": 0,
+      "passes_d": 0,
+      "buts": 0,
+      "cartons_jaunes": 0,
+      "remplace": true,
+      "xG": 0.0
+    },
+    "J. Butland": {
+      "equipe": "Hull City",
       "tirs_cadres": 0,
       "tirs_totaux": 0,
       "passes_d": 0,
