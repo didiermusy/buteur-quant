@@ -375,7 +375,7 @@
     "date": "26/12/2026",
     "competition": "Pro League",
     "match": "Club Brugge - Royal Charleroi SC",
-    "minute": 62,
+    "minute": 64,
     "score_dom": 2,
     "score_ext": 0,
     "faits_match": "Second Half",
@@ -385,7 +385,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "14:52:07",
+    "maj_live": "14:53:44",
     "classement_live": [
       {
         "Joueur": "Nicolo Tresoldi",
@@ -435,7 +435,7 @@
         "Poste": "MOC",
         "Contexte": "📐 CPA • 🔥 OVER — Principal créateur et danger constant de Charleroi, buteur lors de la dernière journée.",
         "Score Pré-Match": 77.9,
-        "Score Live": 84.9,
+        "Score Live": 80.9,
         "Cote Buteur": 4.2,
         "Cote Buteur Live": 4.2,
         "Buts Live": 0,
