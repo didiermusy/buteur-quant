@@ -15,7 +15,7 @@
     ],
     "termine": true,
     "ts_termine": 1798295133.368572,
-    "maj_live": "16:41:26",
+    "maj_live": "16:43:04",
     "classement_live": [
       {
         "Joueur": "Nicolo Tresoldi",
@@ -128,14 +128,14 @@
     "date": "26/12/2026",
     "competition": "Premier League",
     "match": "Ipswich Town - Brentford",
-    "minute": 41,
+    "minute": 43,
     "score_dom": 0,
     "score_ext": 0,
     "faits_match": "First Half",
     "buteurs_live": [],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "16:41:26",
+    "maj_live": "16:43:04",
     "classement_live": [
       {
         "Joueur": "Igor Thiago",
@@ -143,7 +143,7 @@
         "Poste": "BU",
         "Contexte": "🎯 PEN • 🔥 OVER — Principal point d'ancrage offensif des Bees face à la pire défense de Premier League.",
         "Score Pré-Match": 93.5,
-        "Score Live": 99.5,
+        "Score Live": 96.5,
         "Cote Buteur": 2.2,
         "Cote Buteur Live": 2.2,
         "Buts Live": 0,
