@@ -15,7 +15,7 @@
     ],
     "termine": true,
     "ts_termine": 1798295133.368572,
-    "maj_live": "17:57:09",
+    "maj_live": "17:58:41",
     "classement_live": [
       {
         "Joueur": "Nicolo Tresoldi",
@@ -135,7 +135,7 @@
     "buteurs_live": [],
     "termine": true,
     "ts_termine": 1798304184.2567885,
-    "maj_live": "17:57:09",
+    "maj_live": "17:58:41",
     "classement_live": [
       {
         "Joueur": "Igor Thiago",
@@ -153,7 +153,7 @@
         "Cartons Jaunes": 0,
         "Remplacé": false,
         "Ts Dernier Tir": 1798304229.485691,
-        "Delta Tirs 10m": 1,
+        "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": true,
         "Conseil Live": ""
