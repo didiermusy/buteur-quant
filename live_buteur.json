@@ -375,14 +375,14 @@
     "date": "26/12/2026",
     "competition": "Pro League",
     "match": "Club Brugge - Royal Charleroi SC",
-    "minute": 38,
+    "minute": 39,
     "score_dom": 0,
     "score_ext": 0,
     "faits_match": "First Half",
     "buteurs_live": [],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "14:10:07",
+    "maj_live": "14:11:44",
     "classement_live": [
       {
         "Joueur": "Nicolo Tresoldi",
@@ -400,7 +400,7 @@
         "Cartons Jaunes": 0,
         "Remplacé": false,
         "Ts Dernier Tir": 1798290607.6417084,
-        "Delta Tirs 10m": 1,
+        "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": true,
         "Conseil Live": "[+++] 🎯 BUTEUR"
