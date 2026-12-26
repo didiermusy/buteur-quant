@@ -1972,10 +1972,10 @@ elif ong == "PREMATCH":
         cle_sel = st.selectbox(
             "Consulter l'analyse d'un match :",
             options=list(analyses_jour.keys()),
-            format_func=lambda k: f"{analyses_jour[k].get('heure', '')} • {analyses_jour[k]['match']} ({'🟢 Compo H-60 OK' if analyses_jour[k].get('resultat', '').get('mode_h60') else '⏳ Attente H-60 auto'})",
+            format_func=lambda k: f"{analyses_jour[k].get('heure', '')} • {analyses_jour[k]['match']} ({'🟢 Compo H-60 OK' if (analyses_jour[k].get('resultat') or {}).get('mode_h60') else '⏳ Attente H-60 auto'})",
         )
         v_cur = analyses_jour[cle_sel]
-        res_cur = v_cur["resultat"]
+        res_cur = v_cur.get("resultat") or {}
         ctx_cur = v_cur.get("contexte_match") or {}
         _, st_m_lbl = determiner_statut_match_auto(v_cur["date"], v_cur.get("heure", ""), live_jour.get(cle_sel))
         tag_over = " • 🔥 MATCH OUVERT (Over)" if ctx_cur.get("match_ouvert_over") else (" • 🛡️ Match Fermé (Under)" if ctx_cur.get("match_ferme_under") else "")
