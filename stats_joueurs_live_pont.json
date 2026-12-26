@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1558717,
-  "maj_ts": 1798294922,
-  "maj_iso": "2026-12-26T14:22:02.437123+00:00",
+  "maj_ts": 1798295042,
+  "maj_iso": "2026-12-26T14:24:02.236719+00:00",
   "joueurs": {
     "F. Situmona Mbemba": {
       "equipe": "Charleroi",
@@ -250,7 +250,7 @@
       "tirs_totaux": 3,
       "passes_d": 0,
       "buts": 1,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
