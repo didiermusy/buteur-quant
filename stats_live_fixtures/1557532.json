@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1557532,
-  "maj_ts": 1798306921,
-  "maj_iso": "2026-12-26T17:42:01.925832+00:00",
+  "maj_ts": 1798307041,
+  "maj_iso": "2026-12-26T17:44:01.878343+00:00",
   "joueurs": {
     "Alisson Becker": {
       "equipe": "Liverpool",
@@ -96,8 +96,8 @@
     },
     "D. Szoboszlai": {
       "equipe": "Liverpool",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
