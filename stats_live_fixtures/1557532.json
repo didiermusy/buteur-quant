@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1557532,
-  "maj_ts": 1798311241,
-  "maj_iso": "2026-12-26T18:54:01.829367+00:00",
+  "maj_ts": 1798311361,
+  "maj_iso": "2026-12-26T18:56:01.946624+00:00",
   "joueurs": {
     "Alisson Becker": {
       "equipe": "Liverpool",
@@ -37,7 +37,7 @@
     "R. Ngumoha": {
       "equipe": "Liverpool",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
