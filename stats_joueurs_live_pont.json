@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1558722,
-  "maj_ts": 1798310522,
-  "maj_iso": "2026-12-26T18:42:02.654303+00:00",
+  "maj_ts": 1798310642,
+  "maj_iso": "2026-12-26T18:44:02.628541+00:00",
   "joueurs": {
     "Ł. Łakomy": {
       "equipe": "OH Leuven",
@@ -317,7 +317,7 @@
     "L. Mbamba-Muanda": {
       "equipe": "KVC Westerlo",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
