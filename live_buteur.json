@@ -375,16 +375,17 @@
     "date": "26/12/2026",
     "competition": "Pro League",
     "match": "Club Brugge - Royal Charleroi SC",
-    "minute": 51,
-    "score_dom": 1,
+    "minute": 53,
+    "score_dom": 2,
     "score_ext": 0,
     "faits_match": "Second Half",
     "buteurs_live": [
-      "⚽ Nicolo Tresoldi (41')"
+      "⚽ Nicolo Tresoldi (41')",
+      "⚽ Joaquin Seys (51')"
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "14:40:45",
+    "maj_live": "14:42:22",
     "classement_live": [
       {
         "Joueur": "Nicolo Tresoldi",
