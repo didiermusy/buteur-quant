@@ -72,10 +72,6 @@ def _envoyer_telegram_rapide(message: str, parse_mode: str = "HTML"):
         return False, "Missing Telegram token/chat_id"
     txt = str(message or "")
     safe_html = txt.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;") if parse_mode == "HTML" else txt
-    if "winamax.fr/paris-sportifs/live" not in txt:
-        txt += "\n\n👉 Ouvrir Winamax Live : https://www.winamax.fr/paris-sportifs/live"
-    if "winamax.fr/paris-sportifs/live" not in safe_html:
-        safe_html += "\n\n<a href=\"https://www.winamax.fr/paris-sportifs/live\">👉 Ouvrir Winamax Live</a>" if parse_mode == "HTML" else "\n\n👉 Ouvrir Winamax Live : https://www.winamax.fr/paris-sportifs/live"
     try:
         res = _post_tg_message(token, chat_id, safe_html, parse_mode=parse_mode)
         if isinstance(res, dict) and res.get("ok"):

@@ -631,7 +631,6 @@ def _envoyer_telegram_moteur(titre: str, message: str) -> None:
         print("[TG_FAIL] moteur: missing token/chat_id", flush=True)
         return
     raw = f"<b>{html.escape(titre)}</b>\n{html.escape(message)}" if titre else html.escape(message)
-    raw += "\n\n<a href=\"https://www.winamax.fr/paris-sportifs/live\">👉 Ouvrir Winamax Live</a>"
     url = f"https://api.telegram.org/bot{token}/sendMessage"
     data = urllib.parse.urlencode({
         "chat_id": chat_id,
