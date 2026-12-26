@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1557532,
-  "maj_ts": 1798307642,
-  "maj_iso": "2026-12-26T17:54:02.002425+00:00",
+  "maj_ts": 1798307761,
+  "maj_iso": "2026-12-26T17:56:01.939475+00:00",
   "joueurs": {
     "Alisson Becker": {
       "equipe": "Liverpool",
@@ -267,7 +267,7 @@
     "L. Gourna-Douath": {
       "equipe": "Hull City",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
