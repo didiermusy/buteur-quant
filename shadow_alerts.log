@@ -1,42 +1,42 @@
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Danny Welbeck | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Danny Welbeck | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Danny Welbeck | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Estevao | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Estevao | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Estevao | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Pedro Neto | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Pedro Neto | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Pedro Neto | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Morgan Rogers | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Morgan Rogers | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Morgan Rogers | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Nicolas Jackson | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Nicolas Jackson | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Nicolas Jackson | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | John McGinn | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | John McGinn | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | John McGinn | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Alysson | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Alysson | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Alysson | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Ian Maatsen | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Ian Maatsen | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Chelsea - Aston Villa | Ian Maatsen | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Alex Berenguer | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Alex Berenguer | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Alex Berenguer | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Oihan Sancet | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Oihan Sancet | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Oihan Sancet | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Inaki Williams | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Inaki Williams | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Inaki Williams | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Aymeric Laporte | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Aymeric Laporte | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Aymeric Laporte | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Isco | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Isco | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Isco | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Abde Ezzalzouli | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Abde Ezzalzouli | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
-2026-12-26T01:15:02 | Athletic Club - Real Betis | Abde Ezzalzouli | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Danny Welbeck | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Danny Welbeck | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Danny Welbeck | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Estevao | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Estevao | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Estevao | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Pedro Neto | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Pedro Neto | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Pedro Neto | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Morgan Rogers | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Morgan Rogers | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Morgan Rogers | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Nicolas Jackson | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Nicolas Jackson | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Nicolas Jackson | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | John McGinn | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | John McGinn | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | John McGinn | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Alysson | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Alysson | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Alysson | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Ian Maatsen | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Ian Maatsen | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Chelsea - Aston Villa | Ian Maatsen | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Alex Berenguer | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Alex Berenguer | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Alex Berenguer | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Oihan Sancet | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Oihan Sancet | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Oihan Sancet | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Inaki Williams | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Inaki Williams | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Inaki Williams | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Aymeric Laporte | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Aymeric Laporte | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Aymeric Laporte | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Isco | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Isco | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Isco | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Abde Ezzalzouli | BUTEUR | {'emise': False, 'profil': 'BUTEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Abde Ezzalzouli | PASSEUR | {'emise': False, 'profil': 'PASSEUR', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
+2026-12-26T01:18:01 | Athletic Club - Real Betis | Abde Ezzalzouli | DECISIF | {'emise': False, 'profil': 'DECISIF', 'raison': 'match_non_en_cours', 'qualite': 'INCOMPLET'}
