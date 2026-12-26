@@ -1972,7 +1972,7 @@ elif ong == "PREMATCH":
         cle_sel = st.selectbox(
             "Consulter l'analyse d'un match :",
             options=list(analyses_jour.keys()),
-            format_func=lambda k: f"{analyses_jour[k].get('heure', '')} • {analyses_jour[k]['match']} ({'🟢 Compo H-60 OK' if analyses_jour[k]['resultat'].get('mode_h60') else '⏳ Attente H-60 auto'})",
+            format_func=lambda k: f"{analyses_jour[k].get('heure', '')} • {analyses_jour[k]['match']} ({'🟢 Compo H-60 OK' if analyses_jour[k].get('resultat', '').get('mode_h60') else '⏳ Attente H-60 auto'})",
         )
         v_cur = analyses_jour[cle_sel]
         res_cur = v_cur["resultat"]
