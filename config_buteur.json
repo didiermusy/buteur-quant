@@ -1,0 +1,22 @@
+{
+  "api_key": "AQ.Ab8RN6LpHTewfKPUk164SViBnwdb6n31eFQ6Ws3qDoxjvC9kVg",
+  "odds_api_key": "",
+  "ntfy_topic": "",
+  "github_token": "",
+  "github_repo": "",
+  "ligues_choisies": [
+    "Ligue 1",
+    "Premier League",
+    "La Liga",
+    "Serie A",
+    "Bundesliga",
+    "Ligue des Champions",
+    "Conference League",
+    "Eredivisie",
+    "Liga Portugal",
+    "Pro League",
+    "Ligue Europa"
+  ],
+  "audit_auto_actif": true,
+  "modele_ia": "gemini-3.5-flash-lite"
+}
