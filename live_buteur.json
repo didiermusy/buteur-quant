@@ -15,7 +15,7 @@
     ],
     "termine": true,
     "ts_termine": 1798295133.368572,
-    "maj_live": "19:08:53",
+    "maj_live": "19:10:47",
     "classement_live": [
       {
         "Joueur": "Nicolo Tresoldi",
@@ -135,7 +135,7 @@
     "buteurs_live": [],
     "termine": true,
     "ts_termine": 1798304184.2567885,
-    "maj_live": "19:01:09",
+    "maj_live": "19:10:47",
     "classement_live": [
       {
         "Joueur": "Igor Thiago",
@@ -255,7 +255,7 @@
     "buteurs_live": [],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "19:08:53",
+    "maj_live": "19:10:47",
     "classement_live": [
       {
         "Joueur": "Norman Bassette",
@@ -326,14 +326,14 @@
     "date": "26/12/2026",
     "competition": "Premier League",
     "match": "Hull City - Liverpool",
-    "minute": 28,
+    "minute": 40,
     "score_dom": 0,
     "score_ext": 0,
     "faits_match": "First Half",
     "buteurs_live": [],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "18:57:54",
+    "maj_live": "19:10:47",
     "classement_live": [
       {
         "Joueur": "Alexander Isak",
@@ -346,12 +346,12 @@
         "Cote Buteur Live": 1.95,
         "Buts Live": 0,
         "Passes D Live": 0,
-        "Tirs Cadrés": 1,
-        "Tirs Totaux": 2,
+        "Tirs Cadrés": 3,
+        "Tirs Totaux": 6,
         "Cartons Jaunes": 0,
         "Remplacé": false,
-        "Ts Dernier Tir": 1798307615.2892992,
-        "Delta Tirs 10m": 0,
+        "Ts Dernier Tir": 1798308647.980941,
+        "Delta Tirs 10m": 1,
         "Match Ouvert": true,
         "Penalty Taker": true,
         "Conseil Live": ""
