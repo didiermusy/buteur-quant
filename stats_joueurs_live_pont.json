@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1557533,
-  "maj_ts": 1798298283,
-  "maj_iso": "2026-12-26T15:18:03.164392+00:00",
+  "maj_ts": 1798298402,
+  "maj_iso": "2026-12-26T15:20:02.651966+00:00",
   "joueurs": {
     "D. O&apos;Shea": {
       "equipe": "Ipswich",
@@ -176,8 +176,8 @@
     },
     "L. Davis": {
       "equipe": "Ipswich",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 1,
@@ -327,7 +327,7 @@
     "D. Ouattara": {
       "equipe": "Brentford",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
@@ -337,7 +337,7 @@
     "V. Janelt": {
       "equipe": "Brentford",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
