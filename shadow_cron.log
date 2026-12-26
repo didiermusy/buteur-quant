@@ -4058,3 +4058,4 @@ MATCH_HITS=2/2 | RAISONS={'shadow_mode': 12, 'cote_sous_seuil_1.65': 1, 'joueur_
 [SHADOW_OK] 26/12/2026|Ipswich Town - Brentford|Jack Clarke|PASSEUR | Premier League • Ipswich Town - Brentford | ⏱️ 0' • SCORE 0 - 0 (source: 15:01) | 💶 Cote réelle: 4.50 (indicative: ~4.50) | 📊 Data: DEGRADE_FALLBACK • Fenêtre: 15 min | ✅ Preuves: 2 passes clés / 1 centres • siège collectif
 MATCH_HITS=2/2 | RAISONS={'shadow_mode': 12, 'cote_sous_seuil_1.65': 1, 'joueur_absent_ou_non_confirme': 9, 'criteres_profil_non_atteints': 8}
 MATCH_HITS=2/2 | RAISONS={'snapshot_perime': 30}
+MATCH_HITS=2/2 | RAISONS={'snapshot_perime': 30}
