@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1558717,
-  "maj_ts": 1798291081,
-  "maj_iso": "2026-12-26T13:18:01.671311+00:00",
+  "maj_ts": 1798292162,
+  "maj_iso": "2026-12-26T13:36:02.669630+00:00",
   "joueurs": {
     "F. Situmona Mbemba": {
       "equipe": "Charleroi",
@@ -180,7 +180,7 @@
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
@@ -276,8 +276,8 @@
     },
     "F. Potts": {
       "equipe": "Club Brugge KV",
-      "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_cadres": 1,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 1,
