@@ -718,7 +718,7 @@
       "source_compo": "ESPN Live",
       "heure": "13:30"
     },
-    "maj": "17:25"
+    "maj": "17:27"
   },
   "26/12/2026|Ipswich Town - Brentford": {
     "match": "Ipswich Town - Brentford",
@@ -979,7 +979,7 @@
       "source_compo": "ESPN Live",
       "heure": "16:00"
     },
-    "maj": "17:25"
+    "maj": "17:27"
   },
   "26/12/2026|OH Leuven - KVC Westerlo": {
     "match": "OH Leuven - KVC Westerlo",
@@ -988,147 +988,10 @@
     "heure": "18:15",
     "joueurs_bruts": [
       {
-        "nom": "Jon Dagur Thorsteinsson",
-        "equipe": "OH Leuven",
-        "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.1,
-        "cote_decisif": 2.1,
-        "cote_passeur": 4.5,
-        "notes": {
-          "tirs_surface": 7.8,
-          "xg_90": 7.5,
-          "duel_defensif": 6.5,
-          "minutes_attendues": 9.0,
-          "forme_recente": 7.9,
-          "tirs_cadres_90": 7.7,
-          "creativite_xa": 7.8,
-          "passes_cles": 8.0,
-          "qualite_service": 8.2,
-          "importance_match": 8.3,
-          "historique_adversaire": 7.6,
-          "momentum_equipe": 7.8
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": true,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Principal animateur offensif d'OHL sur l'aile gauche et tireur de CPA."
-      },
-      {
-        "nom": "Musa Al-Tamari",
-        "equipe": "OH Leuven",
-        "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.25,
-        "cote_decisif": 2.2,
-        "cote_passeur": 4.8,
-        "notes": {
-          "tirs_surface": 7.5,
-          "xg_90": 7.2,
-          "duel_defensif": 6.2,
-          "minutes_attendues": 8.5,
-          "forme_recente": 7.8,
-          "tirs_cadres_90": 7.5,
-          "creativite_xa": 7.5,
-          "passes_cles": 7.7,
-          "qualite_service": 7.9,
-          "importance_match": 8.2,
-          "historique_adversaire": 7.4,
-          "momentum_equipe": 7.8
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": true,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Percutant sur son flanc droit, gros volume de dribbles et de perquisitions dans la surface."
-      },
-      {
-        "nom": "Nesta Zahui",
-        "equipe": "OH Leuven",
-        "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 2.75,
-        "cote_decisif": 1.9,
-        "cote_passeur": 5.2,
-        "notes": {
-          "tirs_surface": 8.2,
-          "xg_90": 8.0,
-          "duel_defensif": 6.0,
-          "minutes_attendues": 8.5,
-          "forme_recente": 7.7,
-          "tirs_cadres_90": 8.0,
-          "creativite_xa": 6.5,
-          "passes_cles": 6.8,
-          "qualite_service": 7.0,
-          "importance_match": 8.4,
-          "historique_adversaire": 7.5,
-          "momentum_equipe": 7.8
-        },
-        "flags": {
-          "penalty_taker": true,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": true,
-          "gardien_adverse_fragile": true,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Point d'ancrage axial et référent offensif numéro un d'OHL pour convertir les occasions."
-      },
-      {
-        "nom": "Siebe Schrijvers",
-        "equipe": "OH Leuven",
-        "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.6,
-        "connector": true,
-        "cote_decisif": 2.4,
-        "cote_passeur": 3.8,
-        "notes": {
-          "tirs_surface": 6.8,
-          "xg_90": 6.5,
-          "duel_defensif": 7.2,
-          "minutes_attendues": 9.0,
-          "forme_recente": 8.0,
-          "tirs_cadres_90": 6.9,
-          "creativite_xa": 8.5,
-          "passes_cles": 8.6,
-          "qualite_service": 8.4,
-          "importance_match": 8.5,
-          "historique_adversaire": 8.0,
-          "momentum_equipe": 7.8
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Maestro au milieu, excellent pour distiller les caviars et alimenter ses attaquants."
-      },
-      {
         "nom": "Norman Bassette",
         "equipe": "KVC Westerlo",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 2.9,
         "cote_decisif": 2.0,
         "cote_passeur": 5.0,
@@ -1162,7 +1025,7 @@
         "nom": "Isa Sakamoto",
         "equipe": "KVC Westerlo",
         "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.4,
         "cote_decisif": 2.3,
         "cote_passeur": 4.6,
@@ -1196,7 +1059,7 @@
         "nom": "Shunsuke Saito",
         "equipe": "KVC Westerlo",
         "poste": "AD",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 3.5,
         "cote_decisif": 2.35,
         "cote_passeur": 4.7,
@@ -1225,40 +1088,6 @@
           "retour_blessure": false
         },
         "justification_courte": "Ailier vif et technique, capable de faire des différences nettes dans les derniers mètres."
-      },
-      {
-        "nom": "Griffin Yow",
-        "equipe": "KVC Westerlo",
-        "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.8,
-        "cote_decisif": 2.5,
-        "cote_passeur": 4.1,
-        "notes": {
-          "tirs_surface": 7.0,
-          "xg_90": 6.8,
-          "duel_defensif": 6.8,
-          "minutes_attendues": 8.5,
-          "forme_recente": 7.8,
-          "tirs_cadres_90": 7.0,
-          "creativite_xa": 8.2,
-          "passes_cles": 8.3,
-          "qualite_service": 8.1,
-          "importance_match": 8.3,
-          "historique_adversaire": 7.8,
-          "momentum_equipe": 7.5
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": true,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Créateur précieux entre les lignes et pourvoyeur de passes décisives pour Westerlo."
       }
     ],
     "contexte_match": {
@@ -1272,117 +1101,52 @@
       "match": "OH Leuven - KVC Westerlo",
       "competition": "Pro League",
       "date": "26/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Norman Bassette",
           "Équipe": "KVC Westerlo",
           "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 90.3,
-          "Score Décisif": 85.2,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 91.8,
+          "Score Décisif": 86.7,
           "Cote Buteur": 2.9,
           "Cote Décisif": 2.0,
           "Contexte": "🎯 PEN • 🔥 OVER — Buteur en grande forme avec Westerlo, très menaçant dans la surface adverse.",
           "Rang": 1
         },
         {
-          "Joueur": "Nesta Zahui",
-          "Équipe": "OH Leuven",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 89.3,
-          "Score Décisif": 83.7,
-          "Cote Buteur": 2.75,
-          "Cote Décisif": 1.9,
-          "Contexte": "🎯 PEN • 🔥 OVER — Point d'ancrage axial et référent offensif numéro un d'OHL pour convertir les occasions.",
-          "Rang": 2
-        },
-        {
-          "Joueur": "Jon Dagur Thorsteinsson",
-          "Équipe": "OH Leuven",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 82.9,
-          "Score Décisif": 88.6,
-          "Cote Buteur": 3.1,
-          "Cote Décisif": 2.1,
-          "Contexte": "📐 CPA • 🔥 OVER — Principal animateur offensif d'OHL sur l'aile gauche et tireur de CPA.",
-          "Rang": 3
-        },
-        {
-          "Joueur": "Musa Al-Tamari",
-          "Équipe": "OH Leuven",
-          "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 80.2,
-          "Score Décisif": 82.9,
-          "Cote Buteur": 3.25,
-          "Cote Décisif": 2.2,
-          "Contexte": "🔥 OVER — Percutant sur son flanc droit, gros volume de dribbles et de perquisitions dans la surface.",
-          "Rang": 4
-        },
-        {
           "Joueur": "Isa Sakamoto",
           "Équipe": "KVC Westerlo",
           "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 79.5,
-          "Score Décisif": 82.6,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 81.0,
+          "Score Décisif": 84.1,
           "Cote Buteur": 3.4,
           "Cote Décisif": 2.3,
           "Contexte": "🔥 OVER — Buteur décisif récemment, apporte de la percussion constante sur l'aile gauche.",
-          "Rang": 5
+          "Rang": 2
         },
         {
           "Joueur": "Shunsuke Saito",
           "Équipe": "KVC Westerlo",
           "Poste": "AD",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 78.2,
-          "Score Décisif": 81.3,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 79.7,
+          "Score Décisif": 82.8,
           "Cote Buteur": 3.5,
           "Cote Décisif": 2.35,
           "Contexte": "🔥 OVER — Ailier vif et technique, capable de faire des différences nettes dans les derniers mètres.",
-          "Rang": 6
-        },
-        {
-          "Joueur": "Siebe Schrijvers",
-          "Équipe": "OH Leuven",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 76.9,
-          "Score Décisif": 88.2,
-          "Cote Buteur": 3.6,
-          "Cote Décisif": 2.4,
-          "Contexte": "📐 CPA • 🔥 OVER — Maestro au milieu, excellent pour distiller les caviars et alimenter ses attaquants.",
-          "Rang": 7
-        },
-        {
-          "Joueur": "Griffin Yow",
-          "Équipe": "KVC Westerlo",
-          "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 76.6,
-          "Score Décisif": 86.2,
-          "Cote Buteur": 3.8,
-          "Cote Décisif": 2.5,
-          "Contexte": "📐 CPA • 🔥 OVER — Créateur précieux entre les lignes et pourvoyeur de passes décisives pour Westerlo.",
-          "Rang": 8
+          "Rang": 3
         }
       ],
-      "source_compo": "Provisional Lineups - Jupiler Pro League (Analyse Pré-match)",
+      "source_compo": "ESPN Live",
       "heure": "18:15"
     },
-    "maj": "10:30"
+    "maj": "17:27"
   },
   "26/12/2026|Hull City - Liverpool": {
     "match": "Hull City - Liverpool",
