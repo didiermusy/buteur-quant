@@ -15,7 +15,7 @@
     ],
     "termine": true,
     "ts_termine": 1798295133.368572,
-    "maj_live": "20:15:14",
+    "maj_live": "20:16:48",
     "classement_live": [
       {
         "Joueur": "Nicolo Tresoldi",
@@ -135,7 +135,7 @@
     "buteurs_live": [],
     "termine": true,
     "ts_termine": 1798304184.2567885,
-    "maj_live": "20:15:14",
+    "maj_live": "20:16:48",
     "classement_live": [
       {
         "Joueur": "Igor Thiago",
@@ -255,7 +255,7 @@
     "buteurs_live": [],
     "termine": true,
     "ts_termine": 1798312151.7170968,
-    "maj_live": "20:15:14",
+    "maj_live": "20:16:48",
     "classement_live": [
       {
         "Joueur": "Norman Bassette",
@@ -326,7 +326,7 @@
     "date": "26/12/2026",
     "competition": "Premier League",
     "match": "Hull City - Liverpool",
-    "minute": 87,
+    "minute": 89,
     "score_dom": 1,
     "score_ext": 1,
     "faits_match": "Second Half",
@@ -336,7 +336,7 @@
     ],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "20:15:14",
+    "maj_live": "20:16:48",
     "classement_live": [
       {
         "Joueur": "Alexander Isak",
