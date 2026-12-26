@@ -4,7 +4,7 @@
     "competition": "Pro League",
     "date": "26/12/2026",
     "heure": "13:30",
-    "minute": 72,
+    "minute": 73,
     "score_dom": 2,
     "score_ext": 1,
     "faits_match": "Second Half",
@@ -24,7 +24,7 @@
         "Évolution": 4.6,
         "Créativité xA": 6.5,
         "Cote Buteur": 2.1,
-        "Cote Buteur Live": 3.42,
+        "Cote Buteur Live": 3.44,
         "Tirs Cadrés": 2,
         "Tirs Totaux": 3,
         "Delta Tirs 10m": 0,
@@ -42,11 +42,11 @@
         "Joueur": "Hans Vanaken",
         "Équipe": "Club Brugge",
         "Score Pré-Match": 86.8,
-        "Score Live": 94.6,
-        "Évolution": 7.8,
+        "Score Live": 93.8,
+        "Évolution": 7.0,
         "Créativité xA": 8.8,
         "Cote Buteur": 2.8,
-        "Cote Buteur Live": 4.56,
+        "Cote Buteur Live": 4.59,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 1,
         "Delta Tirs 10m": 0,
@@ -64,11 +64,11 @@
         "Joueur": "Jakob Napoleon Romsaas",
         "Équipe": "Royal Charleroi SC",
         "Score Pré-Match": 77.9,
-        "Score Live": 83.7,
-        "Évolution": 5.8,
+        "Score Live": 82.9,
+        "Évolution": 5.0,
         "Créativité xA": 8.0,
         "Cote Buteur": 4.2,
-        "Cote Buteur Live": 6.83,
+        "Cote Buteur Live": 6.88,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 2,
         "Delta Tirs 10m": 0,
@@ -86,11 +86,11 @@
         "Joueur": "Adama Bojang",
         "Équipe": "Royal Charleroi SC",
         "Score Pré-Match": 66.9,
-        "Score Live": 72.7,
-        "Évolution": 5.8,
+        "Score Live": 71.9,
+        "Évolution": 5.0,
         "Créativité xA": 6.0,
         "Cote Buteur": 3.6,
-        "Cote Buteur Live": 5.86,
+        "Cote Buteur Live": 5.9,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 0,
         "Delta Tirs 10m": 0,
@@ -108,11 +108,11 @@
         "Joueur": "Antoine Bernier",
         "Équipe": "Royal Charleroi SC",
         "Score Pré-Match": 55.9,
-        "Score Live": 61.7,
-        "Évolution": 5.8,
+        "Score Live": 60.9,
+        "Évolution": 5.0,
         "Créativité xA": 7.8,
         "Cote Buteur": 4.5,
-        "Cote Buteur Live": 7.32,
+        "Cote Buteur Live": 7.37,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 0,
         "Delta Tirs 10m": 0,
@@ -127,7 +127,7 @@
         "Conseil Live": "⏸ Observation"
       }
     ],
-    "maj_live": "15:01:33"
+    "maj_live": "15:03:14"
   },
   "26/12/2026|Ipswich Town - Brentford": {
     "match": "Ipswich Town - Brentford",
@@ -253,6 +253,6 @@
         "Conseil Live": "⏸ Observation"
       }
     ],
-    "maj_live": "15:01:32"
+    "maj_live": "15:03:14"
   }
 }
