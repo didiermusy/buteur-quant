@@ -4,7 +4,7 @@
     "competition": "Pro League",
     "date": "26/12/2026",
     "heure": "13:30",
-    "minute": 78,
+    "minute": 80,
     "score_dom": 2,
     "score_ext": 1,
     "faits_match": "Second Half",
@@ -24,7 +24,7 @@
         "Évolution": 4.6,
         "Créativité xA": 6.5,
         "Cote Buteur": 2.1,
-        "Cote Buteur Live": 3.56,
+        "Cote Buteur Live": 3.6,
         "Tirs Cadrés": 2,
         "Tirs Totaux": 4,
         "Delta Tirs 10m": 1,
@@ -42,11 +42,11 @@
         "Joueur": "Hans Vanaken",
         "Équipe": "Club Brugge",
         "Score Pré-Match": 86.8,
-        "Score Live": 89.5,
-        "Évolution": 2.7,
+        "Score Live": 87.8,
+        "Évolution": 1.0,
         "Créativité xA": 8.8,
         "Cote Buteur": 2.8,
-        "Cote Buteur Live": 4.74,
+        "Cote Buteur Live": 4.8,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 1,
         "Delta Tirs 10m": 0,
@@ -64,11 +64,11 @@
         "Joueur": "Jakob Napoleon Romsaas",
         "Équipe": "Royal Charleroi SC",
         "Score Pré-Match": 77.9,
-        "Score Live": 78.6,
-        "Évolution": 0.7,
+        "Score Live": 76.9,
+        "Évolution": -1.0,
         "Créativité xA": 8.0,
         "Cote Buteur": 4.2,
-        "Cote Buteur Live": 7.11,
+        "Cote Buteur Live": 7.2,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 2,
         "Delta Tirs 10m": 0,
@@ -76,21 +76,21 @@
         "Buts Live": 0,
         "Passes D Live": 0,
         "Cartons Jaunes": 0,
-        "Remplacé": false,
+        "Remplacé": true,
         "Match Ouvert": true,
         "Penalty Taker": false,
         "Contexte": "📐 CPA • 🔥 OVER — Principal créateur et danger constant de Charleroi, buteur lors de la dernière journée.",
-        "Conseil Live": "⏸ Observation"
+        "Conseil Live": "🔄 Remplacé"
       },
       {
         "Joueur": "Adama Bojang",
         "Équipe": "Royal Charleroi SC",
         "Score Pré-Match": 66.9,
-        "Score Live": 67.6,
-        "Évolution": 0.7,
+        "Score Live": 65.9,
+        "Évolution": -1.0,
         "Créativité xA": 6.0,
         "Cote Buteur": 3.6,
-        "Cote Buteur Live": 6.09,
+        "Cote Buteur Live": 6.17,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 0,
         "Delta Tirs 10m": 0,
@@ -108,11 +108,11 @@
         "Joueur": "Antoine Bernier",
         "Équipe": "Royal Charleroi SC",
         "Score Pré-Match": 55.9,
-        "Score Live": 56.6,
-        "Évolution": 0.7,
+        "Score Live": 54.9,
+        "Évolution": -1.0,
         "Créativité xA": 7.8,
         "Cote Buteur": 4.5,
-        "Cote Buteur Live": 7.62,
+        "Cote Buteur Live": 7.72,
         "Tirs Cadrés": 0,
         "Tirs Totaux": 0,
         "Delta Tirs 10m": 0,
@@ -127,7 +127,7 @@
         "Conseil Live": "⏸ Observation"
       }
     ],
-    "maj_live": "15:07:54"
+    "maj_live": "15:09:35"
   },
   "26/12/2026|Ipswich Town - Brentford": {
     "match": "Ipswich Town - Brentford",
@@ -253,6 +253,6 @@
         "Conseil Live": "⏸ Observation"
       }
     ],
-    "maj_live": "15:07:54"
+    "maj_live": "15:09:35"
   }
 }
