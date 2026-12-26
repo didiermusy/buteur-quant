@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1557532,
-  "maj_ts": 1798311962,
-  "maj_iso": "2026-12-26T19:06:02.275931+00:00",
+  "maj_ts": 1798312082,
+  "maj_iso": "2026-12-26T19:08:02.243466+00:00",
   "joueurs": {
     "Alisson Becker": {
       "equipe": "Liverpool",
@@ -240,7 +240,7 @@
       "tirs_totaux": 0,
       "passes_d": 0,
       "buts": 0,
-      "cartons_jaunes": 0,
+      "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
     },
