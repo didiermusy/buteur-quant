@@ -464,6 +464,8 @@ def appliquer_verdict_compos_sur_analyse(val_analyse: dict, verdict_compo: dict)
             j_cop["statut_compo"] = "BANC"
         elif any(nj in t or t in nj or (toks and toks[-1] in t) for t in tits):
             j_cop["statut_compo"] = "TITULAIRE OFFICIEL"
+        else:
+            continue
         jb_maj.append(j_cop)
     res_calc = analyser_match_buteurs(
         match_nom=val_analyse["match"],
@@ -518,15 +520,34 @@ def evaluer_2_radars_live(
     if buts >= 1 and (crea_xa < 8.8 or passes >= 1):
         return "", [], ""
 
-    marche_conseille = "🎯 BUTEUR"
-    if buts >= 1 and crea_xa >= 8.8:
-        marche_conseille = "🅰️ PASSEUR"
-    elif passes >= 1:
-        marche_conseille = "🎯 BUTEUR"
-    elif tirs_cad < 2 and cote_live >= 2.35:
-        marche_conseille = "⚡ DÉCISIF (Buteur ou Passeur)"
-    elif crea_xa >= 9.0 and tirs_cad == 0:
-        marche_conseille = "🅰️ PASSEUR"
+    def _choisir_marche_conseille(buts_v, passes_v, crea_xa_v, tirs_cad_v, cote_v, tir_12m, tir_8m):
+        b = int(buts_v or 0)
+        pa = int(passes_v or 0)
+        xa = float(crea_xa_v or 0.0)
+        sot = int(tirs_cad_v or 0)
+        cote = float(cote_v or 0.0)
+        recent_ok = bool(tir_12m) or bool(tir_8m)
+        # 1. Déjà passeur sans but : pas de relance BUTEUR incohérente avec _est_alerte_gagnee
+        if pa >= 1 and b == 0:
+            return "", "skip_assist_no_goal"
+        # 2. Déjà buteur sans passe : si xa très fort, on peut envisager PASSEUR ; sinon pas de doublon
+        if b >= 1 and pa == 0:
+            if xa >= 8.8:
+                return "🅰️ PASSEUR", "goal_high_xa_to_assist"
+            return "", "skip_goal_low_xa"
+        # 3. Profil créateur pur sans tir cadré ni passe D
+        if xa >= 9.0 and sot == 0 and pa == 0:
+            return "🅰️ PASSEUR", "creator_no_sot"
+        # 4. Compromis DÉCISIF : cote live >= 2.35, < 2 tirs cadrés, avec preuve de vie (xa ou tir récent)
+        if sot < 2 and cote >= 2.35 and (xa >= 5.0 or recent_ok):
+            return "⚡ DÉCISIF (Buteur ou Passeur)", "decisive_value_volume"
+        # 5. Repli standard
+        return "🎯 BUTEUR", "fallback_buteur"
+    marche_conseille, _motif_marche = _choisir_marche_conseille(
+        buts, passes, crea_xa, tirs_cad, cote_live, tir_recent_12m, tir_recent_8m
+    )
+    if not marche_conseille:
+        return "", [], ""
 
     parties = [p.strip() for p in re.split(r"\s+-\s+|\s+vs\s+", str(match_nom or ""), flags=re.I) if p.strip()]
     eq_j = norm_txt(j.get("Équipe", ""))
@@ -589,6 +610,45 @@ def _est_alerte_gagnee(marche_str: str, buts: int, passes: int) -> bool:
 # ==============================================================================
 # CYCLE CENTRALISÉ : ANTI-RAFALE 4 VERROUS + RELAIS PAR ÉQUIPE + BILAN AUTO
 # ==============================================================================
+def _envoyer_telegram_moteur(titre: str, message: str) -> None:
+    from pathlib import Path
+    import html, urllib.parse
+    token = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("BOT_TOKEN") or "").strip()
+    chat_id = (os.getenv("TELEGRAM_CHAT_ID") or os.getenv("CHAT_ID") or "").strip()
+    if not token or not chat_id:
+        env_path = Path("/home/ubuntu/radar/.env")
+        if env_path.exists():
+            for line in env_path.read_text(encoding="utf-8").splitlines():
+                s = line.strip()
+                if not s or s.startswith("#") or "=" not in s:
+                    continue
+                k, v = s.split("=", 1)
+                k, v = k.strip(), v.strip().strip('"').strip("'")
+                os.environ.setdefault(k, v)
+            token = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("BOT_TOKEN") or "").strip()
+            chat_id = (os.getenv("TELEGRAM_CHAT_ID") or os.getenv("CHAT_ID") or "").strip()
+    if not token or not chat_id:
+        print("[TG_FAIL] moteur: missing token/chat_id", flush=True)
+        return
+    raw = f"<b>{html.escape(titre)}</b>\n{html.escape(message)}" if titre else html.escape(message)
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    data = urllib.parse.urlencode({
+        "chat_id": chat_id,
+        "text": raw,
+        "parse_mode": "HTML",
+        "disable_web_page_preview": "true",
+    }).encode("utf-8")
+    try:
+        req = urllib.request.Request(url, data=data, method="POST")
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            out = json.loads(resp.read().decode("utf-8"))
+        if out.get("ok"):
+            print(f"[TG_OK] moteur: {titre}", flush=True)
+        else:
+            print(f"[TG_FAIL] moteur: {out}", flush=True)
+    except Exception as e:
+        print(f"[TG_FAIL] moteur: {e}", flush=True)
+
 def synchroniser_radars_et_bilan(
     tous_live: dict,
     date_str: str,
@@ -632,7 +692,10 @@ def synchroniser_radars_et_bilan(
         est_termine = bool((lv or {}).get("termine", False))
         ts_fin = float((lv or {}).get("ts_termine") or 0.0)
 
-        gagne = _est_alerte_gagnee(meta.get("marche_initial", "🎯 BUTEUR"), buts, passes)
+        _marche_eff = (str(meta.get("marche_initial") or "").strip() or str(meta.get("marche_conseille") or "").strip() or "🎯 BUTEUR")
+        if not str(meta.get("marche_initial") or "").strip():
+            meta["marche_initial"] = _marche_eff
+        gagne = _est_alerte_gagnee(_marche_eff, buts, passes)
         meta["buts_finaux"] = buts
         meta["passes_finales"] = passes
         meta["remplace"] = remplace
@@ -697,6 +760,12 @@ def synchroniser_radars_et_bilan(
                             f"{marche_c} | Score {j['Score Live']}/100 | Cote ~{j['Cote Buteur Live']:.2f} (Min {m_cur}')",
                             priorite="urgent",
                         )
+                        if not cold_start_silencieux and not meta_ex.get("tg_upgrade_sent"):
+                            meta_ex["tg_upgrade_sent"] = True
+                            _envoyer_telegram_moteur(
+                                f"[UPGRADE +++ SIEGE] {j['Joueur']} - {lv['match']}",
+                                f"{marche_c} | Score {j['Score Live']}/100 | Cote ~{j['Cote Buteur Live']:.2f} (Min {n_cur})",
+                            )
                 continue
 
             candidats_nouveaux.append({
@@ -738,7 +807,7 @@ def synchroniser_radars_et_bilan(
             "equipe": j.get("Équipe", ""),
             "radar_tier": cand["tier"],
             "tier_initial": cand["tier"],
-            "marche_initial": cand["marche_c"],
+            "marche_initial": (str(cand.get("marche_c") or "").strip() or ("⚡ DÉCISIF" if "DÉCISIF" in str(j.get("Conseil Live") or "").upper() else ("🅰️ PASSEUR" if "PASSEUR" in str(j.get("Conseil Live") or "").upper() else "🎯 BUTEUR"))),
             "preuves_initiales": cand["preuves"],
             "score_live_initial": float(j.get("Score Live", 0.0)),
             "score_pm": float(j.get("Score Pré-Match", 0.0)),
@@ -772,6 +841,8 @@ def synchroniser_radars_et_bilan(
                 msg_n,
                 priorite="urgent" if cand["tier"] == "+++" else "high",
             )
+            if not cold_start_silencieux:
+                _envoyer_telegram_moteur(titre_n, msg_n)
 
     alertes_vivantes = []
     for sig, meta in histo.items():
@@ -804,7 +875,7 @@ def synchroniser_radars_et_bilan(
             "minute": int(lv.get("minute") or meta.get("minute_alerte", 0)),
             "score_match": f"{lv.get('score_dom', 0)} - {lv.get('score_ext', 0)}" if lv else meta.get("score_match_alerte", "0 - 0"),
             "preuves_ultra": meta.get("preuves_initiales") or [],
-            "marche_conseille": meta.get("marche_initial", "🎯 BUTEUR"),
+            "marche_conseille": (str(meta.get("marche_initial") or "").strip() or "🎯 BUTEUR"),
             "Match Ouvert": bool(j_stat.get("Match Ouvert", False)),
             "Penalty Taker": bool(j_stat.get("Penalty Taker", False)),
         })

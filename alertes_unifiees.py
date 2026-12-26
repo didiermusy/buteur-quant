@@ -91,6 +91,7 @@ def envoyer_telegram_alerte(titre: str, message: str, dry_run: bool = False) -> 
         return False
 
     raw = f"<b>{html.escape(titre)}</b>\n{html.escape(message)}" if titre else html.escape(message)
+    raw += "\n\n<a href=\"https://www.winamax.fr/paris-sportifs/live\">👉 Ouvrir Winamax Live</a>"
     if dry_run:
         print(f"[TG_DRY_RUN] {raw}", flush=True)
         return True
