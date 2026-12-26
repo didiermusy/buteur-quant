@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1557532,
-  "maj_ts": 1798311121,
-  "maj_iso": "2026-12-26T18:52:01.904336+00:00",
+  "maj_ts": 1798311241,
+  "maj_iso": "2026-12-26T18:54:01.829367+00:00",
   "joueurs": {
     "Alisson Becker": {
       "equipe": "Liverpool",
@@ -287,7 +287,7 @@
     "J. Egan": {
       "equipe": "Hull City",
       "tirs_cadres": 1,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 1,
       "cartons_jaunes": 0,
