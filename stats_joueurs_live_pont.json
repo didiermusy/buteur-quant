@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1557532,
-  "maj_ts": 1798312322,
-  "maj_iso": "2026-12-26T19:12:02.084181+00:00",
+  "maj_ts": 1798312441,
+  "maj_iso": "2026-12-26T19:14:01.718841+00:00",
   "joueurs": {
     "Alisson Becker": {
       "equipe": "Liverpool",
@@ -57,7 +57,7 @@
     "A. Mac Allister": {
       "equipe": "Liverpool",
       "tirs_cadres": 2,
-      "tirs_totaux": 3,
+      "tirs_totaux": 4,
       "passes_d": 0,
       "buts": 1,
       "cartons_jaunes": 0,
