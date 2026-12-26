@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1558717,
-  "maj_ts": 1798293362,
-  "maj_iso": "2026-12-26T13:56:02.133152+00:00",
+  "maj_ts": 1798293602,
+  "maj_iso": "2026-12-26T14:00:02.431965+00:00",
   "joueurs": {
     "F. Situmona Mbemba": {
       "equipe": "Charleroi",
@@ -98,7 +98,7 @@
       "equipe": "Charleroi",
       "tirs_cadres": 0,
       "tirs_totaux": 1,
-      "passes_d": 0,
+      "passes_d": 1,
       "buts": 0,
       "cartons_jaunes": 0,
       "remplace": false,
@@ -106,10 +106,10 @@
     },
     "A. Scheidler": {
       "equipe": "Charleroi",
-      "tirs_cadres": 2,
-      "tirs_totaux": 2,
+      "tirs_cadres": 3,
+      "tirs_totaux": 3,
       "passes_d": 0,
-      "buts": 0,
+      "buts": 1,
       "cartons_jaunes": 1,
       "remplace": false,
       "xG": 0.0
