@@ -382,7 +382,7 @@
     "buteurs_live": [],
     "termine": false,
     "ts_termine": 0.0,
-    "maj_live": "13:59:55",
+    "maj_live": "14:00:10",
     "classement_live": [
       {
         "Joueur": "Nicolo Tresoldi",
@@ -400,7 +400,7 @@
         "Cartons Jaunes": 0,
         "Remplacé": false,
         "Ts Dernier Tir": 1798289995.5258949,
-        "Delta Tirs 10m": 1,
+        "Delta Tirs 10m": 0,
         "Match Ouvert": true,
         "Penalty Taker": true,
         "Conseil Live": "[+++] 🎯 BUTEUR"
