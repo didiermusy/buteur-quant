@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1557532,
-  "maj_ts": 1798307882,
-  "maj_iso": "2026-12-26T17:58:02.572979+00:00",
+  "maj_ts": 1798308003,
+  "maj_iso": "2026-12-26T18:00:03.383102+00:00",
   "joueurs": {
     "Alisson Becker": {
       "equipe": "Liverpool",
@@ -17,7 +17,7 @@
     "A. Isak": {
       "equipe": "Liverpool",
       "tirs_cadres": 1,
-      "tirs_totaux": 1,
+      "tirs_totaux": 2,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
