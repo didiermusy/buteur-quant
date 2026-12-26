@@ -1,8 +1,8 @@
 {
   "source": "api-football",
   "fixture_id": 1558722,
-  "maj_ts": 1798307522,
-  "maj_iso": "2026-12-26T17:52:02.362124+00:00",
+  "maj_ts": 1798307642,
+  "maj_iso": "2026-12-26T17:54:02.285623+00:00",
   "joueurs": {
     "Ł. Łakomy": {
       "equipe": "OH Leuven",
@@ -197,7 +197,7 @@
     "E. Addai": {
       "equipe": "OH Leuven",
       "tirs_cadres": 0,
-      "tirs_totaux": 0,
+      "tirs_totaux": 1,
       "passes_d": 0,
       "buts": 0,
       "cartons_jaunes": 0,
