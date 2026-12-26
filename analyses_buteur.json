@@ -1206,5 +1206,45 @@
       "heure": "21:45"
     },
     "maj": "23:58"
+  },
+  "26/12/2026|Club Brugge - Royal Charleroi SC": {
+    "match": "Club Brugge - Royal Charleroi SC",
+    "competition": "Pro League",
+    "date": "26/12/2026",
+    "heure": "13:30",
+    "statut_audit": "fallback_sans_ia",
+    "erreur_ia": "400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}"
+  },
+  "26/12/2026|Ipswich Town - Brentford": {
+    "match": "Ipswich Town - Brentford",
+    "competition": "Premier League",
+    "date": "26/12/2026",
+    "heure": "16:00",
+    "statut_audit": "fallback_sans_ia",
+    "erreur_ia": "400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}"
+  },
+  "26/12/2026|OH Leuven - KVC Westerlo": {
+    "match": "OH Leuven - KVC Westerlo",
+    "competition": "Pro League",
+    "date": "26/12/2026",
+    "heure": "18:15",
+    "statut_audit": "fallback_sans_ia",
+    "erreur_ia": "400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}"
+  },
+  "26/12/2026|Hull City - Liverpool": {
+    "match": "Hull City - Liverpool",
+    "competition": "Premier League",
+    "date": "26/12/2026",
+    "heure": "18:30",
+    "statut_audit": "fallback_sans_ia",
+    "erreur_ia": "400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}"
+  },
+  "26/12/2026|Newcastle United - Manchester City": {
+    "match": "Newcastle United - Manchester City",
+    "competition": "Premier League",
+    "date": "26/12/2026",
+    "heure": "21:00",
+    "statut_audit": "fallback_sans_ia",
+    "erreur_ia": "400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}"
   }
 }
