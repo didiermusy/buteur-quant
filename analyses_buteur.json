@@ -718,7 +718,7 @@
       "source_compo": "ESPN Live",
       "heure": "13:30"
     },
-    "maj": "17:30"
+    "maj": "17:32"
   },
   "26/12/2026|Ipswich Town - Brentford": {
     "match": "Ipswich Town - Brentford",
@@ -979,7 +979,7 @@
       "source_compo": "ESPN Live",
       "heure": "16:00"
     },
-    "maj": "17:30"
+    "maj": "17:32"
   },
   "26/12/2026|OH Leuven - KVC Westerlo": {
     "match": "OH Leuven - KVC Westerlo",
@@ -1146,7 +1146,7 @@
       "source_compo": "ESPN Live",
       "heure": "18:15"
     },
-    "maj": "17:30"
+    "maj": "17:32"
   },
   "26/12/2026|Hull City - Liverpool": {
     "match": "Hull City - Liverpool",
@@ -1158,7 +1158,7 @@
         "nom": "Alexander Isak",
         "equipe": "Liverpool",
         "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "TITULAIRE OFFICIEL",
         "cote_winamax": 1.95,
         "cote_decisif": 1.45,
         "cote_passeur": 3.8,
@@ -1192,7 +1192,7 @@
         "nom": "Florian Wirtz",
         "equipe": "Liverpool",
         "poste": "MOC",
-        "statut_compo": "TITULAIRE PROBABLE",
+        "statut_compo": "BANC",
         "cote_winamax": 2.75,
         "cote_decisif": 1.7,
         "cote_passeur": 2.2,
@@ -1221,108 +1221,6 @@
           "retour_blessure": false
         },
         "justification_courte": "Passeur clé et maître à jouer, excellent sur les phases de transition et CPA."
-      },
-      {
-        "nom": "Bradley Barcola",
-        "equipe": "Liverpool",
-        "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 2.6,
-        "cote_decisif": 1.75,
-        "cote_passeur": 2.5,
-        "notes": {
-          "tirs_surface": 7.8,
-          "xg_90": 7.6,
-          "duel_defensif": 6.0,
-          "minutes_attendues": 8.5,
-          "forme_recente": 8.6,
-          "tirs_cadres_90": 7.9,
-          "creativite_xa": 8.2,
-          "passes_cles": 7.8,
-          "qualite_service": 8.4,
-          "importance_match": 8.4,
-          "historique_adversaire": 7.5,
-          "momentum_equipe": 8.8
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": false,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Percutant sur l'aile gauche, gros volume de passes décisives récentes."
-      },
-      {
-        "nom": "Oli McBurnie",
-        "equipe": "Hull City",
-        "poste": "BU",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 3.6,
-        "cote_decisif": 2.3,
-        "cote_passeur": 3.9,
-        "notes": {
-          "tirs_surface": 7.5,
-          "xg_90": 7.4,
-          "duel_defensif": 7.2,
-          "minutes_attendues": 9.0,
-          "forme_recente": 8.2,
-          "tirs_cadres_90": 7.3,
-          "creativite_xa": 6.8,
-          "passes_cles": 6.5,
-          "qualite_service": 7.5,
-          "importance_match": 8.5,
-          "historique_adversaire": 8.0,
-          "momentum_equipe": 7.8
-        },
-        "flags": {
-          "penalty_taker": true,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": true,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Point d'ancrage offensif majeur de Hull, cible principale dans la surface."
-      },
-      {
-        "nom": "Liam Millar",
-        "equipe": "Hull City",
-        "poste": "AG",
-        "statut_compo": "TITULAIRE PROBABLE",
-        "cote_winamax": 4.5,
-        "cote_decisif": 2.9,
-        "cote_passeur": 4.8,
-        "notes": {
-          "tirs_surface": 6.5,
-          "xg_90": 6.4,
-          "duel_defensif": 6.8,
-          "minutes_attendues": 8.5,
-          "forme_recente": 7.9,
-          "tirs_cadres_90": 6.2,
-          "creativite_xa": 7.2,
-          "passes_cles": 7.0,
-          "qualite_service": 7.4,
-          "importance_match": 8.2,
-          "historique_adversaire": 7.4,
-          "momentum_equipe": 7.6
-        },
-        "flags": {
-          "penalty_taker": false,
-          "cpa_taker": false,
-          "super_sub": false,
-          "domicile_favori": true,
-          "jeu_aerien_fort": false,
-          "gardien_adverse_fragile": false,
-          "fatigue_europe": false,
-          "retour_blessure": false
-        },
-        "justification_courte": "Acteur clé des contre-attaques de Hull City sur le flanc gauche."
       }
     ],
     "contexte_match": {
@@ -1336,78 +1234,39 @@
       "match": "Hull City - Liverpool",
       "competition": "Premier League",
       "date": "26/12/2026",
-      "mode_h60": false,
+      "mode_h60": true,
       "classement_complet": [
         {
           "Joueur": "Alexander Isak",
           "Équipe": "Liverpool",
           "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 93.1,
-          "Score Décisif": 88.5,
+          "Statut Compo": "TITULAIRE OFFICIEL",
+          "Couverture %": 100.0,
+          "Score Buteur": 94.6,
+          "Score Décisif": 90.0,
           "Cote Buteur": 1.95,
           "Cote Décisif": 1.45,
           "Contexte": "🎯 PEN • 🔥 OVER — Leader offensif des Reds et principal tireur de penalties, très haut xG.",
           "Rang": 1
         },
         {
-          "Joueur": "Oli McBurnie",
-          "Équipe": "Hull City",
-          "Poste": "BU",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 86.7,
-          "Score Décisif": 83.4,
-          "Cote Buteur": 3.6,
-          "Cote Décisif": 2.3,
-          "Contexte": "🎯 PEN • 🔥 OVER — Point d'ancrage offensif majeur de Hull, cible principale dans la surface.",
-          "Rang": 2
-        },
-        {
-          "Joueur": "Bradley Barcola",
-          "Équipe": "Liverpool",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 80.8,
-          "Score Décisif": 84.8,
-          "Cote Buteur": 2.6,
-          "Cote Décisif": 1.75,
-          "Contexte": "🔥 OVER — Percutant sur l'aile gauche, gros volume de passes décisives récentes.",
-          "Rang": 3
-        },
-        {
           "Joueur": "Florian Wirtz",
           "Équipe": "Liverpool",
           "Poste": "MOC",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 80.3,
-          "Score Décisif": 93.4,
+          "Statut Compo": "BANC",
+          "Couverture %": 35.0,
+          "Score Buteur": 66.3,
+          "Score Décisif": 81.4,
           "Cote Buteur": 2.75,
           "Cote Décisif": 1.7,
           "Contexte": "📐 CPA • 🔥 OVER — Passeur clé et maître à jouer, excellent sur les phases de transition et CPA.",
-          "Rang": 4
-        },
-        {
-          "Joueur": "Liam Millar",
-          "Équipe": "Hull City",
-          "Poste": "AG",
-          "Statut Compo": "TITULAIRE PROBABLE",
-          "Couverture %": 85.0,
-          "Score Buteur": 74.0,
-          "Score Décisif": 78.1,
-          "Cote Buteur": 4.5,
-          "Cote Décisif": 2.9,
-          "Contexte": "🔥 OVER — Acteur clé des contre-attaques de Hull City sur le flanc gauche.",
-          "Rang": 5
+          "Rang": 2
         }
       ],
-      "source_compo": "Winamax / Premier League Preview",
+      "source_compo": "ESPN Live",
       "heure": "18:30"
     },
-    "maj": "10:30"
+    "maj": "17:32"
   },
   "26/12/2026|Newcastle United - Manchester City": {
     "match": "Newcastle United - Manchester City",
